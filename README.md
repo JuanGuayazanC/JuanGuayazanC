@@ -180,17 +180,13 @@
 </div>
 
 <details>
-<summary><code>juan:~$ gh metrics --all</code> &nbsp;<sub>▸ lenguajes por commit y por repo, actividad, trofeos y resumen</sub></summary>
+<summary><code>juan:~$ gh metrics --all</code> &nbsp;<sub>▸ lenguajes por commit y por repo, trofeos y resumen</sub></summary>
 
 <br/>
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6" />
 </div>
 
 <div align="center">
