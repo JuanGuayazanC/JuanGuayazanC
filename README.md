@@ -22,8 +22,6 @@
   <img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" />
 </div>
 
-<p align="center">Creo que los problemas tienen solución tecnológica y quiero impactar vidas a través del software.<br/>Fuera del código: patinaje de carreras y música 🎶</p>
-
 ---
 
 <div align="center">
