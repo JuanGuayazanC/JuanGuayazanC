@@ -1,236 +1,323 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" width="1100" height="340" role="img" aria-label="Ecualizador de lenguajes: HTML en 9 repos, Python en 6 repos, R en 4 repos, CSS en 4 repos, JavaScript en 4 repos, TypeScript en 2 repos, Java en 2 repos, C en 1 repos">
-<rect width="1100" height="340" rx="14" fill="#0d1117"/>
-<text x="40" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./play --lenguajes</text>
-<rect x="70" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="70" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c0"><rect x="70" width="84" y="72" height="198"><animate attributeName="y" values="72;161;96;191;72" dur="0.90s" repeatCount="indefinite"/><animate attributeName="height" values="198;109;174;79;198" dur="0.90s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c0)">
-<rect x="70" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="70" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="70" y="240" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="70" y="229" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="70" y="218" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="70" y="207" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="70" y="196" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="70" y="185" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="70" y="174" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="70" y="163" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="70" y="152" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="70" y="141" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="70" y="130" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="70" y="119" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="70" y="108" width="84" height="8" rx="2" fill="#00ffd0"/>
-<rect x="70" y="97" width="84" height="8" rx="2" fill="#00ffd0"/>
-<rect x="70" y="86" width="84" height="8" rx="2" fill="#00ffd0"/>
-<rect x="70" y="75" width="84" height="8" rx="2" fill="#00ffd0"/>
-</g>
-<text x="112" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">HTML</text><text x="112" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">9 repos</text>
-<rect x="195" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="195" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c1"><rect x="195" width="84" y="138" height="132"><animate attributeName="y" values="138;197;154;217;138" dur="1.07s" repeatCount="indefinite"/><animate attributeName="height" values="132;73;116;53;132" dur="1.07s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c1)">
-<rect x="195" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="195" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="195" y="240" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="195" y="229" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="195" y="218" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="195" y="207" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="195" y="196" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="195" y="185" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="195" y="174" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="195" y="163" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="195" y="152" width="84" height="8" rx="2" fill="#00c6ff"/>
-<rect x="195" y="141" width="84" height="8" rx="2" fill="#00c6ff"/>
-</g>
-<text x="237" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Python</text><text x="237" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">6 repos</text>
-<rect x="320" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="320" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c2"><rect x="320" width="84" y="182" height="88"><animate attributeName="y" values="182;222;193;235;182" dur="1.24s" repeatCount="indefinite"/><animate attributeName="height" values="88;48;77;35;88" dur="1.24s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c2)">
-<rect x="320" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="320" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="320" y="240" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="320" y="229" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="320" y="218" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="320" y="207" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="320" y="196" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="320" y="185" width="84" height="8" rx="2" fill="#00c6ff"/>
-</g>
-<text x="362" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">R</text><text x="362" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">4 repos</text>
-<rect x="445" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="445" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c3"><rect x="445" width="84" y="182" height="88"><animate attributeName="y" values="182;222;193;235;182" dur="1.41s" repeatCount="indefinite"/><animate attributeName="height" values="88;48;77;35;88" dur="1.41s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c3)">
-<rect x="445" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="445" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="445" y="240" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="445" y="229" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="445" y="218" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="445" y="207" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="445" y="196" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="445" y="185" width="84" height="8" rx="2" fill="#00c6ff"/>
-</g>
-<text x="487" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">CSS</text><text x="487" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">4 repos</text>
-<rect x="570" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="570" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c4"><rect x="570" width="84" y="182" height="88"><animate attributeName="y" values="182;222;193;235;182" dur="1.58s" repeatCount="indefinite"/><animate attributeName="height" values="88;48;77;35;88" dur="1.58s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c4)">
-<rect x="570" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="570" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="570" y="240" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="570" y="229" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="570" y="218" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="570" y="207" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="570" y="196" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="570" y="185" width="84" height="8" rx="2" fill="#00c6ff"/>
-</g>
-<text x="612" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">JavaScript</text><text x="612" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">4 repos</text>
-<rect x="695" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="695" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c5"><rect x="695" width="84" y="226" height="44"><animate attributeName="y" values="226;246;231;252;226" dur="1.05s" repeatCount="indefinite"/><animate attributeName="height" values="44;24;39;18;44" dur="1.05s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c5)">
-<rect x="695" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="695" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="695" y="240" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="695" y="229" width="84" height="8" rx="2" fill="#0e75b6"/>
-</g>
-<text x="737" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">TypeScript</text><text x="737" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">2 repos</text>
-<rect x="820" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="820" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c6"><rect x="820" width="84" y="226" height="44"><animate attributeName="y" values="226;246;231;252;226" dur="1.22s" repeatCount="indefinite"/><animate attributeName="height" values="44;24;39;18;44" dur="1.22s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c6)">
-<rect x="820" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="820" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="820" y="240" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="820" y="229" width="84" height="8" rx="2" fill="#0e75b6"/>
-</g>
-<text x="862" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Java</text><text x="862" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">2 repos</text>
-<rect x="945" y="262" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="251" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="240" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="229" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="218" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="207" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="196" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="185" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="174" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="163" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="152" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="141" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="130" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="119" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="108" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="97" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="86" width="84" height="8" rx="2" fill="#14233a"/>
-<rect x="945" y="75" width="84" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c7"><rect x="945" width="84" y="248" height="22"><animate attributeName="y" values="248;258;251;261;248" dur="1.39s" repeatCount="indefinite"/><animate attributeName="height" values="22;12;19;9;22" dur="1.39s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c7)">
-<rect x="945" y="262" width="84" height="8" rx="2" fill="#0e75b6"/>
-<rect x="945" y="251" width="84" height="8" rx="2" fill="#0e75b6"/>
-</g>
-<text x="987" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C</text><text x="987" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7ea3" text-anchor="middle">1 repo</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" role="img" aria-label="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog">
+<rect width="1100" height="440" rx="14" fill="#0d1117"/>
+<text x="40" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./play --lenguajes</text>
+<rect x="44" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c0"><rect x="44" width="76" y="69" height="132"><animate attributeName="y" values="69;128;85;148;69" dur="0.90s" repeatCount="indefinite"/><animate attributeName="height" values="132;73;116;53;132" dur="0.90s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c0)">
+<rect x="44" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="44" y="181" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="44" y="170" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="44" y="159" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="44" y="148" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="44" y="137" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="44" y="126" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="44" y="115" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="44" y="104" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="44" y="93" width="76" height="8" rx="2" fill="#00ffd0"/>
+<rect x="44" y="82" width="76" height="8" rx="2" fill="#00ffd0"/>
+<rect x="44" y="71" width="76" height="8" rx="2" fill="#00ffd0"/>
+</g><text x="82" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">HTML</text>
+<rect x="148" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c1"><rect x="148" width="76" y="113" height="88"><animate attributeName="y" values="113;153;124;166;113" dur="1.07s" repeatCount="indefinite"/><animate attributeName="height" values="88;48;77;35;88" dur="1.07s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c1)">
+<rect x="148" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="148" y="181" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="148" y="170" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="148" y="159" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="148" y="148" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="148" y="137" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="148" y="126" width="76" height="8" rx="2" fill="#00c6ff"/>
+<rect x="148" y="115" width="76" height="8" rx="2" fill="#00c6ff"/>
+</g><text x="186" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Python</text>
+<rect x="252" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c2"><rect x="252" width="76" y="146" height="55"><animate attributeName="y" values="146;171;153;179;146" dur="1.24s" repeatCount="indefinite"/><animate attributeName="height" values="55;30;48;22;55" dur="1.24s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c2)">
+<rect x="252" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="252" y="181" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="252" y="170" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="252" y="159" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="252" y="148" width="76" height="8" rx="2" fill="#00c6ff"/>
+</g><text x="290" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">CSS</text>
+<rect x="356" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c3"><rect x="356" width="76" y="146" height="55"><animate attributeName="y" values="146;171;153;179;146" dur="1.41s" repeatCount="indefinite"/><animate attributeName="height" values="55;30;48;22;55" dur="1.41s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c3)">
+<rect x="356" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="356" y="181" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="356" y="170" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="356" y="159" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="356" y="148" width="76" height="8" rx="2" fill="#00c6ff"/>
+</g><text x="394" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">R</text>
+<rect x="460" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c4"><rect x="460" width="76" y="146" height="55"><animate attributeName="y" values="146;171;153;179;146" dur="1.58s" repeatCount="indefinite"/><animate attributeName="height" values="55;30;48;22;55" dur="1.58s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c4)">
+<rect x="460" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="460" y="181" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="460" y="170" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="460" y="159" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="460" y="148" width="76" height="8" rx="2" fill="#00c6ff"/>
+</g><text x="498" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">JavaScript</text>
+<rect x="564" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c5"><rect x="564" width="76" y="168" height="33"><animate attributeName="y" values="168;183;172;188;168" dur="1.05s" repeatCount="indefinite"/><animate attributeName="height" values="33;18;29;13;33" dur="1.05s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c5)">
+<rect x="564" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="564" y="181" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="564" y="170" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="602" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Java</text>
+<rect x="668" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c6"><rect x="668" width="76" y="168" height="33"><animate attributeName="y" values="168;183;172;188;168" dur="1.22s" repeatCount="indefinite"/><animate attributeName="height" values="33;18;29;13;33" dur="1.22s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c6)">
+<rect x="668" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="668" y="181" width="76" height="8" rx="2" fill="#0e75b6"/>
+<rect x="668" y="170" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="706" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">TypeScript</text>
+<rect x="772" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c7"><rect x="772" width="76" y="190" height="11"><animate attributeName="y" values="190;195;191;197;190" dur="1.39s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.39s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c7)">
+<rect x="772" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="810" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">LaTeX</text>
+<rect x="876" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c8"><rect x="876" width="76" y="190" height="11"><animate attributeName="y" values="190;195;191;197;190" dur="1.56s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.56s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c8)">
+<rect x="876" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="914" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">PL/SQL</text>
+<rect x="980" y="192" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="181" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="170" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="159" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="148" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="137" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="126" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="115" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="104" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="93" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="82" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="71" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c9"><rect x="980" width="76" y="190" height="11"><animate attributeName="y" values="190;195;191;197;190" dur="1.03s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.03s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c9)">
+<rect x="980" y="192" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="1018" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Bash</text>
+<rect x="96" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="96" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c10"><rect x="96" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.20s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.20s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c10)">
+<rect x="96" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="134" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C</text>
+<rect x="200" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="200" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c11"><rect x="200" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.37s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.37s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c11)">
+<rect x="200" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="238" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Assembly</text>
+<rect x="304" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="304" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c12"><rect x="304" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.54s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.54s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c12)">
+<rect x="304" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="342" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Haskell</text>
+<rect x="408" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="408" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c13"><rect x="408" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.01s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.01s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c13)">
+<rect x="408" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="446" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C++</text>
+<rect x="512" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="512" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c14"><rect x="512" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.18s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.18s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c14)">
+<rect x="512" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="550" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C#</text>
+<rect x="616" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="616" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c15"><rect x="616" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.35s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.35s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c15)">
+<rect x="616" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="654" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Go</text>
+<rect x="720" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="720" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c16"><rect x="720" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.52s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.52s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c16)">
+<rect x="720" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="758" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">PHP</text>
+<rect x="824" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="824" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c17"><rect x="824" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="0.99s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="0.99s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c17)">
+<rect x="824" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="862" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">SQL</text>
+<rect x="928" y="382" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="371" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="360" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="349" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="338" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="327" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="316" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="305" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="294" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="283" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="272" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="928" y="261" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c18"><rect x="928" width="76" y="380" height="11"><animate attributeName="y" values="380;385;381;387;380" dur="1.16s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.16s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c18)">
+<rect x="928" y="382" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><text x="966" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Prolog</text>
 </svg>

@@ -32,79 +32,78 @@
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+  <img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog" />
+</div>
+
 <details>
-<summary><code>juan:~$ cat tech-stack.yaml</code> &nbsp;<sub>▸ clic para expandir</sub></summary>
+<summary><code>juan:~$ ls stack/frameworks</code> &nbsp;<sub>▸ frameworks · clic para expandir</sub></summary>
 
 <br/>
 
 <div align="center">
+<!-- Spring, React, Maven, Kafka, Redis -->
+<img src="https://skillicons.dev/icons?i=spring,react,maven,kafka,redis&theme=dark" />
+<!-- JUnit -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="45" height="45" /><br>
+<sub><code>Spring Boot · React · Maven · Kafka · Redis · JUnit · Lombok</code></sub>
+</div>
 
-<table border="1" cellpadding="14">
-  <tbody>
-    <tr>
-      <td width="50%" valign="top"><code>├─ ✦ lenguajes:</code><br><br>
-        <!-- Python, Java, R, C, C++, C#, Go, Haskell, JavaScript, TypeScript, HTML, CSS, PHP, Bash -->
-        <img src="https://skillicons.dev/icons?i=python,java,r,c,cpp,cs,go,haskell,js,ts,html,css,php,bash&theme=dark" /><br>
-        <!-- SQL -->
-        <img src="https://api.iconify.design/vscode-icons/file-type-sql.svg" width="45" height="45" />
-        <!-- PL/SQL -->
-        <img src="https://api.iconify.design/vscode-icons/file-type-plsql.svg" width="45" height="45" />
-        <!-- Assembly -->
-        <img src="https://api.iconify.design/vscode-icons/file-type-assembly.svg" width="45" height="45" />
-        <!-- LaTeX -->
-        <img src="https://skillicons.dev/icons?i=latex&theme=dark" />
-        <!-- Prolog -->
-        <img src="https://api.iconify.design/vscode-icons/file-type-prolog.svg" width="45" height="45" /><br>
-        <sub><code>Python · Java · R · C · C++ · C# · Go · Haskell · JavaScript · TypeScript · HTML · CSS · PHP · Bash · SQL · PL/SQL · Assembly · LaTeX · Prolog · XML</code></sub>
-      </td>
-      <td width="50%" valign="top"><code>├─ ⚙ frameworks:</code><br><br>
-        <!-- Spring, React, Maven, Kafka, Redis -->
-        <img src="https://skillicons.dev/icons?i=spring,react,maven,kafka,redis&theme=dark" />
-        <!-- JUnit -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="45" height="45" /><br>
-        <sub><code>Spring Boot · React · Maven · Kafka · Redis · JUnit · Lombok</code></sub>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top"><code>├─ ▣ bases_de_datos:</code><br><br>
-        <!-- PostgreSQL, MongoDB -->
-        <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" />
-        <!-- Oracle -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="45" height="45" /><br>
-        <sub><code>PostgreSQL · MongoDB · Oracle</code></sub>
-      </td>
-      <td valign="top"><code>├─ ◉ ciencia_de_datos:</code><br><br>
-        <!-- TensorFlow, Anaconda -->
-        <img src="https://skillicons.dev/icons?i=tensorflow,anaconda&theme=dark" />
-        <!-- Jupyter Notebook -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="45" height="45" />
-        <!-- RStudio -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" /><br>
-        <sub><code>TensorFlow · Anaconda · Jupyter · RStudio · R Markdown · Shiny</code></sub>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" valign="top"><code>╰─ ⌁ herramientas:</code><br><br>
-        <!-- Git, GitHub, GitHub Actions -->
-        <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" />
-        <!-- JetBrains: IntelliJ IDEA, PyCharm -->
-        <img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" />
-        <!-- JetBrains: DataGrip -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" width="45" height="45" />
-        <!-- Microsoft: VS Code, Azure -->
-        <img src="https://skillicons.dev/icons?i=vscode,azure&theme=dark" />
-        <!-- Atlassian: Jira -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" />
-        <!-- Figma, Vercel, Docker, Postman -->
-        <img src="https://skillicons.dev/icons?i=figma,vercel,docker,postman&theme=dark" />
-        <!-- Eclipse -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
-        <sub><code>Git · GitHub · GitHub Actions · IntelliJ IDEA · PyCharm · DataGrip · VS Code · Azure · Jira · Figma · Vercel · Docker · Postman · Eclipse · BlueJ · Oracle SQL Developer · Astah</code></sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
+</details>
 
+<details>
+<summary><code>juan:~$ ls stack/bases_de_datos</code> &nbsp;<sub>▸ bases de datos · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+<!-- PostgreSQL, MongoDB -->
+<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" />
+<!-- Oracle -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="45" height="45" /><br>
+<sub><code>PostgreSQL · MongoDB · Oracle</code></sub>
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/ciencia_de_datos</code> &nbsp;<sub>▸ ciencia de datos · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+<!-- TensorFlow, Anaconda -->
+<img src="https://skillicons.dev/icons?i=tensorflow,anaconda&theme=dark" />
+<!-- Jupyter Notebook -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="45" height="45" />
+<!-- RStudio -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" /><br>
+<sub><code>TensorFlow · Anaconda · Jupyter · RStudio · R Markdown · Shiny</code></sub>
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/herramientas</code> &nbsp;<sub>▸ herramientas · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+<!-- Git, GitHub, GitHub Actions -->
+<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" />
+<!-- JetBrains: IntelliJ IDEA, PyCharm -->
+<img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" />
+<!-- JetBrains: DataGrip -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" width="45" height="45" />
+<!-- Microsoft: VS Code, Azure -->
+<img src="https://skillicons.dev/icons?i=vscode,azure&theme=dark" />
+<!-- Atlassian: Jira -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" />
+<!-- Figma, Vercel, Docker, Postman -->
+<img src="https://skillicons.dev/icons?i=figma,vercel,docker,postman&theme=dark" />
+<!-- Eclipse -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
+<sub><code>Git · GitHub · GitHub Actions · IntelliJ IDEA · PyCharm · DataGrip · VS Code · Azure · Jira · Figma · Vercel · Docker · Postman · Eclipse · BlueJ · Oracle SQL Developer · Astah</code></sub>
 </div>
 
 </details>
@@ -165,7 +164,7 @@
 </div>
 
 <details>
-<summary><code>juan:~$ gh activity</code> &nbsp;<sub>▸ racha y resumen de contribuciones</sub></summary>
+<summary><code>juan:~$ gh activity</code> &nbsp;<sub>▸ racha y resumen de contribuciones · clic para expandir</sub></summary>
 
 <br/>
 
@@ -180,13 +179,9 @@
 </details>
 
 <details>
-<summary><code>juan:~$ gh languages</code> &nbsp;<sub>▸ ecualizador, por commit y por repo</sub></summary>
+<summary><code>juan:~$ gh languages</code> &nbsp;<sub>▸ por commit y por repo · clic para expandir</sub></summary>
 
 <br/>
-
-<div align="center">
-  <img src="assets/ecualizador.svg" width="1100" alt="Ecualizador de lenguajes según la cantidad de repositorios en que aparece cada uno" />
-</div>
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
@@ -196,7 +191,7 @@
 </details>
 
 <details>
-<summary><code>juan:~$ gh achievements</code> &nbsp;<sub>▸ trofeos y mi 2026 Wrapped</sub></summary>
+<summary><code>juan:~$ gh achievements</code> &nbsp;<sub>▸ trofeos y mi 2026 Wrapped · clic para expandir</sub></summary>
 
 <br/>
 
