@@ -253,6 +253,10 @@ const juan = {
     <img src="https://img.shields.io/badge/LinkedIn-Juan%20Sebastián-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
+  <a href="mailto:technologyconexion@gmail.com">
+    <img src="https://img.shields.io/badge/Dev-technologyconexion@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
   <a href="mailto:jseguacla@yahoo.es">
     <img src="https://img.shields.io/badge/Correo-jseguacla@yahoo.es-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" />
   </a>
