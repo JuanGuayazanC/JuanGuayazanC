@@ -26,16 +26,6 @@
   <img src="assets/whoami.svg" width="960" alt="Terminal con el perfil de Juan Sebastián Guayazán Clavijo" />
 </p>
 
-```typescript
-const juan = {
-  rasgos     : ["Disciplinado", "Analítico", "Carismático", "Orientado al aprendizaje"],
-  valores    : ["Liderazgo", "Comunicación", "Aprendizaje"],
-  agilidad   : ["Scrum", "Kanban"],
-  hobbies    : ["Patinaje de carreras 🛼", "Música 🎵"],
-  mentalidad : "Los problemas de la vida tienen solución tecnológica 💡",
-  objetivo   : "Impactar vidas a través del software 🚀"
-};
-```
 
 ---
 
