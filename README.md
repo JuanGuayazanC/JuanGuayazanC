@@ -160,14 +160,6 @@
   <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" />
 </div>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanGuayazanC/JuanGuayazanC/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuanGuayazanC/JuanGuayazanC/output/snake-light.svg">
-    <img alt="Serpiente recorriendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/JuanGuayazanC/JuanGuayazanC/output/snake-light.svg">
-  </picture>
-</p>
-
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" />
 </div>
