@@ -180,12 +180,12 @@
 </details>
 
 <details>
-<summary><code>juan:~$ gh languages</code> &nbsp;<sub>▸ más usados, por commit y por repo</sub></summary>
+<summary><code>juan:~$ gh languages</code> &nbsp;<sub>▸ ecualizador, por commit y por repo</sub></summary>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=JuanGuayazanC&layout=compact&theme=tokyonight&hide_border=true&langs_count=12&count_private=true" height="200" />
+  <img src="assets/ecualizador.svg" width="1100" alt="Ecualizador de lenguajes según la cantidad de repositorios en que aparece cada uno" />
 </div>
 
 <div align="center">
