@@ -3,10 +3,6 @@
 </div>
 
 <div align="center">
-  <img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" />
-</div>
-
-<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1;Aprender%2C+construir%2C+repetir+%F0%9F%94%81;Cada+bug+es+una+lecci%C3%B3n+disfrazada+%F0%9F%90%9E;La+curiosidad+compila+sue%C3%B1os+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
@@ -20,6 +16,10 @@
   <img src="https://img.shields.io/github/stars/JuanGuayazanC?affiliations=OWNER&label=Stars&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
   &nbsp;
   <img src="https://img.shields.io/badge/📍_Bogotá-Colombia-0e75b6?style=for-the-badge&labelColor=0d1117&color=0e75b6" />
+</div>
+
+<div align="center">
+  <img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" />
 </div>
 
 ---
