@@ -22,6 +22,8 @@
   <img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" />
 </div>
 
+<p align="center">Creo que los problemas tienen solución tecnológica y quiero impactar vidas a través del software.<br/>Fuera del código: patinaje de carreras y música 🎶</p>
+
 ---
 
 <div align="center">
@@ -30,7 +32,7 @@
 
 ---
 
-## 🛠️ Tech Stack · `$ cat tech-stack.yaml`
+## 🛠️ Tech Stack
 
 <details>
 <summary><code>juan:~$ cat tech-stack.yaml</code> &nbsp;<sub>▸ clic para expandir</sub></summary>
@@ -40,11 +42,6 @@
 <div align="center">
 
 <table border="1" cellpadding="14">
-  <thead>
-    <tr>
-      <th colspan="2" align="left"><code>juan:~$ cat tech-stack.yaml</code></th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
       <td width="50%" valign="top"><code>├─ ✦ lenguajes:</code><br><br>
@@ -164,12 +161,6 @@
 
 ---
 
-## 📂 Proyectos · `$ ls ~/projects`
-
-<p align="center"><code>→ mis proyectos destacados están fijados (Pinned) justo debajo de este README</code></p>
-
----
-
 ## 📊 GitHub Stats · `$ git shortlog --stat`
 
 <div align="center">
@@ -188,14 +179,14 @@
   <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" />
-</div>
-
 <details>
 <summary><code>juan:~$ gh metrics --all</code> &nbsp;<sub>▸ estadísticas, lenguajes, trofeos, actividad y resumen</sub></summary>
 
 <br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" />
+</div>
 
 <div align="center">
   <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&show=reviews,prs_merged,prs_merged_percentage" height="200" />
