@@ -1,4 +1,4 @@
-import collections, json, os, urllib.request
+import base64, collections, json, os, urllib.request
 
 USER = 'JuanGuayazanC'
 
@@ -10,6 +10,15 @@ def api(path):
 
 ALL = ['Python', 'Java', 'R', 'C', 'C++', 'C#', 'Go', 'Haskell', 'JavaScript', 'TypeScript', 'HTML', 'CSS',
        'PHP', 'Bash', 'SQL', 'PL/SQL', 'Assembly', 'LaTeX', 'Prolog']
+ICONS = {'Python': 'python', 'Java': 'java', 'R': 'r', 'C': 'c', 'C++': 'cpp', 'C#': 'cs', 'Go': 'go',
+         'Haskell': 'haskell', 'JavaScript': 'js', 'TypeScript': 'ts', 'HTML': 'html', 'CSS': 'css', 'PHP': 'php',
+         'Bash': 'bash', 'SQL': 'sql', 'PL/SQL': 'plsql', 'Assembly': 'assembly', 'LaTeX': 'latex', 'Prolog': 'prolog'}
+
+def icon(name):
+    # incrustado: un SVG mostrado como imagen no puede cargar archivos externos
+    with open(f'assets/icons/{ICONS[name]}.svg', 'rb') as f:
+        return 'data:image/svg+xml;base64,' + base64.b64encode(f.read()).decode()
+
 ALIAS = {'TeX': 'LaTeX', 'PLSQL': 'PL/SQL', 'PLpgSQL': 'SQL', 'TSQL': 'SQL', 'Shell': 'Bash'}
 
 repos, size = collections.Counter(), collections.Counter()
@@ -26,15 +35,15 @@ for r in api(f'users/{USER}/repos?per_page=100&type=owner'):
 order = sorted(ALL, key=lambda k: (-repos[k], -size[k]))
 top = max(repos[k] for k in ALL) or 1
 F = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
-s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" role="img" '
+s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 490" width="1100" height="490" role="img" '
      'aria-label="Lenguajes ordenados por uso: ' + ', '.join(order) + '">',
-     '<rect width="1100" height="440" rx="14" fill="#0d1117"/>',
+     '<rect width="1100" height="490" rx="14" fill="#0d1117"/>',
      f'<text x="40" y="40" {F} font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./play --lenguajes</text>']
 for i, k in enumerate(order):
     row, col = divmod(i, 10)
     cols = 10 if row == 0 else len(order) - 10
     x = (1100 - cols * 104) // 2 + col * 104 + 14
-    base = 200 + row * 190
+    base = 200 + row * 210
     n = max(1, round(repos[k] / top * 12))
     h = n * 11
     for j in range(12):
@@ -49,7 +58,8 @@ for i, k in enumerate(order):
     for j in range(n):
         color = '#00ffd0' if j > 8 else '#00c6ff' if j > 3 else '#0e75b6'
         s.append(f'<rect x="{x}" y="{base - 8 - j * 11}" width="76" height="8" rx="2" fill="{color}"/>')
-    s.append(f'</g><text x="{x + 38}" y="{base + 24}" {F} font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">{k}</text>')
+    s.append(f'</g><image x="{x + 20}" y="{base + 10}" width="36" height="36" href="{icon(k)}"/>'
+             f'<text x="{x + 38}" y="{base + 64}" {F} font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">{k}</text>')
 s.append('</svg>')
 open('assets/ecualizador.svg', 'w', encoding='utf-8').write('\n'.join(s))
 print(', '.join(f'{k}:{repos[k]}' for k in order))
