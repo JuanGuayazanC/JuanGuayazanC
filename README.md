@@ -25,7 +25,7 @@
 ---
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400" />
+  <img src="assets/pista.svg" width="1100" alt="Pista de patinaje con los Centros de Estudios: Fundamentos de Computación; Ingeniería de Software; Datos, Tecnología y Sociedad; Arquitectura Tecnológica y Seguridad" />
 </div>
 
 ---
