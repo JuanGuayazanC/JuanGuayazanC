@@ -161,25 +161,26 @@
 </div>
 
 <div align="center">
+  <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" height="200" />
+</div>
+
+<details>
+<summary><code>juan:~$ gh metrics --all</code> &nbsp;<sub>▸ racha, lenguajes, trofeos, resumen y Wrapped</sub></summary>
+
+<br/>
+
+<div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" height="200" />
   <img src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=JuanGuayazanC&layout=compact&theme=tokyonight&hide_border=true&langs_count=12&count_private=true" height="200" />
 </div>
-
-<details>
-<summary><code>juan:~$ gh metrics --langs</code> &nbsp;<sub>▸ lenguajes por commit y por repo</sub></summary>
-
-<br/>
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
 </div>
-
-</details>
 
 <div align="center">
   <img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" />
@@ -194,6 +195,8 @@
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
 
 </div>
+
+</details>
 
 ---
 
