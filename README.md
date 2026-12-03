@@ -178,7 +178,7 @@
 </div>
 
 <details>
-<summary><code>juan:~$ gh metrics --all</code> &nbsp;<sub>▸ lenguajes por commit y por repo, trofeos y resumen</sub></summary>
+<summary><code>juan:~$ gh metrics --langs</code> &nbsp;<sub>▸ lenguajes por commit y por repo</sub></summary>
 
 <br/>
 
@@ -186,6 +186,8 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
 </div>
+
+</details>
 
 <div align="center">
   <img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" />
@@ -200,8 +202,6 @@
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
 
 </div>
-
-</details>
 
 ---
 
