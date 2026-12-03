@@ -77,33 +77,50 @@
 <!-- Jupyter Notebook -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="45" height="45" />
 <!-- RStudio -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" /><br>
-<sub><code>TensorFlow · Anaconda · Jupyter · RStudio · R Markdown · Shiny</code></sub>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" />
+<!-- Google Colab -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" width="45" height="45" /><br>
+<sub><code>TensorFlow · Anaconda · Jupyter · Google Colab · RStudio · R Markdown · Shiny</code></sub>
 </div>
 
 </details>
 
 <details>
-<summary><code>juan:~$ ls stack/herramientas</code> &nbsp;<sub>▸ herramientas · clic para expandir</sub></summary>
+<summary><code>juan:~$ ls stack/ides</code> &nbsp;<sub>▸ IDEs y editores · clic para expandir</sub></summary>
 
 <br/>
 
 <div align="center">
-<!-- Git, GitHub, GitHub Actions -->
-<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" />
-<!-- JetBrains: IntelliJ IDEA, PyCharm -->
 <img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" />
-<!-- JetBrains: DataGrip -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" width="45" height="45" />
-<!-- Microsoft: VS Code, Azure -->
-<img src="https://skillicons.dev/icons?i=vscode,azure&theme=dark" />
-<!-- Atlassian: Jira -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" />
-<!-- Figma, Vercel, Docker, Postman -->
-<img src="https://skillicons.dev/icons?i=figma,vercel,docker,postman&theme=dark" />
-<!-- Eclipse -->
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
-<sub><code>Git · GitHub · GitHub Actions · IntelliJ IDEA · PyCharm · DataGrip · VS Code · Azure · Jira · Figma · Vercel · Docker · Postman · Eclipse · BlueJ · Oracle SQL Developer · Astah</code></sub>
+<sub><code>IntelliJ IDEA · PyCharm · DataGrip · VS Code · Eclipse · BlueJ · Oracle SQL Developer</code></sub>
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/devops</code> &nbsp;<sub>▸ control de versiones, nube y despliegue · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,azure,vercel,postman&theme=dark" /><br>
+<sub><code>Git · GitHub · GitHub Actions · Docker · Azure · Vercel · Postman</code></sub>
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/diseno</code> &nbsp;<sub>▸ diseño y gestión de proyectos · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" /><br>
+<sub><code>Figma · Jira · Astah</code></sub>
 </div>
 
 </details>
