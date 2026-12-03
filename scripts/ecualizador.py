@@ -9,10 +9,10 @@ def api(path):
     return json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/' + path, headers=headers)))
 
 ALL = ['Python', 'Java', 'R', 'C', 'C++', 'C#', 'Go', 'Haskell', 'JavaScript', 'TypeScript', 'HTML', 'CSS',
-       'PHP', 'Bash', 'SQL', 'PL/SQL', 'Assembly', 'LaTeX', 'Prolog']
+       'PHP', 'Bash', 'SQL', 'PL/SQL', 'Assembly', 'LaTeX', 'Prolog', 'XML']
 ICONS = {'Python': 'python', 'Java': 'java', 'R': 'r', 'C': 'c', 'C++': 'cpp', 'C#': 'cs', 'Go': 'go',
          'Haskell': 'haskell', 'JavaScript': 'js', 'TypeScript': 'ts', 'HTML': 'html', 'CSS': 'css', 'PHP': 'php',
-         'Bash': 'bash', 'SQL': 'sql', 'PL/SQL': 'plsql', 'Assembly': 'assembly', 'LaTeX': 'latex', 'Prolog': 'prolog'}
+         'Bash': 'bash', 'SQL': 'sql', 'PL/SQL': 'plsql', 'Assembly': 'assembly', 'LaTeX': 'latex', 'Prolog': 'prolog', 'XML': 'xml'}
 
 def icon(name, x, y, size=36):
     # el SVG se copia dentro: como imagen incrustada GitHub no lo dibuja

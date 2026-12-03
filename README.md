@@ -33,7 +33,7 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog" />
+  <img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" />
 </div>
 
 <details>

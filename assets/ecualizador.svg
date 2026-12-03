@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 490" width="1100" height="490" role="img" aria-label="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 490" width="1100" height="490" role="img" aria-label="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML">
 <rect width="1100" height="490" rx="14" fill="#0d1117"/>
 <text x="40" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./play --lenguajes</text>
 <rect x="44" y="192" width="76" height="8" rx="2" fill="#14233a"/>
@@ -291,21 +291,21 @@
         
   </svg>
   <text x="1018" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Bash</text>
-<rect x="96" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="96" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c10"><rect x="96" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.20s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.20s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c10)">
-<rect x="96" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="116" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+<rect x="44" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="44" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c10"><rect x="44" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.20s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.20s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c10)">
+<rect x="44" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="64" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -316,37 +316,37 @@
         </g>
         
   </svg>
-  <text x="134" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C</text>
-<rect x="200" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="200" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c11"><rect x="200" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.37s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.37s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c11)">
-<rect x="200" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="220" y="420" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="assembly-SVGjBYYUbYB" x1="836.63" x2="843.802" y1="36.205" y2="14.48" gradientTransform="translate(525.922 30.249)scale(-.607)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".275"/></linearGradient></defs><path fill="#0000bf" d="M16 2c-1.246 3.056-2 5.057-3.391 8.022a22 22 0 0 0 3.591 3.134a14.9 14.9 0 0 1-4-2.283C10.43 14.579 7.646 19.855 2 30c5.186-2.994 9.012-4.648 12.691-4.966V24.2h-.834v-.837h.834v.837h1.675v-1.679h-1.675v-.834h-.834v-1.674h.834v-.834h1.675v.834h.834v.837h-.837v-.837h-1.672v1.675h1.675v.834h.834V24.2h-.837v.783c3.98.1 8.006 1.772 13.634 5.021c-.863-1.589-1.636-3.021-2.372-4.385a25.5 25.5 0 0 0-4.833-3.333A14.4 14.4 0 0 1 26.65 23.8C19.17 9.872 18.565 8.02 16 2m-5.489 17.179h1.671v.834h.837v5.021h-.837v-2.513h-1.671v2.512h-.838v-5.02h.837Zm0 .834v1.675h1.671v-1.675Zm7.526-.834h.837v.834h.837v.837h.834v-.837h.837v-.834h.837v5.855h-.837V20.85h-.837v.837h-.834v-.837h-.837v4.184h-.837Z"/><path fill="#fff" fill-opacity=".166" d="M23.881 18.642c-6.069-8.237-7.476-14.876-7.832-16.461a175 175 0 0 0 7.832 16.461"/><path fill="url(#assembly-SVGjBYYUbYB)" d="M16.051 2.12L15.6 3.227l-.461 1.131q-.226.548-.448 1.077c-.222.529-.3.7-.448 1.053s-.3.706-.465 1.066s-.329.729-.506 1.111s-.362.778-.561 1.193l-.089.181a22 22 0 0 0 3.578 3.117a14.9 14.9 0 0 1-3.989-2.276l-.14.287c-.065.133-.144.283-.212.42l-.106.219c-.878 1.793-2.006 3.984-3.524 6.822c3.551-2 7.381-4.887 14.338-2.4a226 226 0 0 1-1.812-3.507a113 113 0 0 1-1.354-2.776c-.196-.413-.38-.818-.554-1.2s-.339-.754-.5-1.118s-.3-.727-.447-1.081s-.291-.709-.434-1.066l-.109-.277c-.408-.956-.821-1.945-1.306-3.083"/></svg><text x="238" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Assembly</text>
-<rect x="304" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="304" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c12"><rect x="304" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.54s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.54s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c12)">
-<rect x="304" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="324" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <text x="82" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C</text>
+<rect x="148" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="148" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c11"><rect x="148" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.37s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.37s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c11)">
+<rect x="148" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="168" y="420" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="assembly-SVGjBYYUbYB" x1="836.63" x2="843.802" y1="36.205" y2="14.48" gradientTransform="translate(525.922 30.249)scale(-.607)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".275"/></linearGradient></defs><path fill="#0000bf" d="M16 2c-1.246 3.056-2 5.057-3.391 8.022a22 22 0 0 0 3.591 3.134a14.9 14.9 0 0 1-4-2.283C10.43 14.579 7.646 19.855 2 30c5.186-2.994 9.012-4.648 12.691-4.966V24.2h-.834v-.837h.834v.837h1.675v-1.679h-1.675v-.834h-.834v-1.674h.834v-.834h1.675v.834h.834v.837h-.837v-.837h-1.672v1.675h1.675v.834h.834V24.2h-.837v.783c3.98.1 8.006 1.772 13.634 5.021c-.863-1.589-1.636-3.021-2.372-4.385a25.5 25.5 0 0 0-4.833-3.333A14.4 14.4 0 0 1 26.65 23.8C19.17 9.872 18.565 8.02 16 2m-5.489 17.179h1.671v.834h.837v5.021h-.837v-2.513h-1.671v2.512h-.838v-5.02h.837Zm0 .834v1.675h1.671v-1.675Zm7.526-.834h.837v.834h.837v.837h.834v-.837h.837v-.834h.837v5.855h-.837V20.85h-.837v.837h-.834v-.837h-.837v4.184h-.837Z"/><path fill="#fff" fill-opacity=".166" d="M23.881 18.642c-6.069-8.237-7.476-14.876-7.832-16.461a175 175 0 0 0 7.832 16.461"/><path fill="url(#assembly-SVGjBYYUbYB)" d="M16.051 2.12L15.6 3.227l-.461 1.131q-.226.548-.448 1.077c-.222.529-.3.7-.448 1.053s-.3.706-.465 1.066s-.329.729-.506 1.111s-.362.778-.561 1.193l-.089.181a22 22 0 0 0 3.578 3.117a14.9 14.9 0 0 1-3.989-2.276l-.14.287c-.065.133-.144.283-.212.42l-.106.219c-.878 1.793-2.006 3.984-3.524 6.822c3.551-2 7.381-4.887 14.338-2.4a226 226 0 0 1-1.812-3.507a113 113 0 0 1-1.354-2.776c-.196-.413-.38-.818-.554-1.2s-.339-.754-.5-1.118s-.3-.727-.447-1.081s-.291-.709-.434-1.066l-.109-.277c-.408-.956-.821-1.945-1.306-3.083"/></svg><text x="186" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Assembly</text>
+<rect x="252" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="252" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c12"><rect x="252" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.54s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.54s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c12)">
+<rect x="252" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="272" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -359,123 +359,138 @@
         </g>
         
   </svg>
-  <text x="342" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Haskell</text>
-<rect x="408" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="408" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c13"><rect x="408" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.01s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.01s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c13)">
-<rect x="408" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="428" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <text x="290" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Haskell</text>
+<rect x="356" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="356" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c13"><rect x="356" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.01s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.01s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c13)">
+<rect x="356" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="376" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#00599C" rx="60"/><path fill="#fff" d="M110.759 210.517C65.1254 210.517 28 173.392 28 127.759C28 82.1254 65.1254 45 110.759 45C140.204 45 167.667 60.8458 182.427 86.3533L146.611 107.079C139.224 94.3111 125.485 86.3793 110.759 86.3793C87.9416 86.3793 69.3793 104.942 69.3793 127.759C69.3793 150.575 87.9416 169.138 110.759 169.138C125.486 169.138 139.225 161.206 146.613 148.436L182.429 169.161C167.669 194.671 140.206 210.517 110.759 210.517Z"/><path fill="#fff" d="M193.517 123.161H184.321V113.965H175.127V123.161H165.931V132.356H175.127V141.552H184.321V132.356H193.517V123.161Z"/><path fill="#fff" d="M228 123.161H218.804V113.965H209.61V123.161H200.414V132.356H209.61V141.552H218.804V132.356H228V123.161Z"/></svg>
         </g>
         
   </svg>
-  <text x="446" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C++</text>
-<rect x="512" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="512" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c14"><rect x="512" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.18s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.18s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c14)">
-<rect x="512" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="532" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <text x="394" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C++</text>
+<rect x="460" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="460" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c14"><rect x="460" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.18s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.18s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c14)">
+<rect x="460" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="480" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#953CAD" rx="60"/><path fill="#fff" d="M195.436 100.668V114.142H208.91V100.668H215.647V114.142H229.12V120.879H215.647V134.352H229.12V141.089H215.647V154.563H208.91V141.089H195.436V154.563H188.699V141.089H175.226V134.352H188.699V120.879H175.226V114.142H188.699V100.668H195.436ZM208.91 120.879H195.436V134.352H208.91V120.879Z"/><path fill="#fff" d="M122.001 33C157.144 33 187.828 52.0863 204.262 80.4561L204.102 80.183L162.753 103.991C154.607 90.1977 139.672 80.8892 122.54 80.6975L122.001 80.6945C95.875 80.6945 74.6945 101.874 74.6945 127.999C74.6945 136.543 76.9723 144.552 80.9335 151.469C89.0876 165.704 104.416 175.306 122.001 175.306C139.693 175.306 155.109 165.582 163.222 151.195L163.025 151.54L204.311 175.458C188.057 203.588 157.794 222.615 123.059 222.994L122.001 223C86.746 223 55.9753 203.796 39.582 175.276C31.5791 161.353 27 145.212 27 127.999C27 75.5334 69.5323 33 122.001 33Z"/></svg>
         </g>
         
   </svg>
-  <text x="550" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C#</text>
-<rect x="616" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="616" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c15"><rect x="616" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.35s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.35s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c15)">
-<rect x="616" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="636" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <text x="498" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">C#</text>
+<rect x="564" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="564" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c15"><rect x="564" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.35s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.35s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c15)">
+<rect x="564" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="584" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#00B4E0" rx="60"/><path fill="#fff" d="M40.5 113.234C40.1 113.234 40 113.034 40.2 112.734L42.3 110.034C42.5 109.734 43 109.534 43.4 109.534H79.1C79.5 109.534 79.6 109.834 79.4 110.134L77.7 112.734C77.5 113.034 77 113.334 76.7 113.334L40.5 113.234Z"/><path fill="#fff" d="M25.4 122.434C25 122.434 24.9 122.234 25.1 121.934L27.2 119.234C27.4 118.934 27.9 118.734 28.3 118.734H73.9C74.3 118.734 74.5 119.034 74.4 119.334L73.6 121.734C73.5 122.134 73.1 122.334 72.7 122.334L25.4 122.434Z"/><path fill="#fff" d="M49.6 131.634C49.2 131.634 49.1 131.334 49.3 131.034L50.7 128.534C50.9 128.234 51.3 127.934 51.7 127.934H71.7C72.1 127.934 72.3 128.234 72.3 128.634L72.1 131.034C72.1 131.434 71.7 131.734 71.4 131.734L49.6 131.634Z"/><path fill="#fff" d="M153.4 111.434C147.1 113.034 142.8 114.234 136.6 115.834C135.1 116.234 135 116.334 133.7 114.834C132.2 113.134 131.1 112.034 129 111.034C122.7 107.934 116.6 108.834 110.9 112.534C104.1 116.934 100.6 123.434 100.7 131.534C100.8 139.534 106.3 146.134 114.2 147.234C121 148.134 126.7 145.734 131.2 140.634C132.1 139.534 132.9 138.334 133.9 136.934C130.3 136.934 125.8 136.934 114.6 136.934C112.5 136.934 112 135.634 112.7 133.934C114 130.834 116.4 125.634 117.8 123.034C118.1 122.434 118.8 121.434 120.3 121.434C125.4 121.434 144.2 121.434 156.7 121.434C156.5 124.134 156.5 126.834 156.1 129.534C155 136.734 152.3 143.334 147.9 149.134C140.7 158.634 131.3 164.534 119.4 166.134C109.6 167.434 100.5 165.534 92.5 159.534C85.1 153.934 80.9 146.534 79.8 137.334C78.5 126.434 81.7 116.634 88.3 108.034C95.4 98.7343 104.8 92.8343 116.3 90.7343C125.7 89.0343 134.7 90.1343 142.8 95.6343C148.1 99.1343 151.9 103.934 154.4 109.734C155 110.634 154.6 111.134 153.4 111.434Z"/><path fill="#fff" d="M186.5 166.734C177.4 166.534 169.1 163.934 162.1 157.934C156.2 152.834 152.5 146.334 151.3 138.634C149.5 127.334 152.6 117.334 159.4 108.434C166.7 98.8343 175.5 93.8343 187.4 91.7343C197.6 89.9343 207.2 90.9343 215.9 96.8343C223.8 102.234 228.7 109.534 230 119.134C231.7 132.634 227.8 143.634 218.5 153.034C211.9 159.734 203.8 163.934 194.5 165.834C191.8 166.334 189.1 166.434 186.5 166.734ZM210.3 126.334C210.2 125.034 210.2 124.034 210 123.034C208.2 113.134 199.1 107.534 189.6 109.734C180.3 111.834 174.3 117.734 172.1 127.134C170.3 134.934 174.1 142.834 181.3 146.034C186.8 148.434 192.3 148.134 197.6 145.434C205.5 141.334 209.8 134.934 210.3 126.334Z"/></svg>
         </g>
         
   </svg>
-  <text x="654" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Go</text>
-<rect x="720" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="720" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c16"><rect x="720" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.52s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.52s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c16)">
-<rect x="720" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="740" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <text x="602" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Go</text>
+<rect x="668" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="668" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c16"><rect x="668" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.52s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.52s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c16)">
+<rect x="668" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="688" y="420" width="36" height="36" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60"/><path fill="#fff" d="M49.158 100.246H77.566C85.904 100.316 91.946 102.72 95.692 107.454C99.438 112.188 100.674 118.654 99.402 126.852C98.908 130.598 97.812 134.272 96.116 137.876C94.49 141.48 92.23 144.73 89.332 147.628C85.798 151.302 82.018 153.634 77.99 154.624C73.962 155.614 69.792 156.108 65.482 156.108H52.762L48.734 176.248H34L49.158 100.246V100.246ZM61.56 112.33L55.2 144.13C55.624 144.2 56.048 144.236 56.472 144.236C56.966 144.236 57.462 144.236 57.956 144.236C64.74 144.306 70.394 143.636 74.916 142.222C79.438 140.738 82.478 135.58 84.032 126.746C85.304 119.326 84.032 115.05 80.216 113.92C76.47 112.79 71.772 112.26 66.118 112.33C65.27 112.4 64.458 112.436 63.68 112.436C62.974 112.436 62.232 112.436 61.454 112.436L61.56 112.33"/><path fill="#fff" d="M116.186 80H130.814L126.68 100.246H139.824C147.032 100.388 152.402 101.872 155.936 104.698C159.54 107.524 160.6 112.896 159.116 120.81L152.014 156.108H137.174L143.958 122.4C144.664 118.866 144.452 116.358 143.322 114.874C142.192 113.39 139.754 112.648 136.008 112.648L124.242 112.542L115.55 156.108H100.922L116.186 80Z"/><path fill="#fff" d="M174.824 100.246H203.232C211.57 100.316 217.612 102.72 221.358 107.454C225.104 112.188 226.34 118.654 225.068 126.852C224.574 130.598 223.478 134.272 221.782 137.876C220.156 141.48 217.896 144.73 214.998 147.628C211.464 151.302 207.684 153.634 203.656 154.624C199.628 155.614 195.458 156.108 191.148 156.108H178.428L174.4 176.248H159.666L174.824 100.246V100.246ZM187.226 112.33L180.866 144.13C181.29 144.2 181.714 144.236 182.138 144.236C182.632 144.236 183.128 144.236 183.622 144.236C190.406 144.306 196.06 143.636 200.582 142.222C205.104 140.738 208.144 135.58 209.698 126.746C210.97 119.326 209.698 115.05 205.882 113.92C202.136 112.79 197.438 112.26 191.784 112.33C190.936 112.4 190.124 112.436 189.346 112.436C188.64 112.436 187.898 112.436 187.12 112.436L187.226 112.33"/></svg>
         </g>
         
   </svg>
-  <text x="758" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">PHP</text>
-<rect x="824" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="824" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c17"><rect x="824" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="0.99s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="0.99s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c17)">
-<rect x="824" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="844" y="420" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="#ffda44" d="M8.562 15.256A21.2 21.2 0 0 0 16 16.449a21.2 21.2 0 0 0 7.438-1.194c1.864-.727 2.525-1.535 2.525-2V9.7a10.4 10.4 0 0 1-2.084 1.076A22.3 22.3 0 0 1 16 12.078a22.4 22.4 0 0 1-7.879-1.3A10.3 10.3 0 0 1 6.037 9.7v3.55c0 .474.663 1.278 2.525 2.006m0 6.705a15.6 15.6 0 0 0 2.6.741a25 25 0 0 0 4.838.453a25 25 0 0 0 4.838-.452a15.6 15.6 0 0 0 2.6-.741c1.864-.727 2.525-1.535 2.525-2v-3.39a10.7 10.7 0 0 1-1.692.825A23.5 23.5 0 0 1 16 18.74a23.5 23.5 0 0 1-8.271-1.348a11 11 0 0 1-1.692-.825v3.393c0 .466.663 1.271 2.525 2.001M16 30c5.5 0 9.963-1.744 9.963-3.894v-2.837a10.5 10.5 0 0 1-1.535.762l-.157.063A23.5 23.5 0 0 1 16 25.445a23.4 23.4 0 0 1-8.271-1.351l-.157-.063a10.5 10.5 0 0 1-1.535-.762v2.837C6.037 28.256 10.5 30 16 30"/><ellipse cx="16" cy="5.894" fill="#ffda44" rx="9.963" ry="3.894"/></svg><text x="862" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">SQL</text>
-<rect x="928" y="402" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="391" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="380" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="369" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="358" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="347" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="336" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="325" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="314" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="303" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="292" width="76" height="8" rx="2" fill="#14233a"/>
-<rect x="928" y="281" width="76" height="8" rx="2" fill="#14233a"/>
-<clipPath id="c18"><rect x="928" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.16s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.16s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c18)">
-<rect x="928" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
-</g><svg x="948" y="420" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><radialGradient id="prolog-SVGXgKiKesm" cx="1341.25" cy="-3396.866" r="18.299" gradientTransform="translate(-1327.077 3405.935)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".181" stop-color="#fbfbfb"/><stop offset=".365" stop-color="#efeff0"/><stop offset=".552" stop-color="#dadbdc"/><stop offset=".738" stop-color="#bebfc2"/><stop offset=".824" stop-color="#aeb0b3"/></radialGradient><radialGradient id="prolog-SVGqjib9bYl" cx="6.678" cy="84.74" r="15.554" gradientTransform="matrix(1.072 0 0 1.166 -1.884 -86.154)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fafdff"/><stop offset=".079" stop-color="#eef5fa"/><stop offset=".22" stop-color="#cfdfec"/><stop offset=".407" stop-color="#9dbbd5"/><stop offset=".631" stop-color="#588ab5"/><stop offset=".745" stop-color="#326fa4"/><stop offset=".799" stop-color="#2b6698"/><stop offset=".897" stop-color="#174e78"/><stop offset=".994" stop-color="#003152"/></radialGradient><radialGradient id="prolog-SVGcl5BZuto" cx="11.241" cy="-9.897" r="16.594" gradientTransform="matrix(1 0 0 1.062 0 22.631)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd540"/><stop offset=".667" stop-color="#ec1c24"/><stop offset=".994" stop-color="#760000"/></radialGradient><radialGradient id="prolog-SVGphL9NdbX" cx="12.286" cy="26.127" r="2.083" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#dddfe0"/><stop offset=".174" stop-color="#d9dbdc"/><stop offset=".351" stop-color="#cdcfd0"/><stop offset=".531" stop-color="#b8babb"/><stop offset=".711" stop-color="#9c9e9f"/><stop offset=".891" stop-color="#78797b"/><stop offset="1" stop-color="#5e5f61"/></radialGradient><radialGradient id="prolog-SVGuuqEwbkS" cx="19.064" cy="26.127" r="2.083" href="#prolog-SVGphL9NdbX"/><radialGradient id="prolog-SVGXEo3PdHj" cx="15.434" cy="16.191" r="2.687" gradientTransform="translate(0 .461)" href="#prolog-SVGphL9NdbX"/></defs><circle cx="16" cy="16" r="14" fill="url(#prolog-SVGXgKiKesm)" transform="rotate(-42.265 16 16)"/><path fill="url(#prolog-SVGqjib9bYl)" d="M19.938 6.309a9.8 9.8 0 0 0-6.5-2.339c-4.874 0-9.664 3.73-10.033 10.991c-.4 7.8 4.75 12.862 12 12.862c10.733 0 16.672-9.78 10.027-20.388c4.671 10.6-.527 17.279-7.236 17.279c-5.441 0-9.61-3.651-9.61-10.345c-.004-9.66 7.237-10.33 11.352-8.06"/><path fill="url(#prolog-SVGcl5BZuto)" d="M22.7 10.415c-.293-.94-.645-2.788.634-3.86a3.73 3.73 0 0 0-3.844 1.534A9.16 9.16 0 0 0 12 8.1a3.73 3.73 0 0 0-3.848-1.545c1.309 1.1.91 3.005.614 3.923A10.52 10.52 0 0 0 6.1 17.524c0 2.174 1.4 4.645 1.675 7.955l1.768-1.532a11.74 11.74 0 0 0 6.212 1.433a11.74 11.74 0 0 0 6.212-1.433l1.769 1.532c.28-3.31 1.675-5.781 1.675-7.955a10.5 10.5 0 0 0-2.711-7.109"/><path fill="url(#prolog-SVGphL9NdbX)" d="M10.722 27.867a1.621 1.621 0 1 1 3.24 0v.053a2.234 2.234 0 1 0-3.228.126a1 1 0 0 1-.012-.179"/><path fill="url(#prolog-SVGuuqEwbkS)" d="M20.629 27.867a1.621 1.621 0 1 0-3.24 0v.053a2.234 2.234 0 1 1 3.228.126a2 2 0 0 0 .012-.179"/><path fill="#231f20" d="M8.346 18.4c-.132.667-.971.877-.971.877a1.36 1.36 0 0 1-.566-1.177a2.93 2.93 0 0 0 .443 1.793A2.93 2.93 0 0 0 8.346 18.4m1.662.337c-.132.667-.972.877-.972.877a1.36 1.36 0 0 1-.566-1.182a2.93 2.93 0 0 0 .444 1.793a2.93 2.93 0 0 0 1.094-1.488m-1.175 1.512c-.132.667-.971.877-.971.877a1.36 1.36 0 0 1-.562-1.182a2.93 2.93 0 0 0 .443 1.793a2.93 2.93 0 0 0 1.09-1.488m1.667.334c-.132.667-.971.877-.971.877a1.36 1.36 0 0 1-.566-1.182a2.93 2.93 0 0 0 .437 1.794a2.93 2.93 0 0 0 1.1-1.489m-1.172 1.538c-.132.667-.972.877-.972.877a1.36 1.36 0 0 1-.565-1.182a2.93 2.93 0 0 0 .443 1.793a2.93 2.93 0 0 0 1.094-1.488m2.336-3.051c-.132.667-.972.877-.972.877a1.36 1.36 0 0 1-.565-1.182a2.93 2.93 0 0 0 .443 1.793a2.93 2.93 0 0 0 1.094-1.488m11.493-.67c.132.667.971.877.971.877a1.36 1.36 0 0 0 .566-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.094-1.488m-1.662.337c.132.667.972.877.972.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.444 1.793a2.93 2.93 0 0 1-1.093-1.488m1.174 1.512c.132.667.971.877.971.877a1.36 1.36 0 0 0 .566-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.094-1.488m-1.661.334c.132.667.971.877.971.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.093-1.488m1.167 1.538c.132.667.972.877.972.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.444 1.793a2.93 2.93 0 0 1-1.093-1.488m-2.337-3.051c.132.667.972.877.972.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.094-1.488" opacity=".53"/><circle cx="11.339" cy="14.074" r="3.816" fill="#fff"/><circle cx="12.13" cy="14.446" r="1.861" fill="#bdbfc1"/><circle cx="12.13" cy="14.446" r="1.191" fill="#231f20"/><circle cx="11.603" cy="14.027" r=".357" fill="#fff"/><circle cx="20.112" cy="14.074" r="3.816" fill="#fff"/><circle cx="20.903" cy="14.446" r="1.861" fill="#bdbfc1"/><circle cx="20.903" cy="14.446" r="1.191" fill="#231f20"/><circle cx="20.375" cy="14.027" r=".357" fill="#fff"/><path fill="url(#prolog-SVGXEo3PdHj)" d="M15.706 21.52c0-1.412 2.157-3.413 2.157-4.887a2.157 2.157 0 0 0-4.313 0c0 1.474 2.156 3.475 2.156 4.887"/></svg><text x="966" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Prolog</text>
+  <text x="706" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">PHP</text>
+<rect x="772" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="772" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c17"><rect x="772" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="0.99s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="0.99s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c17)">
+<rect x="772" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="792" y="420" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="#ffda44" d="M8.562 15.256A21.2 21.2 0 0 0 16 16.449a21.2 21.2 0 0 0 7.438-1.194c1.864-.727 2.525-1.535 2.525-2V9.7a10.4 10.4 0 0 1-2.084 1.076A22.3 22.3 0 0 1 16 12.078a22.4 22.4 0 0 1-7.879-1.3A10.3 10.3 0 0 1 6.037 9.7v3.55c0 .474.663 1.278 2.525 2.006m0 6.705a15.6 15.6 0 0 0 2.6.741a25 25 0 0 0 4.838.453a25 25 0 0 0 4.838-.452a15.6 15.6 0 0 0 2.6-.741c1.864-.727 2.525-1.535 2.525-2v-3.39a10.7 10.7 0 0 1-1.692.825A23.5 23.5 0 0 1 16 18.74a23.5 23.5 0 0 1-8.271-1.348a11 11 0 0 1-1.692-.825v3.393c0 .466.663 1.271 2.525 2.001M16 30c5.5 0 9.963-1.744 9.963-3.894v-2.837a10.5 10.5 0 0 1-1.535.762l-.157.063A23.5 23.5 0 0 1 16 25.445a23.4 23.4 0 0 1-8.271-1.351l-.157-.063a10.5 10.5 0 0 1-1.535-.762v2.837C6.037 28.256 10.5 30 16 30"/><ellipse cx="16" cy="5.894" fill="#ffda44" rx="9.963" ry="3.894"/></svg><text x="810" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">SQL</text>
+<rect x="876" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="876" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c18"><rect x="876" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.16s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.16s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c18)">
+<rect x="876" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="896" y="420" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><radialGradient id="prolog-SVGXgKiKesm" cx="1341.25" cy="-3396.866" r="18.299" gradientTransform="translate(-1327.077 3405.935)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".181" stop-color="#fbfbfb"/><stop offset=".365" stop-color="#efeff0"/><stop offset=".552" stop-color="#dadbdc"/><stop offset=".738" stop-color="#bebfc2"/><stop offset=".824" stop-color="#aeb0b3"/></radialGradient><radialGradient id="prolog-SVGqjib9bYl" cx="6.678" cy="84.74" r="15.554" gradientTransform="matrix(1.072 0 0 1.166 -1.884 -86.154)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fafdff"/><stop offset=".079" stop-color="#eef5fa"/><stop offset=".22" stop-color="#cfdfec"/><stop offset=".407" stop-color="#9dbbd5"/><stop offset=".631" stop-color="#588ab5"/><stop offset=".745" stop-color="#326fa4"/><stop offset=".799" stop-color="#2b6698"/><stop offset=".897" stop-color="#174e78"/><stop offset=".994" stop-color="#003152"/></radialGradient><radialGradient id="prolog-SVGcl5BZuto" cx="11.241" cy="-9.897" r="16.594" gradientTransform="matrix(1 0 0 1.062 0 22.631)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd540"/><stop offset=".667" stop-color="#ec1c24"/><stop offset=".994" stop-color="#760000"/></radialGradient><radialGradient id="prolog-SVGphL9NdbX" cx="12.286" cy="26.127" r="2.083" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#dddfe0"/><stop offset=".174" stop-color="#d9dbdc"/><stop offset=".351" stop-color="#cdcfd0"/><stop offset=".531" stop-color="#b8babb"/><stop offset=".711" stop-color="#9c9e9f"/><stop offset=".891" stop-color="#78797b"/><stop offset="1" stop-color="#5e5f61"/></radialGradient><radialGradient id="prolog-SVGuuqEwbkS" cx="19.064" cy="26.127" r="2.083" href="#prolog-SVGphL9NdbX"/><radialGradient id="prolog-SVGXEo3PdHj" cx="15.434" cy="16.191" r="2.687" gradientTransform="translate(0 .461)" href="#prolog-SVGphL9NdbX"/></defs><circle cx="16" cy="16" r="14" fill="url(#prolog-SVGXgKiKesm)" transform="rotate(-42.265 16 16)"/><path fill="url(#prolog-SVGqjib9bYl)" d="M19.938 6.309a9.8 9.8 0 0 0-6.5-2.339c-4.874 0-9.664 3.73-10.033 10.991c-.4 7.8 4.75 12.862 12 12.862c10.733 0 16.672-9.78 10.027-20.388c4.671 10.6-.527 17.279-7.236 17.279c-5.441 0-9.61-3.651-9.61-10.345c-.004-9.66 7.237-10.33 11.352-8.06"/><path fill="url(#prolog-SVGcl5BZuto)" d="M22.7 10.415c-.293-.94-.645-2.788.634-3.86a3.73 3.73 0 0 0-3.844 1.534A9.16 9.16 0 0 0 12 8.1a3.73 3.73 0 0 0-3.848-1.545c1.309 1.1.91 3.005.614 3.923A10.52 10.52 0 0 0 6.1 17.524c0 2.174 1.4 4.645 1.675 7.955l1.768-1.532a11.74 11.74 0 0 0 6.212 1.433a11.74 11.74 0 0 0 6.212-1.433l1.769 1.532c.28-3.31 1.675-5.781 1.675-7.955a10.5 10.5 0 0 0-2.711-7.109"/><path fill="url(#prolog-SVGphL9NdbX)" d="M10.722 27.867a1.621 1.621 0 1 1 3.24 0v.053a2.234 2.234 0 1 0-3.228.126a1 1 0 0 1-.012-.179"/><path fill="url(#prolog-SVGuuqEwbkS)" d="M20.629 27.867a1.621 1.621 0 1 0-3.24 0v.053a2.234 2.234 0 1 1 3.228.126a2 2 0 0 0 .012-.179"/><path fill="#231f20" d="M8.346 18.4c-.132.667-.971.877-.971.877a1.36 1.36 0 0 1-.566-1.177a2.93 2.93 0 0 0 .443 1.793A2.93 2.93 0 0 0 8.346 18.4m1.662.337c-.132.667-.972.877-.972.877a1.36 1.36 0 0 1-.566-1.182a2.93 2.93 0 0 0 .444 1.793a2.93 2.93 0 0 0 1.094-1.488m-1.175 1.512c-.132.667-.971.877-.971.877a1.36 1.36 0 0 1-.562-1.182a2.93 2.93 0 0 0 .443 1.793a2.93 2.93 0 0 0 1.09-1.488m1.667.334c-.132.667-.971.877-.971.877a1.36 1.36 0 0 1-.566-1.182a2.93 2.93 0 0 0 .437 1.794a2.93 2.93 0 0 0 1.1-1.489m-1.172 1.538c-.132.667-.972.877-.972.877a1.36 1.36 0 0 1-.565-1.182a2.93 2.93 0 0 0 .443 1.793a2.93 2.93 0 0 0 1.094-1.488m2.336-3.051c-.132.667-.972.877-.972.877a1.36 1.36 0 0 1-.565-1.182a2.93 2.93 0 0 0 .443 1.793a2.93 2.93 0 0 0 1.094-1.488m11.493-.67c.132.667.971.877.971.877a1.36 1.36 0 0 0 .566-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.094-1.488m-1.662.337c.132.667.972.877.972.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.444 1.793a2.93 2.93 0 0 1-1.093-1.488m1.174 1.512c.132.667.971.877.971.877a1.36 1.36 0 0 0 .566-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.094-1.488m-1.661.334c.132.667.971.877.971.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.093-1.488m1.167 1.538c.132.667.972.877.972.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.444 1.793a2.93 2.93 0 0 1-1.093-1.488m-2.337-3.051c.132.667.972.877.972.877a1.36 1.36 0 0 0 .565-1.182a2.93 2.93 0 0 1-.443 1.793a2.93 2.93 0 0 1-1.094-1.488" opacity=".53"/><circle cx="11.339" cy="14.074" r="3.816" fill="#fff"/><circle cx="12.13" cy="14.446" r="1.861" fill="#bdbfc1"/><circle cx="12.13" cy="14.446" r="1.191" fill="#231f20"/><circle cx="11.603" cy="14.027" r=".357" fill="#fff"/><circle cx="20.112" cy="14.074" r="3.816" fill="#fff"/><circle cx="20.903" cy="14.446" r="1.861" fill="#bdbfc1"/><circle cx="20.903" cy="14.446" r="1.191" fill="#231f20"/><circle cx="20.375" cy="14.027" r=".357" fill="#fff"/><path fill="url(#prolog-SVGXEo3PdHj)" d="M15.706 21.52c0-1.412 2.157-3.413 2.157-4.887a2.157 2.157 0 0 0-4.313 0c0 1.474 2.156 3.475 2.156 4.887"/></svg><text x="914" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">Prolog</text>
+<rect x="980" y="402" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="391" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="380" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="369" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="358" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="347" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="336" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="325" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="314" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="303" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="292" width="76" height="8" rx="2" fill="#14233a"/>
+<rect x="980" y="281" width="76" height="8" rx="2" fill="#14233a"/>
+<clipPath id="c19"><rect x="980" width="76" y="400" height="11"><animate attributeName="y" values="400;405;401;407;400" dur="1.33s" repeatCount="indefinite"/><animate attributeName="height" values="11;6;10;4;11" dur="1.33s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#c19)">
+<rect x="980" y="402" width="76" height="8" rx="2" fill="#0e75b6"/>
+</g><svg x="1000" y="420" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="#f1662a" d="m20.42 21.157l2.211 2.211L30 16l-7.369-7.369l-2.211 2.212L25.58 16Zm-8.84-10.314L9.369 8.631L2 16l7.369 7.369l2.211-2.211L6.42 16Zm5.831-3.166l1.6.437l-4.42 16.209l-1.6-.437z"/></svg><text x="1018" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">XML</text>
 </svg>
