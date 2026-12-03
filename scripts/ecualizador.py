@@ -1,4 +1,4 @@
-import base64, collections, json, os, urllib.request
+import collections, json, os, re, urllib.request
 
 USER = 'JuanGuayazanC'
 
@@ -14,10 +14,22 @@ ICONS = {'Python': 'python', 'Java': 'java', 'R': 'r', 'C': 'c', 'C++': 'cpp', '
          'Haskell': 'haskell', 'JavaScript': 'js', 'TypeScript': 'ts', 'HTML': 'html', 'CSS': 'css', 'PHP': 'php',
          'Bash': 'bash', 'SQL': 'sql', 'PL/SQL': 'plsql', 'Assembly': 'assembly', 'LaTeX': 'latex', 'Prolog': 'prolog'}
 
-def icon(name):
-    # incrustado: un SVG mostrado como imagen no puede cargar archivos externos
-    with open(f'assets/icons/{ICONS[name]}.svg', 'rb') as f:
-        return 'data:image/svg+xml;base64,' + base64.b64encode(f.read()).decode()
+def icon(name, x, y, size=36):
+    # el SVG se copia dentro: como imagen incrustada GitHub no lo dibuja
+    key = ICONS[name]
+    with open(f'assets/icons/{key}.svg', encoding='utf-8') as f:
+        svg = f.read()
+    svg = svg[svg.index('<svg'):]
+    # ids y clases unicos por icono para que no choquen entre si
+    for old in set(re.findall(r'\sid="([^"]+)"', svg)):
+        new = f'{key}-{old}'
+        svg = svg.replace(f'id="{old}"', f'id="{new}"').replace(f'url(#{old})', f'url(#{new})').replace(f'href="#{old}"', f'href="#{new}"')
+    for old in set(c for v in re.findall(r'class="([^"]+)"', svg) for c in v.split()):
+        svg = re.sub(rf'\.{re.escape(old)}', f'.{key}-{old}', svg)
+    svg = re.sub(r'class="([^"]+)"', lambda m: 'class="' + ' '.join(f'{key}-{c}' for c in m[1].split()) + '"', svg)
+    end = svg.index('>')
+    head = re.sub(r'\s(width|height|x|y)="[^"]*"', '', svg[:end])
+    return f'<svg x="{x}" y="{y}" width="{size}" height="{size}"' + head[4:] + svg[end:]
 
 ALIAS = {'TeX': 'LaTeX', 'PLSQL': 'PL/SQL', 'PLpgSQL': 'SQL', 'TSQL': 'SQL', 'Shell': 'Bash'}
 
@@ -58,7 +70,7 @@ for i, k in enumerate(order):
     for j in range(n):
         color = '#00ffd0' if j > 8 else '#00c6ff' if j > 3 else '#0e75b6'
         s.append(f'<rect x="{x}" y="{base - 8 - j * 11}" width="76" height="8" rx="2" fill="{color}"/>')
-    s.append(f'</g><image x="{x + 20}" y="{base + 10}" width="36" height="36" href="{icon(k)}"/>'
+    s.append(f'</g>{icon(k, x + 20, base + 10)}'
              f'<text x="{x + 38}" y="{base + 64}" {F} font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">{k}</text>')
 s.append('</svg>')
 open('assets/ecualizador.svg', 'w', encoding='utf-8').write('\n'.join(s))
