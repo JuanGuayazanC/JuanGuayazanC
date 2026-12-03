@@ -3,6 +3,14 @@
 </div>
 
 <div align="center">
+
+**🎯 Busco práctica profesional en Backend y Datos**<br/>
+<code>Java · Spring Boot · SQL/PL-SQL</code> para construir servicios · <code>Python · R</code> para analizar datos<br/>
+📍 Bogotá, Colombia
+
+</div>
+
+<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Estudiante+de+Ing.+de+Sistemas+%F0%9F%8E%93;Desarrollo+Web+%7C+Bases+de+Datos+%7C+Ciencia+de+Datos;Always+building+things+that+matter+%F0%9F%9A%80;El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1" alt="Typing SVG" />
 </div>
 
@@ -10,8 +18,6 @@
 
 <div align="center">
   <img src="https://img.shields.io/github/followers/JuanGuayazanC?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=0e75b6" />
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=JuanGuayazanC&style=for-the-badge&color=0e75b6&label=VISITAS" />
   &nbsp;
   <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -28,12 +34,6 @@
 <p align="center">
   <img src="assets/whoami.svg" width="960" alt="Terminal con el perfil de Juan Sebastián Guayazán Clavijo" />
 </p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400" />
-</div>
-
-<br/>
 
 <table>
 <tr>
@@ -74,6 +74,10 @@ const juan = {
 
 ---
 
+> 👇 **Mis proyectos destacados están fijados (Pinned) al final de esta página.**
+
+---
+
 ## 🛠️ Tech Stack · `$ cat tech-stack.yaml`
 
 <br/>
@@ -103,7 +107,7 @@ const juan = {
         <img src="https://api.iconify.design/vscode-icons/file-type-prolog.svg" width="45" height="45" /><br>
         <sub><code>Python · Java · R · C · C++ · C# · Go · Haskell · JavaScript · TypeScript · HTML · CSS · PHP · Bash · SQL · PL/SQL · Assembly · LaTeX · Prolog</code></sub>
       </td>
-      <td width="50%" valign="top"><code>├─ ⚙ frameworks_backend:</code><br><br>
+      <td width="50%" valign="top"><code>├─ ⚙ frameworks:</code><br><br>
         <!-- Spring, React, Maven, Kafka, Redis -->
         <img src="https://skillicons.dev/icons?i=spring,react,maven,kafka,redis&theme=dark" /><br>
         <sub><code>Spring · React · Maven · Kafka · Redis</code></sub>
@@ -177,12 +181,6 @@ const juan = {
 
 ## 🌱 Actualmente Aprendiendo · `$ ls ~/learning`
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="120" />
-</div>
-
-<br/>
-
 <table>
 <tr>
 <td width="50%">
@@ -211,12 +209,6 @@ const juan = {
 ## 📊 GitHub Stats · `$ git shortlog --stat`
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" />
-</div>
-
-<br/>
-
-<div align="center">
   <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&show=reviews,prs_merged,prs_merged_percentage" height="200" />
   <img src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=JuanGuayazanC&layout=compact&theme=tokyonight&hide_border=true&langs_count=12&count_private=true" height="200" />
 </div>
@@ -227,43 +219,7 @@ const juan = {
 
 ---
 
-## 🏆 Trofeos
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" />
-</div>
-
----
-
-## 📈 Actividad
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6" />
-</div>
-
----
-
-## 💳 Resumen del Perfil
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" />
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" />
-</div>
-
----
-
 ## 📫 Conecta Conmigo · `$ connect --socials`
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600" />
-</div>
-
-<br/>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
