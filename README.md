@@ -3,10 +3,7 @@
 </div>
 
 <div align="center">
-
-**Hola, soy Juan Sebastián 👋** — estudiante de Ingeniería de Sistemas en Bogotá.<br/>
-Construyo servicios con <code>Java · Spring Boot · SQL</code> y exploro datos con <code>Python · R</code>.
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Juan+Sebasti%C3%A1n+Guayaz%C3%A1n+Clavijo;Estudiante+de+Ing.+de+Sistemas+%F0%9F%8E%93;Desarrollo+Web+%7C+Bases+de+Datos+%7C+Ciencia+de+Datos;Always+building+things+that+matter+%F0%9F%9A%80;El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1" alt="Typing SVG" />
 </div>
 
 
@@ -64,12 +61,14 @@ const juan = {
         <img src="https://skillicons.dev/icons?i=latex&theme=dark" />
         <!-- Prolog -->
         <img src="https://api.iconify.design/vscode-icons/file-type-prolog.svg" width="45" height="45" /><br>
-        <sub><code>Python · Java · R · C · C++ · C# · Go · Haskell · JavaScript · TypeScript · HTML · CSS · PHP · Bash · SQL · PL/SQL · Assembly · LaTeX · Prolog</code></sub>
+        <sub><code>Python · Java · R · C · C++ · C# · Go · Haskell · JavaScript · TypeScript · HTML · CSS · PHP · Bash · SQL · PL/SQL · Assembly · LaTeX · Prolog · XML</code></sub>
       </td>
       <td width="50%" valign="top"><code>├─ ⚙ frameworks:</code><br><br>
         <!-- Spring, React, Maven, Kafka, Redis -->
-        <img src="https://skillicons.dev/icons?i=spring,react,maven,kafka,redis&theme=dark" /><br>
-        <sub><code>Spring · React · Maven · Kafka · Redis</code></sub>
+        <img src="https://skillicons.dev/icons?i=spring,react,maven,kafka,redis&theme=dark" />
+        <!-- JUnit -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="45" height="45" /><br>
+        <sub><code>Spring Boot · React · Maven · Kafka · Redis · JUnit · Lombok</code></sub>
       </td>
     </tr>
     <tr>
@@ -87,7 +86,7 @@ const juan = {
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="45" height="45" />
         <!-- RStudio -->
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" /><br>
-        <sub><code>TensorFlow · Anaconda · Jupyter · RStudio</code></sub>
+        <sub><code>TensorFlow · Anaconda · Jupyter · RStudio · R Markdown · Shiny</code></sub>
       </td>
     </tr>
     <tr>
@@ -103,8 +102,10 @@ const juan = {
         <!-- Atlassian: Jira -->
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" />
         <!-- Figma, Vercel, Docker, Postman -->
-        <img src="https://skillicons.dev/icons?i=figma,vercel,docker,postman&theme=dark" /><br>
-        <sub><code>Git · GitHub · GitHub Actions · IntelliJ IDEA · PyCharm · DataGrip · VS Code · Azure · Jira · Figma · Vercel · Docker · Postman</code></sub>
+        <img src="https://skillicons.dev/icons?i=figma,vercel,docker,postman&theme=dark" />
+        <!-- Eclipse -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
+        <sub><code>Git · GitHub · GitHub Actions · IntelliJ IDEA · PyCharm · DataGrip · VS Code · Azure · Jira · Figma · Vercel · Docker · Postman · Eclipse · BlueJ · Oracle SQL Developer · Astah</code></sub>
       </td>
     </tr>
   </tbody>
@@ -218,3 +219,7 @@ const juan = {
 <br/>
 
 <p align="center"><code>juan:~$ exit · gracias por pasar 👋</code></p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0e75b6&height=130&section=footer&animation=fadeIn" />
+</div>
