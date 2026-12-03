@@ -9,22 +9,6 @@ Construyo servicios con <code>Java · Spring Boot · SQL</code> y exploro datos 
 
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Estudiante+de+Ing.+de+Sistemas+%F0%9F%8E%93;Desarrollo+Web+%7C+Bases+de+Datos+%7C+Ciencia+de+Datos;Always+building+things+that+matter+%F0%9F%9A%80;El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/github/followers/JuanGuayazanC?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=0e75b6" />
-  &nbsp;
-  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</div>
-
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
-
 
 ---
 
@@ -34,46 +18,19 @@ Construyo servicios con <code>Java · Spring Boot · SQL</code> y exploro datos 
   <img src="assets/whoami.svg" width="960" alt="Terminal con el perfil de Juan Sebastián Guayazán Clavijo" />
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 Perfil
-
-🎓 **Estudiante de Ingeniería de Sistemas**
-
-📍 *Escuela Colombiana de Ingeniería Julio Garavito*
-
-🇨🇴 *Bogotá, Colombia*
-
-💡 **Me motiva** que los problemas de la vida
-se puedan solucionar a través de la tecnología
-
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 En código
-
 ```typescript
 const juan = {
-  rasgos   : ["Disciplinado", "Analítico",
-              "Carismático", "Orientado al aprendizaje"],
-  valores  : ["Liderazgo", "Comunicación", "Aprendizaje"],
-  agilidad : ["Scrum", "Kanban"],
-  hobbies  : ["Patinaje de carreras 🛼", "Música 🎵"],
-  mentalidad: "Los problemas tienen solución tecnológica 💡",
-  objetivo : "Impactar vidas a través del software 🚀"
+  carrera    : "Ingeniería de Sistemas",
+  universidad: "Escuela Colombiana de Ingeniería Julio Garavito",
+  ubicacion  : "Bogotá, Colombia 🇨🇴",
+  rasgos     : ["Disciplinado", "Analítico", "Carismático", "Orientado al aprendizaje"],
+  valores    : ["Liderazgo", "Comunicación", "Aprendizaje"],
+  agilidad   : ["Scrum", "Kanban"],
+  hobbies    : ["Patinaje de carreras 🛼", "Música 🎵"],
+  mentalidad : "Los problemas de la vida tienen solución tecnológica 💡",
+  objetivo   : "Impactar vidas a través del software 🚀"
 };
 ```
-
-</td>
-</tr>
-</table>
-
----
-
-> 👇 **Mis proyectos destacados están fijados (Pinned) al final de esta página.**
 
 ---
 
@@ -205,15 +162,26 @@ const juan = {
 
 ---
 
+## 📂 Proyectos · `$ ls ~/projects`
+
+<p align="center"><code>→ mis proyectos destacados están fijados (Pinned) justo debajo de este README</code></p>
+
+---
+
 ## 📊 GitHub Stats · `$ git shortlog --stat`
 
 <div align="center">
   <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&show=reviews,prs_merged,prs_merged_percentage" height="200" />
-  <img src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=JuanGuayazanC&layout=compact&theme=tokyonight&hide_border=true&langs_count=12&count_private=true" height="200" />
 </div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" />
+</div>
+
+<div align="center">
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
+
 </div>
 
 ---
@@ -236,6 +204,4 @@ const juan = {
 
 <br/>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0e75b6&height=130&section=footer&animation=fadeIn" />
-</div>
+<p align="center"><code>juan:~$ exit · gracias por pasar 👋</code></p>
