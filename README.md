@@ -165,13 +165,24 @@
 </div>
 
 <details>
-<summary><code>juan:~$ gh metrics --all</code> &nbsp;<sub>▸ racha, lenguajes, trofeos, resumen y Wrapped</sub></summary>
+<summary><code>juan:~$ gh activity</code> &nbsp;<sub>▸ racha y resumen de contribuciones</sub></summary>
 
 <br/>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" />
 </div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ gh languages</code> &nbsp;<sub>▸ más usados, por commit y por repo</sub></summary>
+
+<br/>
 
 <div align="center">
   <img src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=JuanGuayazanC&layout=compact&theme=tokyonight&hide_border=true&langs_count=12&count_private=true" height="200" />
@@ -182,12 +193,15 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
 </div>
 
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" />
-</div>
+</details>
+
+<details>
+<summary><code>juan:~$ gh achievements</code> &nbsp;<sub>▸ trofeos y mi 2026 Wrapped</sub></summary>
+
+<br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" />
+  <img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" />
 </div>
 
 <div align="center">
