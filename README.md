@@ -1,9 +1,13 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=220&section=header&text=Juan%20Sebasti%C3%A1n%20Guayaz%C3%A1n%20Clavijo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Estudiante%20de%20Ingenier%C3%ADa%20de%20Sistemas%20%7C%20Escuela%20Colombiana%20de%20Ingenier%C3%ADa%20Julio%20Garavito%20%F0%9F%87%A8%F0%9F%87%B4&descAlignY=60&descSize=15&animation=fadeIn" />
+</div>
+
+<div align="center">
   <img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Juan+Sebasti%C3%A1n+Guayaz%C3%A1n+Clavijo;Estudiante+de+Ing.+de+Sistemas+%F0%9F%8E%93;Desarrollo+Web+%7C+Bases+de+Datos+%7C+Ciencia+de+Datos;Always+building+things+that+matter+%F0%9F%9A%80;El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1;Aprender%2C+construir%2C+repetir+%F0%9F%94%81;Cada+bug+es+una+lecci%C3%B3n+disfrazada+%F0%9F%90%9E;La+curiosidad+compila+sue%C3%B1os+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -16,6 +20,12 @@
   <img src="https://img.shields.io/github/stars/JuanGuayazanC?affiliations=OWNER&label=Stars&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
   &nbsp;
   <img src="https://img.shields.io/badge/📍_Bogotá-Colombia-0e75b6?style=for-the-badge&labelColor=0d1117&color=0e75b6" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400" />
 </div>
 
 ---
@@ -125,6 +135,10 @@
 
 ## 🌱 Actualmente Aprendiendo · `$ ls ~/learning`
 
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="120" />
+</div>
+
 <table>
 <tr>
 <td width="50%">
@@ -157,6 +171,10 @@
 ---
 
 ## 📊 GitHub Stats · `$ git shortlog --stat`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" />
+</div>
 
 <p align="center">
   <picture>
@@ -214,6 +232,10 @@
 ---
 
 ## 📫 Conecta Conmigo · `$ connect --socials`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600" />
+</div>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
