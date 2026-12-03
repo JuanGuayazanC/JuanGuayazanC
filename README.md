@@ -178,12 +178,53 @@
 <table width="100%">
 <tr>
 <td align="center">
-<p align="left"><code>╰─ ✦ asistentes_que_he_usado:</code></p>
+<p align="left"><code>├─ ✎ asistentes:</code></p>
+<img src="assets/icons/ai-openai.svg" width="45" height="45" alt="ChatGPT" />
+<img src="assets/icons/ai-claude.svg" width="45" height="45" alt="Claude" />
+<img src="assets/icons/ai-gemini.svg" width="45" height="45" alt="Gemini" />
+<img src="assets/icons/ai-copilot.svg" width="45" height="45" alt="Microsoft Copilot" />
+<img src="assets/icons/ai-deepseek.svg" width="45" height="45" alt="DeepSeek" />
+<img src="assets/icons/ai-metaai.svg" width="45" height="45" alt="Meta AI" />
+<img src="assets/icons/ai-grok.svg" width="45" height="45" alt="Grok" /><br>
+<sub><code>ChatGPT · Claude · Gemini · Microsoft Copilot · DeepSeek · Meta AI · Grok</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>├─ ⌨ para_programar:</code></p>
 <img src="assets/icons/claudecode.svg" width="45" height="45" alt="Claude Code" />
 <img src="assets/icons/codex.svg" width="45" height="45" alt="Codex" />
 <img src="assets/icons/kiro.svg" width="45" height="45" alt="Kiro" />
-<img src="assets/icons/copilot.svg" width="45" height="45" alt="GitHub Copilot" /><br>
-<sub><code>Claude Code · Codex · Kiro · GitHub Copilot</code></sub>
+<img src="assets/icons/copilot.svg" width="45" height="45" alt="GitHub Copilot" />
+<img src="assets/icons/ai-cursor.svg" width="45" height="45" alt="Cursor" />
+<img src="assets/icons/ai-antigravity.svg" width="45" height="45" alt="Antigravity" /><br>
+<sub><code>Claude Code · Codex · Kiro · GitHub Copilot · Cursor · Antigravity</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>├─ ◫ apps_e_interfaces:</code></p>
+<img src="assets/icons/ai-lovable.svg" width="45" height="45" alt="Lovable" />
+<img src="assets/icons/ai-replit.svg" width="45" height="45" alt="Replit" />
+<img src="assets/icons/ai-figma.svg" width="45" height="45" alt="Figma Make" /><br>
+<sub><code>Lovable · Replit · Figma Make</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>├─ ∑ estudio_y_desarrollo_ia:</code></p>
+<img src="assets/icons/ai-notebooklm.svg" width="45" height="45" alt="NotebookLM" />
+<img src="assets/icons/ai-ollama.svg" width="45" height="45" alt="Ollama" />
+<img src="assets/icons/ai-langchain.svg" width="45" height="45" alt="LangChain" /><br>
+<sub><code>NotebookLM · Ollama · LangChain</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ✦ diseño_y_contenido:</code></p>
+<img src="assets/icons/ai-canva.svg" width="45" height="45" alt="Canva IA" />
+<img src="assets/icons/ai-gamma.svg" width="45" height="45" alt="Gamma" /><br>
+<sub><code>Canva IA · Gamma</code></sub>
 </td>
 </tr>
 </table>
