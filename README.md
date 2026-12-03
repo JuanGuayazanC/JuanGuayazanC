@@ -217,7 +217,7 @@
   </a>
   &nbsp;
   <a href="mailto:juan.guayazan-c@mail.escuelaing.edu.co">
-    <img src="https://img.shields.io/badge/Correo%20Estudiantil-juan.guayazan--c-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
+    <img src="https://img.shields.io/badge/Correo%20Estudiantil-juan.guayazan--c@mail.escuelaing.edu.co-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
   </a>
 </div>
 
