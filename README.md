@@ -20,15 +20,6 @@
 
 ---
 
-## 👨‍💻 Sobre mí · `$ whoami`
-
-<p align="center">
-  <img src="assets/whoami.svg" width="960" alt="Terminal con el perfil de Juan Sebastián Guayazán Clavijo" />
-</p>
-
-
----
-
 ## 🛠️ Tech Stack · `$ cat tech-stack.yaml`
 
 <details>
@@ -107,11 +98,6 @@
       </td>
     </tr>
   </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="2"><code>status: learning&nbsp;&nbsp;·&nbsp;&nbsp;environment: student</code></td>
-    </tr>
-  </tfoot>
 </table>
 
 </div>
@@ -134,8 +120,6 @@
     <img src="assets/radar-langs-light.svg" width="370" alt="Radar de lenguajes">
   </picture>
 </p>
-
-<p align="center"><sub><code>signals: skill_radar · language_radar · status: learning</code></sub></p>
 
 ---
 
