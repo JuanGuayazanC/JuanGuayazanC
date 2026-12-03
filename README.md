@@ -18,6 +18,9 @@
   </a>
 </div>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
+
+
 ---
 
 ## 👨‍💻 Sobre mí · `$ whoami`
