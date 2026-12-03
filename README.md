@@ -253,10 +253,6 @@
   <a href="mailto:juan.guayazan-c@mail.escuelaing.edu.co">
     <img src="https://img.shields.io/badge/Correo%20Estudiantil-juan.guayazan--c-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
   </a>
-  &nbsp;
-  <a href="https://github.com/JuanGuayazanC">
-    <img src="https://img.shields.io/badge/GitHub-JuanGuayazanC-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
 </div>
 
 <br/>
