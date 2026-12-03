@@ -181,8 +181,9 @@
 <p align="left"><code>╰─ ✦ asistentes_que_he_usado:</code></p>
 <img src="assets/icons/claudecode.svg" width="45" height="45" alt="Claude Code" />
 <img src="assets/icons/codex.svg" width="45" height="45" alt="Codex" />
-<img src="assets/icons/kiro.svg" width="45" height="45" alt="Kiro" /><br>
-<sub><code>Claude Code · Codex · Kiro</code></sub>
+<img src="assets/icons/kiro.svg" width="45" height="45" alt="Kiro" />
+<img src="assets/icons/copilot.svg" width="45" height="45" alt="Copilot" /><br>
+<sub><code>Claude Code · Codex · Kiro · Copilot</code></sub>
 </td>
 </tr>
 </table>
