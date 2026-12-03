@@ -16,10 +16,6 @@
   <img src="https://img.shields.io/github/stars/JuanGuayazanC?affiliations=OWNER&label=Stars&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
   &nbsp;
   <img src="https://img.shields.io/badge/📍_Bogotá-Colombia-0e75b6?style=for-the-badge&labelColor=0d1117&color=0e75b6" />
-  &nbsp;
-  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
 </div>
 
 ---
@@ -32,9 +28,6 @@
 
 ```typescript
 const juan = {
-  carrera    : "Ingeniería de Sistemas",
-  universidad: "Escuela Colombiana de Ingeniería Julio Garavito",
-  ubicacion  : "Bogotá, Colombia 🇨🇴",
   rasgos     : ["Disciplinado", "Analítico", "Carismático", "Orientado al aprendizaje"],
   valores    : ["Liderazgo", "Comunicación", "Aprendizaje"],
   agilidad   : ["Scrum", "Kanban"],
