@@ -86,41 +86,38 @@
 </details>
 
 <details>
-<summary><code>juan:~$ ls stack/ides</code> &nbsp;<sub>▸ IDEs y editores · clic para expandir</sub></summary>
+<summary><code>juan:~$ ls stack/herramientas</code> &nbsp;<sub>▸ herramientas · clic para expandir</sub></summary>
 
 <br/>
 
 <div align="center">
+<table width="100%">
+<tr>
+<td align="center">
+<p align="left"><code>├─ ⌨ ides_y_editores:</code></p>
 <img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" width="45" height="45" />
 <img src="https://skillicons.dev/icons?i=vscode&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
 <sub><code>IntelliJ IDEA · PyCharm · DataGrip · VS Code · Eclipse · BlueJ · Oracle SQL Developer</code></sub>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls stack/devops</code> &nbsp;<sub>▸ control de versiones, nube y despliegue · clic para expandir</sub></summary>
-
-<br/>
-
-<div align="center">
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>├─ ☁ versiones_y_despliegue:</code></p>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,azure,vercel,postman&theme=dark" /><br>
 <sub><code>Git · GitHub · GitHub Actions · Docker · Azure · Vercel · Postman</code></sub>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls stack/diseno</code> &nbsp;<sub>▸ diseño y gestión de proyectos · clic para expandir</sub></summary>
-
-<br/>
-
-<div align="center">
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ✎ diseño_y_gestión:</code></p>
 <img src="https://skillicons.dev/icons?i=figma&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" /><br>
 <sub><code>Figma · Jira · Astah</code></sub>
+</td>
+</tr>
+</table>
 </div>
 
 </details>
