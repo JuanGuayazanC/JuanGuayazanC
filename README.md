@@ -4,9 +4,8 @@
 
 <div align="center">
 
-**🎯 Busco práctica profesional en Backend y Datos**<br/>
-<code>Java · Spring Boot · SQL/PL-SQL</code> para construir servicios · <code>Python · R</code> para analizar datos<br/>
-📍 Bogotá, Colombia
+**Hola, soy Juan Sebastián 👋** — estudiante de Ingeniería de Sistemas en Bogotá.<br/>
+Construyo servicios con <code>Java · Spring Boot · SQL</code> y exploro datos con <code>Python · R</code>.
 
 </div>
 
