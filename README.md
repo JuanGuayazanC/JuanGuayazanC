@@ -182,8 +182,8 @@
 <img src="assets/icons/claudecode.svg" width="45" height="45" alt="Claude Code" />
 <img src="assets/icons/codex.svg" width="45" height="45" alt="Codex" />
 <img src="assets/icons/kiro.svg" width="45" height="45" alt="Kiro" />
-<img src="assets/icons/copilot.svg" width="45" height="45" alt="Copilot" /><br>
-<sub><code>Claude Code · Codex · Kiro · Copilot</code></sub>
+<img src="assets/icons/copilot.svg" width="45" height="45" alt="GitHub Copilot" /><br>
+<sub><code>Claude Code · Codex · Kiro · GitHub Copilot</code></sub>
 </td>
 </tr>
 </table>
