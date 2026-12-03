@@ -42,11 +42,30 @@
 <br/>
 
 <div align="center">
-<!-- Spring, React, Maven, Kafka, Redis -->
-<img src="https://skillicons.dev/icons?i=spring,react,maven,kafka,redis&theme=dark" />
-<!-- JUnit -->
+<table width="100%">
+<tr>
+<td align="center">
+<p align="left"><code>├─ ⚙ backend:</code></p>
+<img src="https://skillicons.dev/icons?i=spring,kafka&theme=dark" /><br>
+<sub><code>Spring Boot · Lombok · Kafka</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>├─ ◫ frontend:</code></p>
+<img src="https://skillicons.dev/icons?i=react&theme=dark" /><br>
+<sub><code>React</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ✓ construcción_y_pruebas:</code></p>
+<img src="https://skillicons.dev/icons?i=maven&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="45" height="45" /><br>
-<sub><code>Spring Boot · React · Maven · Kafka · Redis · JUnit · Lombok</code></sub>
+<sub><code>Maven · JUnit</code></sub>
+</td>
+</tr>
+</table>
 </div>
 
 </details>
@@ -57,11 +76,23 @@
 <br/>
 
 <div align="center">
-<!-- PostgreSQL, MongoDB -->
-<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" />
-<!-- Oracle -->
+<table width="100%">
+<tr>
+<td align="center">
+<p align="left"><code>├─ ▣ relacionales:</code></p>
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="45" height="45" /><br>
-<sub><code>PostgreSQL · MongoDB · Oracle</code></sub>
+<sub><code>PostgreSQL · Oracle</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ◇ no_relacionales:</code></p>
+<img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" /><br>
+<sub><code>MongoDB · Redis</code></sub>
+</td>
+</tr>
+</table>
 </div>
 
 </details>
@@ -72,15 +103,31 @@
 <br/>
 
 <div align="center">
-<!-- TensorFlow, Anaconda -->
-<img src="https://skillicons.dev/icons?i=tensorflow,anaconda&theme=dark" />
-<!-- Jupyter Notebook -->
+<table width="100%">
+<tr>
+<td align="center">
+<p align="left"><code>├─ ◉ machine_learning:</code></p>
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" /><br>
+<sub><code>TensorFlow</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>├─ ▤ entornos_y_notebooks:</code></p>
+<img src="https://skillicons.dev/icons?i=anaconda&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="45" height="45" />
-<!-- RStudio -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" />
-<!-- Google Colab -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" width="45" height="45" /><br>
-<sub><code>TensorFlow · Anaconda · Jupyter · Google Colab · RStudio · R Markdown · Shiny</code></sub>
+<sub><code>Anaconda · Jupyter · Google Colab</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ∑ análisis_en_r:</code></p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" /><br>
+<sub><code>RStudio · R Markdown · Shiny</code></sub>
+</td>
+</tr>
+</table>
 </div>
 
 </details>
