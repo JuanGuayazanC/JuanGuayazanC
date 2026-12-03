@@ -169,6 +169,27 @@
 
 </details>
 
+<details>
+<summary><code>juan:~$ ls stack/ia</code> &nbsp;<sub>▸ inteligencia artificial · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+<table width="100%">
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ✦ asistentes_que_he_usado:</code></p>
+<img src="assets/icons/claudecode.svg" width="45" height="45" alt="Claude Code" />
+<img src="assets/icons/codex.svg" width="45" height="45" alt="Codex" />
+<img src="assets/icons/kiro.svg" width="45" height="45" alt="Kiro" /><br>
+<sub><code>Claude Code · Codex · Kiro</code></sub>
+</td>
+</tr>
+</table>
+</div>
+
+</details>
+
 ---
 
 ## 📡 Habilidades · `$ ./skills --radar`
