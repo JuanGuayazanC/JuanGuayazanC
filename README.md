@@ -175,6 +175,14 @@ const juan = {
 
 ## 📊 GitHub Stats · `$ git shortlog --stat`
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanGuayazanC/JuanGuayazanC/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuanGuayazanC/JuanGuayazanC/output/snake-light.svg">
+    <img alt="Serpiente recorriendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/JuanGuayazanC/JuanGuayazanC/output/snake-light.svg">
+  </picture>
+</p>
+
 <div align="center">
   <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&show=reviews,prs_merged,prs_merged_percentage" height="200" />
 </div>
