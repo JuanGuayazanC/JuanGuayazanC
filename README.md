@@ -36,6 +36,9 @@ const juan = {
 
 ## 🛠️ Tech Stack · `$ cat tech-stack.yaml`
 
+<details>
+<summary><code>juan:~$ cat tech-stack.yaml</code> &nbsp;<sub>▸ clic para expandir</sub></summary>
+
 <br/>
 
 <div align="center">
@@ -113,6 +116,8 @@ const juan = {
 </table>
 
 </div>
+
+</details>
 
 ---
 
