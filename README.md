@@ -59,10 +59,16 @@
 </tr>
 <tr>
 <td align="center">
-<p align="left"><code>╰─ ✓ construcción_y_pruebas:</code></p>
+<p align="left"><code>├─ ✓ construcción_y_pruebas:</code></p>
 <img src="https://skillicons.dev/icons?i=maven&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="45" height="45" /><br>
 <sub><code>Maven · JUnit</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ⬡ arquitectura:</code></p>
+<sub><code>Microservicios · Arquitectura orientada a eventos (EDA) · UML · C4 · JWT</code></sub>
 </td>
 </tr>
 </table>
@@ -152,16 +158,24 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ☁ versiones_y_despliegue:</code></p>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,azure,vercel,postman&theme=dark" /><br>
-<sub><code>Git · GitHub · GitHub Actions · Docker · Azure · Vercel · Postman</code></sub>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark" /><br>
+<sub><code>Git · GitHub · GitHub Actions · Docker · AWS · Azure · Vercel · Postman</code></sub>
 </td>
 </tr>
 <tr>
 <td align="center">
-<p align="left"><code>╰─ ✎ diseño_y_gestión:</code></p>
+<p align="left"><code>├─ ✎ diseño_y_gestión:</code></p>
 <img src="https://skillicons.dev/icons?i=figma&theme=dark" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" /><br>
 <sub><code>Figma · Jira · Astah</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left"><code>╰─ ⇄ redes_y_procesos:</code></p>
+<img src="assets/icons/wireshark.svg" width="45" height="45" alt="Wireshark" />
+<img src="assets/icons/cisco.svg" width="45" height="45" alt="Cisco Packet Tracer" /><br>
+<sub><code>Wireshark · Packet Tracer · PuTTY · Bizagi (BPM)</code></sub>
 </td>
 </tr>
 </table>
@@ -254,22 +268,20 @@
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-🏗️ **Arquitecturas de Software**
-*Estilos arquitectónicos, patrones y atributos de calidad*
+🔐 **Fundamentos de Seguridad de la Información**
 
-🌐 **Arquitectura y Servicios de Red**
-*Protocolos, infraestructura y comunicación entre sistemas*
+🏢 **Transformación Digital y Soluciones Empresariales**
+
+💡 **Innovación Software Apoyada en Nuevas Tecnologías**
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-⚙️ **Desarrollo y Operaciones de Software (DevOps)**
-*Integración y entrega continua, automatización de pipelines*
+📈 **Analítica y Métodos Multivariados**
 
-🤖 **Principios y Tecnologías de IA**
-*Fundamentos de inteligencia artificial aplicada*
+🎲 **Estadística Bayesiana**
 
 </td>
 </tr>
