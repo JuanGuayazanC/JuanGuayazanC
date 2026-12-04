@@ -57,9 +57,60 @@
   <img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" />
 </div>
 
+<details>
+<summary><code>juan:~$ ls tecnologias/frameworks</code> &nbsp;<sub>▸ frameworks · clic para expandir</sub></summary>
+
+<br/>
+
 <div align="center">
-  <img src="assets/tecnologias.svg" width="1100" alt="Tecnologías agrupadas en módulos: frameworks, bases de datos, ciencia de datos, herramientas e inteligencia artificial" />
+  <img src="assets/tec-frameworks.svg" width="1000" alt="Pipeline de frameworks" />
 </div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls tecnologias/bases_de_datos</code> &nbsp;<sub>▸ bases de datos · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-bases_de_datos.svg" width="1000" alt="Tabla y documentos de bases de datos" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls tecnologias/ciencia_de_datos</code> &nbsp;<sub>▸ ciencia de datos · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-ciencia_de_datos.svg" width="1000" alt="Notebook de ciencia de datos" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls tecnologias/herramientas</code> &nbsp;<sub>▸ herramientas · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-herramientas.svg" width="1000" alt="Rack de herramientas" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls tecnologias/ia</code> &nbsp;<sub>▸ inteligencia artificial · clic para expandir</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-ia.svg" width="1000" alt="Red neuronal de herramientas de IA" />
+</div>
+
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 

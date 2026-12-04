@@ -57,9 +57,60 @@
   <img src="assets/ecualizador.en.svg" width="1100" alt="Languages sorted by usage: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" />
 </div>
 
+<details>
+<summary><code>juan:~$ ls stack/frameworks</code> &nbsp;<sub>▸ frameworks · click to expand</sub></summary>
+
+<br/>
+
 <div align="center">
-  <img src="assets/tecnologias.en.svg" width="1100" alt="Technologies grouped in modules: frameworks, databases, data science, tools and artificial intelligence" />
+  <img src="assets/tec-frameworks.en.svg" width="1000" alt="Frameworks pipeline" />
 </div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/databases</code> &nbsp;<sub>▸ databases · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-bases_de_datos.en.svg" width="1000" alt="Database table and documents" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/data_science</code> &nbsp;<sub>▸ data science · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-ciencia_de_datos.en.svg" width="1000" alt="Data science notebook" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/tools</code> &nbsp;<sub>▸ tools · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-herramientas.en.svg" width="1000" alt="Tools rack" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/ai</code> &nbsp;<sub>▸ artificial intelligence · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-ia.en.svg" width="1000" alt="Neural network of AI tools" />
+</div>
+
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
