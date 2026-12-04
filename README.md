@@ -259,7 +259,11 @@
   <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.svg" width="32%" alt="Listas de estrellas" /></a>
 </p>
 
-<p align="center"><sub>En las listas de estrellas mira en especial <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><b>Ingeniería de Sistemas</b></a>: repositorios útiles para las materias de la carrera. En las demás listas también hay otros recursos que te pueden servir.</sub></p>
+<h3 align="center">Listas de estrellas</h3>
+<p align="center"><sub>Entre muchas otras:</sub></p>
+<p align="center">
+  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.svg" width="32%" alt="Lista Ingeniería de Sistemas" /></a>
+</p>
 <!--PROYECTOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
