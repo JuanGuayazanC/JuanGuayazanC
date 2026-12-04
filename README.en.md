@@ -30,6 +30,7 @@
   <a href="#habilidades">Skills</a> ·
   <a href="#aprendiendo">Learning</a> ·
   <a href="#stats">Stats</a> ·
+  <a href="#proyectos">Projects</a> ·
   <a href="#contacto">Contact</a>
 </p>
 
@@ -386,6 +387,29 @@
 <!--WAKA:END-->
 
 </details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="proyectos"></a>
+
+## 🗂️ Projects · `$ ls ~/projects`
+
+<!--PROYECTOS:START-->
+<p align="center"><sub>Organizations I am part of</sub></p>
+<p align="center">
+  <a href="https://github.com/DOSW2025"><img src="https://github.com/DOSW2025.png?size=96" width="56" height="56" alt="DOSW2025" title="DOSW2025" /></a>
+  <a href="https://github.com/CodeForge-DOSW"><img src="https://github.com/CodeForge-DOSW.png?size=96" width="56" height="56" alt="CodeForge-DOSW" title="CodeForge-DOSW" /></a>
+  <a href="https://github.com/ECOSWITCH"><img src="https://github.com/ECOSWITCH.png?size=96" width="56" height="56" alt="ECOSWITCH" title="ECOSWITCH" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.en.svg" width="32%" alt="Repositories" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.en.svg" width="32%" alt="Stars" /></a>
+  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.en.svg" width="32%" alt="Systems Engineering list" /></a>
+</p>
+
+<p align="center"><sub>A star list with repos that help with the Systems Engineering courses, in case they are useful to other students.</sub></p>
+<!--PROYECTOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
 

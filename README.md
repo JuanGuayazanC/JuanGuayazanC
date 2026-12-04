@@ -30,6 +30,7 @@
   <a href="#habilidades">Habilidades</a> ·
   <a href="#aprendiendo">Aprendiendo</a> ·
   <a href="#stats">Stats</a> ·
+  <a href="#proyectos">Proyectos</a> ·
   <a href="#contacto">Contacto</a>
 </p>
 
@@ -386,6 +387,29 @@
 <!--WAKA:END-->
 
 </details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="proyectos"></a>
+
+## 🗂️ Proyectos · `$ ls ~/proyectos`
+
+<!--PROYECTOS:START-->
+<p align="center"><sub>Organizaciones de las que hago parte</sub></p>
+<p align="center">
+  <a href="https://github.com/DOSW2025"><img src="https://github.com/DOSW2025.png?size=96" width="56" height="56" alt="DOSW2025" title="DOSW2025" /></a>
+  <a href="https://github.com/CodeForge-DOSW"><img src="https://github.com/CodeForge-DOSW.png?size=96" width="56" height="56" alt="CodeForge-DOSW" title="CodeForge-DOSW" /></a>
+  <a href="https://github.com/ECOSWITCH"><img src="https://github.com/ECOSWITCH.png?size=96" width="56" height="56" alt="ECOSWITCH" title="ECOSWITCH" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.svg" width="32%" alt="Repositorios" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.svg" width="32%" alt="Estrellas" /></a>
+  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.svg" width="32%" alt="Lista de Ingeniería de Sistemas" /></a>
+</p>
+
+<p align="center"><sub>Una lista de estrellas con repos que ayudan en las materias de Ingeniería de Sistemas, por si le sirven a otros estudiantes.</sub></p>
+<!--PROYECTOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
