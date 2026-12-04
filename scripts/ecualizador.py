@@ -50,7 +50,7 @@ F = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
 s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 490" width="1100" height="490" role="img" '
      'aria-label="Lenguajes ordenados por uso: ' + ', '.join(order) + '">',
      '<rect width="1100" height="490" rx="14" fill="#0d1117"/>',
-     f'<text x="40" y="40" {F} font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./play --lenguajes</text>']
+     f'<text x="40" y="40" {F} font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./reproducir --lenguajes</text>']
 for i, k in enumerate(order):
     row, col = divmod(i, 10)
     cols = 10 if row == 0 else len(order) - 10
@@ -76,5 +76,5 @@ s.append('</svg>')
 svg = '\n'.join(s)
 open('assets/ecualizador.svg', 'w', encoding='utf-8').write(svg)
 open('assets/ecualizador.en.svg', 'w', encoding='utf-8').write(
-    svg.replace('./play --lenguajes', './play --languages').replace('Lenguajes ordenados por uso', 'Languages sorted by usage'))
+    svg.replace('./reproducir --lenguajes', './play --languages').replace('Lenguajes ordenados por uso', 'Languages sorted by usage'))
 print(', '.join(f'{k}:{repos[k]}' for k in order))
