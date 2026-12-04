@@ -25,6 +25,7 @@
 </div>
 
 <p align="center">
+  <a href="#about">About</a> ·
   <a href="#stack">Stack</a> ·
   <a href="#habilidades">Skills</a> ·
   <a href="#aprendiendo">Learning</a> ·
@@ -35,6 +36,17 @@
 <div align="center">
   <img src="assets/banner.en.svg" width="1100" alt="Vim window with profile.yml of Juan Sebastián Guayazán Clavijo" />
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="about"></a>
+
+## 👤 About Me · `$ whoami`
+
+<p align="center">
+  <img src="assets/about-profile.en.svg" width="49%" alt="Professional profile: teaching assistant for Data and Algorithm Design (2025) and IT services lead at Papelitos Cuyabrita (2020–2022)" />
+  <img src="assets/about-values.en.svg" width="49%" alt="Core values: leadership, communication, learning; disciplined, analytical, charismatic; Scrum and Kanban; Spanish and English B1; speed skating, music and dance" />
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 

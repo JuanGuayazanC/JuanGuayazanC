@@ -25,6 +25,7 @@
 </div>
 
 <p align="center">
+  <a href="#about">Sobre mí</a> ·
   <a href="#stack">Stack</a> ·
   <a href="#habilidades">Habilidades</a> ·
   <a href="#aprendiendo">Aprendiendo</a> ·
@@ -35,6 +36,17 @@
 <div align="center">
   <img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" />
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="about"></a>
+
+## 👤 Sobre Mí · `$ whoami`
+
+<p align="center">
+  <img src="assets/about-profile.svg" width="49%" alt="Perfil profesional: monitor de Diseño de Datos y Algoritmos (2025) y encargado de servicios informáticos en Papelitos Cuyabrita (2020–2022)" />
+  <img src="assets/about-values.svg" width="49%" alt="Core values: liderazgo, comunicación, aprendizaje; disciplinado, analítico, carismático; Scrum y Kanban; inglés B1; patinaje de carreras, música y danzas" />
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
