@@ -19,6 +19,28 @@ TEXTOS = {  # tipo: (es, en) -> (título, línea 1, línea 2, comando)
                  ('Systems Engineering', 'useful repos for', 'the degree courses', 'gh list systems')),
 }
 
+DESTACADOS = [  # nombre, enlace, color, (línea es, línea en), tecnologías
+    ('Festa', 'https://github.com/Desparcha2-SWNT', '#ff7b9c', ('app de eventos · 11 microservicios', 'events app · 11 microservices'), 'Flutter · Spring · RabbitMQ · Azure'),
+    ('RaceFlow', 'https://github.com/RaceFlowECI', '#00c6ff', ('carreras en tiempo real', 'real-time races'), 'Java 21 · WebSocket · Redis · Grafana'),
+    ('AgentGuard', 'https://github.com/AgentGuard-FDSI', '#3fb950', ('mínimo privilegio para agentes LLM', 'least privilege for LLM agents'), 'Python · TypeScript · LLM'),
+    ('TechCup Fútbol', 'https://github.com/techcup-futbol-dosw', '#e3b341', ('torneo de fútbol de la Escuela', 'the school football tournament'), 'Spring Boot · microservicios · TS'),
+    ('SICEI', f'https://github.com/{USER}/SICEI-MBDA', '#a371f7', ('gestión académica en Oracle', 'academic management in Oracle'), 'SQL · PL/SQL · Astah'),
+    ('POOBvsZOMBIES', f'https://github.com/{USER}/POOBvsZOMBIES-POOB', '#f0883e', ('juego de estrategia en Java', 'strategy game in Java'), 'Java · Swing · JUnit'),
+]
+
+def destacado(nombre, color, linea, tec, en):
+    w, h = 330, 150
+    tec = tec.replace('microservicios', 'microservices') if en else tec
+    return '\n'.join([
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+        f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="12" fill="{BG}" stroke="{color}" stroke-opacity=".7" stroke-width="2"/>',
+        f'<rect x="1" y="1" width="6" height="{h-2}" rx="3" fill="{color}"/>',
+        f'<circle cx="300" cy="28" r="5" fill="{color}"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>',
+        f'<text x="24" y="42" {F} font-size="17" font-weight="700" fill="#e6edf7">{nombre}</text>',
+        f'<text x="24" y="70" {F} font-size="11" fill="{GRIS}">{linea[1 if en else 0]}</text>',
+        f'<text x="24" y="102" {F} font-size="10.5" fill="{color}">{tec}</text>',
+        f'<text x="{w-18}" y="{h-14}" {F} font-size="10" fill="{color}" text-anchor="end">{"open" if en else "abrir"} ↗</text></svg>'])
+
 def tarjeta(tipo, en, color):
     titulo, l1, l2, cmd = TEXTOS[tipo][1 if en else 0]
     w, h = 330, 170
@@ -63,7 +85,11 @@ def bloque(en):
     alt = (('Organizations', 'Repositories', 'Star lists') if en else ('Organizaciones', 'Repositorios', 'Listas de estrellas'))
     titulo, sub, alt_l = (('Star lists', 'Among many others:', 'Systems Engineering list') if en
                           else ('Listas de estrellas', 'Entre muchas otras:', 'Lista Ingeniería de Sistemas'))
-    return (f'<!--PROYECTOS:START-->\n<p align="center">\n'
+    cab, explora = (('Featured projects', 'Explore more') if en else ('Proyectos destacados', 'Explora más'))
+    tarj = ''.join(f'  <a href="{url}"><img src="assets/destacado-{i}{suf}.svg" width="32%" alt="{n}" /></a>\n'
+                   for i, (n, url, *_) in enumerate(DESTACADOS))
+    return (f'<!--PROYECTOS:START-->\n<h3 align="center">{cab}</h3>\n<p align="center">\n{tarj}</p>\n\n'
+            f'<h3 align="center">{explora}</h3>\n<p align="center">\n'
             f'  <a href="https://github.com/{USER}"><img src="assets/proyectos-organizaciones{suf}.svg" width="32%" alt="{alt[0]}" /></a>\n'
             f'  <a href="https://github.com/{USER}?tab=repositories"><img src="assets/proyectos-repos{suf}.svg" width="32%" alt="{alt[1]}" /></a>\n'
             f'  <a href="https://github.com/{USER}?tab=stars"><img src="assets/proyectos-estrellas{suf}.svg" width="32%" alt="{alt[2]}" /></a>\n'
@@ -77,6 +103,9 @@ def main():
         for tipo, col in (('organizaciones', '#a371f7'), ('repos', '#00c6ff'), ('estrellas', '#e3b341'), ('sistemas', '#3fb950')):
             with open(f'assets/proyectos-{tipo}{suf}.svg', 'w', encoding='utf-8', newline='\n') as f:
                 f.write(tarjeta(tipo, en, col))
+        for i, (n, _, col, lin, tec) in enumerate(DESTACADOS):
+            with open(f'assets/destacado-{i}{suf}.svg', 'w', encoding='utf-8', newline='\n') as f:
+                f.write(destacado(n, col, lin, tec, en))
         archivo = 'README.en.md' if en else 'README.md'
         with open(archivo, encoding='utf-8') as f:
             s = f.read()
