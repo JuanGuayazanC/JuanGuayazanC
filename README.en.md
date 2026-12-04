@@ -410,10 +410,10 @@
 
 <a id="creditos"></a>
 
-## 🙏 Credits · `$ cat CREDITS`
+## 🙏 Credits
 
 <details>
-<summary>The banner, track, equalizer, About Me cards, dividers and footer are my own design. · click to expand</summary>
+<summary><code>juan:~$ cat CREDITS</code> &nbsp;<sub>▸ authors of the resources used · click to expand</sub></summary>
 
 <br/>
 

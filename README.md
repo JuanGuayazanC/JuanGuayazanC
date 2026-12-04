@@ -410,10 +410,10 @@
 
 <a id="creditos"></a>
 
-## 🙏 Créditos · `$ cat CREDITS`
+## 🙏 Créditos
 
 <details>
-<summary>El banner, la pista, el ecualizador, las tarjetas de Sobre Mí, los separadores y el pie son diseño propio. · clic para expandir</summary>
+<summary><code>juan:~$ cat CREDITS</code> &nbsp;<sub>▸ autores de los recursos usados · clic para expandir</sub></summary>
 
 <br/>
 
