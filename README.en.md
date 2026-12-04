@@ -47,6 +47,11 @@
   <img src="assets/about.en.svg" width="100%" alt="About me as an architecture diagram: experience, values and education wired to the same core" />
 </div>
 
+<!--FRASE:START-->
+<p align="center"><sub>💬 Quote of the day</sub><br/>
+<i>“A problem well stated is a problem half solved.”</i><br/><sub>— Charles Kettering</sub></p>
+<!--FRASE:END-->
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <a id="stack"></a>
@@ -369,6 +374,17 @@
 
 </div>
 
+<div align="center">
+  <sub>🌳 A bonsai that grows with my commits</sub><br/>
+  <img src="assets/bonsai/bonsai.svg" width="420" alt="🌳 A bonsai that grows with my commits" />
+</div>
+
+<p align="center"><sub>⏱️ Coding time (WakaTime)</sub></p>
+
+<!--WAKA:START-->
+<sub>WakaTime stats will show up here once the account is connected.</sub>
+<!--WAKA:END-->
+
 </details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -428,6 +444,8 @@ The banner, About Me diagram, equalizer, dividers and footer are my own design. 
 | [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | AI tool icons |
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | Animated GIFs |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Year in review |
+| [git-bonsai](https://github.com/egorthinks/git-bonsai) | Egor Fedorov | Commit bonsai |
+| [WakaTime](https://wakatime.com) | WakaTime | Coding time data |
 
 <sub>Logos belong to their respective owners.</sub>
 

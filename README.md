@@ -47,6 +47,11 @@
   <img src="assets/about.svg" width="100%" alt="Sobre mí como diagrama de arquitectura: experiencia, valores y formación conectados a un mismo núcleo" />
 </div>
 
+<!--FRASE:START-->
+<p align="center"><sub>💬 Frase del día</sub><br/>
+<i>“Un problema bien planteado está medio resuelto.”</i><br/><sub>— Charles Kettering</sub></p>
+<!--FRASE:END-->
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <a id="stack"></a>
@@ -369,6 +374,17 @@
 
 </div>
 
+<div align="center">
+  <sub>🌳 Bonsái que crece con mis commits</sub><br/>
+  <img src="assets/bonsai/bonsai.svg" width="420" alt="🌳 Bonsái que crece con mis commits" />
+</div>
+
+<p align="center"><sub>⏱️ Tiempo programando (WakaTime)</sub></p>
+
+<!--WAKA:START-->
+<sub>Las estadísticas de WakaTime aparecerán aquí cuando se conecte la cuenta.</sub>
+<!--WAKA:END-->
+
 </details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -428,6 +444,8 @@ El banner, el diagrama de Sobre Mí, el ecualizador, los separadores y el pie so
 | [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | Íconos de herramientas de IA |
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | GIFs animados |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Resumen del año |
+| [git-bonsai](https://github.com/egorthinks/git-bonsai) | Egor Fedorov | Bonsái de commits |
+| [WakaTime](https://wakatime.com) | WakaTime | Datos de tiempo programando |
 
 <sub>Los logos pertenecen a sus respectivos dueños.</sub>
 
