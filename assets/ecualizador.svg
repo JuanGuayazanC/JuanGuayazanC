@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 490" width="1100" height="490" role="img" aria-label="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML">
 <rect width="1100" height="490" rx="14" fill="#0d1117"/>
-<text x="40" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./play --lenguajes</text>
+<text x="40" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e6edf7"><tspan fill="#00c6ff">juan:~$</tspan> ./reproducir --lenguajes</text>
 <rect x="44" y="192" width="76" height="8" rx="2" fill="#14233a"/>
 <rect x="44" y="181" width="76" height="8" rx="2" fill="#14233a"/>
 <rect x="44" y="170" width="76" height="8" rx="2" fill="#14233a"/>
