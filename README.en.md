@@ -8,20 +8,6 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/🌐_English-0e75b6?style=for-the-badge" alt="English" /></a>
 </p>
 
-<a id="intro"></a>
-
-<p align="center">
-  <b>Systems Engineering student</b> at Escuela Colombiana de Ingeniería Julio Garavito (Bogotá, Colombia).<br/>
-  Looking for an <b>internship starting in the first semester of 2027</b>.<br/>
-  <b>Experience:</b> teaching assistant for Data and Algorithm Design (2025 and 2026) · IT services lead at Papelitos Cuyabrita (2020 – 2022).
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo"><img src="https://img.shields.io/badge/CV-View_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="CV on LinkedIn" /></a>
-  &nbsp;
-  <a href="#proyectos"><img src="https://img.shields.io/badge/Projects-↓-0e75b6?style=for-the-badge" alt="Projects" /></a>
-</p>
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Code+is+poetry+that+machines+understand+%E2%9A%A1;Learn%2C+build%2C+repeat+%F0%9F%94%81;Every+bug+is+a+lesson+in+disguise+%F0%9F%90%9E;Curiosity+compiles+dreams+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
