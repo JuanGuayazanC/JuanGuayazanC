@@ -142,26 +142,9 @@
   <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="120" />
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-🔐 **Fundamentos de Seguridad de la Información**
-
-🏢 **Transformación Digital y Soluciones Empresariales**
-
-💡 **Innovación Software Apoyada en Nuevas Tecnologías**
-
-</td>
-<td width="50%" valign="top">
-
-📈 **Analítica y Métodos Multivariados**
-
-🎲 **Estadística Bayesiana**
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="assets/aprendiendo.svg" width="1000" alt="Materias que estoy cursando: Seguridad de la Información, Transformación Digital, Innovación Software, Analítica Multivariada y Estadística Bayesiana" />
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
