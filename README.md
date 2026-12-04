@@ -2,6 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=220&section=header&text=Juan%20Sebasti%C3%A1n%20Guayaz%C3%A1n%20Clavijo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Estudiante%20de%20Ingenier%C3%ADa%20de%20Sistemas%20%7C%20Escuela%20Colombiana%20de%20Ingenier%C3%ADa%20Julio%20Garavito%20%F0%9F%87%A8%F0%9F%87%B4&descAlignY=60&descSize=15&animation=fadeIn" />
 </div>
 
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/🇨🇴_Español-0e75b6?style=for-the-badge" alt="Español" /></a>
+  &nbsp;
+  <a href="README.en.md"><img src="https://img.shields.io/badge/🇺🇸_English-30363d?style=for-the-badge" alt="English" /></a>
+</p>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1;Aprender%2C+construir%2C+repetir+%F0%9F%94%81;Cada+bug+es+una+lecci%C3%B3n+disfrazada+%F0%9F%90%9E;La+curiosidad+compila+sue%C3%B1os+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
 </div>

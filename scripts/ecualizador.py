@@ -73,5 +73,8 @@ for i, k in enumerate(order):
     s.append(f'</g>{icon(k, x + 20, base + 10)}'
              f'<text x="{x + 38}" y="{base + 64}" {F} font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">{k}</text>')
 s.append('</svg>')
-open('assets/ecualizador.svg', 'w', encoding='utf-8').write('\n'.join(s))
+svg = '\n'.join(s)
+open('assets/ecualizador.svg', 'w', encoding='utf-8').write(svg)
+open('assets/ecualizador.en.svg', 'w', encoding='utf-8').write(
+    svg.replace('./play --lenguajes', './play --languages').replace('Lenguajes ordenados por uso', 'Languages sorted by usage'))
 print(', '.join(f'{k}:{repos[k]}' for k in order))
