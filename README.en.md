@@ -1,0 +1,362 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=220&section=header&text=Juan%20Sebasti%C3%A1n%20Guayaz%C3%A1n%20Clavijo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Systems%20Engineering%20Student%20%7C%20Escuela%20Colombiana%20de%20Ingenier%C3%ADa%20Julio%20Garavito%20%F0%9F%87%A8%F0%9F%87%B4&descAlignY=60&descSize=15&animation=fadeIn" />
+</div>
+
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/🌐_Español-30363d?style=for-the-badge" alt="Español" /></a>
+  &nbsp;
+  <a href="README.en.md"><img src="https://img.shields.io/badge/🌐_English-0e75b6?style=for-the-badge" alt="English" /></a>
+</p>
+
+<a id="intro"></a>
+
+<p align="center">
+  <b>Systems Engineering student</b> at Escuela Colombiana de Ingeniería Julio Garavito (Bogotá, Colombia).<br/>
+  Looking for an <b>internship starting in the first semester of 2027</b>.<br/>
+  <b>Experience:</b> teaching assistant for Data and Algorithm Design (2025 and 2026) · IT services lead at Papelitos Cuyabrita (2020 – 2022).
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo"><img src="https://img.shields.io/badge/CV-View_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="CV on LinkedIn" /></a>
+  &nbsp;
+  <a href="#proyectos"><img src="https://img.shields.io/badge/Featured_projects-↓-0e75b6?style=for-the-badge" alt="Featured projects" /></a>
+</p>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Code+is+poetry+that+machines+understand+%E2%9A%A1;Learn%2C+build%2C+repeat+%F0%9F%94%81;Every+bug+is+a+lesson+in+disguise+%F0%9F%90%9E;Curiosity+compiles+dreams+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/github/followers/JuanGuayazanC?label=Followers&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=JuanGuayazanC&style=for-the-badge&color=0e75b6&label=VISITORS" />
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/JuanGuayazanC?affiliations=OWNER&label=Stars&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/📍_Bogotá-Colombia-0e75b6?style=for-the-badge&labelColor=0d1117&color=0e75b6" />
+</div>
+
+<p align="center">
+  <a href="#proyectos">Projects</a> ·
+  <a href="#about">About</a> ·
+  <a href="#stack">Stack</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="#learning">Learning</a> ·
+  <a href="#stats">Stats</a> ·
+  <a href="#contact">Contact</a> ·
+  <a href="#triqui">Play</a>
+</p>
+
+<div align="center">
+  <img src="assets/banner.en.svg" width="1100" alt="Vim window with profile.yml of Juan Sebastián Guayazán Clavijo" />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="proyectos"></a>
+
+## 🗂️ Projects · `$ ls ~/projects`
+
+<!--PROYECTOS:START-->
+<h3 align="center">Featured projects</h3>
+<p align="center">
+  <a href="https://github.com/Desparcha2-SWNT"><img src="assets/destacado-0.en.svg" width="32%" alt="Festa" /></a>
+  <a href="https://github.com/RaceFlowECI"><img src="assets/destacado-1.en.svg" width="32%" alt="RaceFlow" /></a>
+  <a href="https://github.com/AgentGuard-FDSI"><img src="assets/destacado-2.en.svg" width="32%" alt="AgentGuard" /></a>
+  <a href="https://github.com/techcup-futbol-dosw"><img src="assets/destacado-3.en.svg" width="32%" alt="TechCup Fútbol" /></a>
+  <a href="https://github.com/JuanGuayazanC/SICEI-MBDA"><img src="assets/destacado-4.en.svg" width="32%" alt="SICEI" /></a>
+  <a href="https://github.com/JuanGuayazanC/POOBvsZOMBIES-POOB"><img src="assets/destacado-5.en.svg" width="32%" alt="POOBvsZOMBIES" /></a>
+</p>
+
+<h3 align="center">Explore more</h3>
+<p align="center">
+  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.en.svg" width="32%" alt="Organizations" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.en.svg" width="32%" alt="Repositories" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.en.svg" width="32%" alt="Star lists" /></a>
+</p>
+
+<h3 align="center">Star lists</h3>
+<p align="center"><sub>Among many others:</sub></p>
+<p align="center">
+  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.en.svg" width="32%" alt="Systems Engineering list" /></a>
+</p>
+<!--PROYECTOS:END-->
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="about"></a>
+
+## 👤 About Me · `$ whoami`
+
+<div align="center">
+  <img src="assets/about.en.svg" width="100%" alt="About me as an architecture diagram: experience, values and education wired to the same core" />
+</div>
+
+<!--FRASE:START-->
+<p align="center"><sub>💬 Quote of the day</sub><br/>
+<i>“A problem well stated is a problem half solved.”</i><br/><sub>— Charles Kettering</sub></p>
+<!--FRASE:END-->
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="stack"></a>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+  <img src="assets/ecualizador.en.svg" width="1100" alt="Languages sorted by usage: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" />
+</div>
+
+<details>
+<summary><code>juan:~$ ls stack/frameworks</code> &nbsp;<sub>▸ frameworks · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-frameworks.en.svg" width="1000" alt="Frameworks pipeline" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/databases</code> &nbsp;<sub>▸ databases · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-bases_de_datos.en.svg" width="1000" alt="Database table and documents" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/data_science</code> &nbsp;<sub>▸ data science · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-ciencia_de_datos.en.svg" width="1000" alt="Data science notebook" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/tools</code> &nbsp;<sub>▸ tools · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-herramientas.en.svg" width="1000" alt="Tools rack" />
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ ls stack/ai</code> &nbsp;<sub>▸ artificial intelligence · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/tec-ia.en.svg" width="1000" alt="Neural network of AI tools" />
+</div>
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="skills"></a>
+
+## 📡 Skills · `$ ./skills --radar`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.en.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.en.svg">
+    <img src="assets/radar-light.en.svg" width="390" alt="Skills radar">
+  </picture>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="learning"></a>
+
+## 🌱 Currently Learning · `$ ls ~/learning`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="120" />
+</div>
+
+<div align="center">
+  <img src="assets/aprendiendo.en.svg" width="1000" alt="Courses I am taking: Information Security, Digital Transformation, Software Innovation, Multivariate Analytics and Bayesian Statistics" />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="stats"></a>
+
+## 📊 GitHub Stats · `$ git shortlog --stat`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" />
+</div>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage"><img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&locale=en"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=default&hide_border=true&locale=en"><img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&locale=en" width="49%" /></picture>
+</div>
+
+<details>
+<summary><code>juan:~$ gh activity</code> &nbsp;<sub>▸ contribution summary and daily activity · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=default"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" /></picture>
+</div>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=github-light&hide_border=true&area=true&area_color=0e75b6"><img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6" width="100%" alt="Daily activity graph" /></picture>
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ gh languages</code> &nbsp;<sub>▸ by commit and by repo · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=default"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=default"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" width="49%" /></picture>
+</div>
+
+</details>
+
+<details>
+<summary><code>juan:~$ gh achievements</code> &nbsp;<sub>▸ trophies and my 2026 Wrapped · click to expand</sub></summary>
+
+<br/>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6"><source media="(prefers-color-scheme: light)" srcset="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=2&column=6"><img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" /></picture>
+</div>
+
+<div align="center">
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
+
+</div>
+
+<div align="center">
+  <sub>🌳 A bonsai that grows with my commits</sub><br/>
+  <img src="assets/bonsai/bonsai.svg" width="420" alt="🌳 A bonsai that grows with my commits" />
+</div>
+
+<p align="center"><sub>⏱️ Coding time (WakaTime)</sub></p>
+
+<!--WAKA:START-->
+<p align="center"><sub>WakaTime stats will show up here once the account is connected.</sub></p>
+<!--WAKA:END-->
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="contact"></a>
+
+## 📫 Connect With Me · `$ connect --socials`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600" />
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
+    <img src="https://img.shields.io/badge/LinkedIn-Juan%20Sebastián-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:technologyconexion@gmail.com">
+    <img src="https://img.shields.io/badge/Dev-technologyconexion@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:jseguacla@yahoo.es">
+    <img src="https://img.shields.io/badge/Email-jseguacla@yahoo.es-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:juan.guayazan-c@mail.escuelaing.edu.co">
+    <img src="https://img.shields.io/badge/Student%20Email-juan.guayazan--c@mail.escuelaing.edu.co-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
+  </a>
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="triqui"></a>
+
+<!--TRIQUI:START-->
+## 🎮 Play Tic-Tac-Toe With Me
+
+<div align="center">
+
+| | | |
+|:-:|:-:|:-:|
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C1&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C2&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C3&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C4&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C5&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C6&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C7&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C8&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C9&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+
+</div>
+
+<p align="center">Your turn: you play ❌. Click an empty square, then <b>Submit new issue</b>; the bot answers with ⭕ in seconds.</p>
+
+<details>
+<summary>Latest moves</summary>
+
+- —
+
+<sub>Games: 0 · Won by visitors: 0 · Draws: 0 · Won by the bot: 0</sub>
+
+</details>
+<!--TRIQUI:END-->
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="credits"></a>
+
+## 🙏 Credits
+
+<details>
+<summary><code>juan:~$ cat CREDITS</code> &nbsp;<sub>▸ authors of the resources used · click to expand</sub></summary>
+
+<br/>
+
+The banner, About Me diagram, equalizer, dividers and footer are my own design. Everything else comes from the open work of these people:
+
+| Resource | Author | Used for |
+|---|---|---|
+| [capsule-render](https://github.com/kyechan99/capsule-render) | kyechan99 | Wave header |
+| [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) | Jonah Lawrence (DenverCoder1) | Typing text |
+| [Shields.io](https://github.com/badges/shields) | Shields.io contributors | Badges |
+| [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter) | Anton Komarev | Visitor counter |
+| [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) | Anurag Hazra · hosted by Rick Staa | Stats card |
+| [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) | Jonah Lawrence (DenverCoder1) | Contribution streak |
+| [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) | vn7n24fzkq | Summary and languages |
+| [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) | Ryo Mabuchi (ryo-ma) | Trophies |
+| [GitHub Readme Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | Ashutosh Dwivedi (Ashutosh00710) | Activity graph |
+| [Skill Icons](https://github.com/tandpfun/skill-icons) | tandpfun | Tech icons |
+| [Devicon](https://github.com/devicons/devicon) | Devicon contributors | Tech icons |
+| [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | AI tool icons |
+| [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | Animated GIFs |
+| [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Year in review |
+| [git-bonsai](https://github.com/egorthinks/git-bonsai) | Egor Fedorov | Commit bonsai |
+| [WakaTime](https://wakatime.com) | WakaTime | Coding time data |
+
+<sub>Logos belong to their respective owners.</sub>
+
+</details>
+
+<br/>
+
+<div align="center">
+  <img src="assets/footer-skate.en.svg" width="100%" alt="juan: exit" />
+</div>
