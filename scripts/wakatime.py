@@ -25,12 +25,13 @@ def main():
     datos = None
     if clave:
         req = urllib.request.Request('https://wakatime.com/api/v1/users/current/stats/last_7_days',
-                                     headers={'Authorization': 'Basic ' + base64.b64encode(clave.encode()).decode()})
+                                     headers={'Authorization': 'Basic ' + base64.b64encode(clave.encode()).decode(),
+                                              'User-Agent': 'perfil-readme/1.0', 'Accept': 'application/json'})
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 datos = json.load(r).get('data')
         except Exception as e:  # sin datos, se deja el aviso y no falla el resto del workflow
-            print('WakaTime no respondió:', type(e).__name__)
+            print('WakaTime no respondió:', type(e).__name__, getattr(e, 'code', ''), getattr(e, 'reason', ''))
     for archivo, lang in (('README.md', 'es'), ('README.en.md', 'en')):
         with open(archivo, encoding='utf-8') as f:
             s = f.read()

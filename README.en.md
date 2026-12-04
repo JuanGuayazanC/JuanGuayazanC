@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo"><img src="https://img.shields.io/badge/CV-View_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="CV on LinkedIn" /></a>
   &nbsp;
-  <a href="#proyectos"><img src="https://img.shields.io/badge/Featured_projects-↓-0e75b6?style=for-the-badge" alt="Featured projects" /></a>
+  <a href="#proyectos"><img src="https://img.shields.io/badge/Projects-↓-0e75b6?style=for-the-badge" alt="Projects" /></a>
 </p>
 
 <div align="center">
@@ -60,28 +60,26 @@
 ## 🗂️ Projects · `$ ls ~/projects`
 
 <!--PROYECTOS:START-->
-<h3 align="center">Featured projects</h3>
 <p align="center">
-  <a href="https://github.com/Desparcha2-SWNT"><img src="assets/destacado-0.en.svg" width="32%" alt="Festa" /></a>
-  <a href="https://github.com/RaceFlowECI"><img src="assets/destacado-1.en.svg" width="32%" alt="RaceFlow" /></a>
-  <a href="https://github.com/AgentGuard-FDSI"><img src="assets/destacado-2.en.svg" width="32%" alt="AgentGuard" /></a>
-  <a href="https://github.com/techcup-futbol-dosw"><img src="assets/destacado-3.en.svg" width="32%" alt="TechCup Fútbol" /></a>
-  <a href="https://github.com/JuanGuayazanC/SICEI-MBDA"><img src="assets/destacado-4.en.svg" width="32%" alt="SICEI" /></a>
-  <a href="https://github.com/JuanGuayazanC/POOBvsZOMBIES-POOB"><img src="assets/destacado-5.en.svg" width="32%" alt="POOBvsZOMBIES" /></a>
+  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.en.svg" width="40%" alt="Organizations" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.en.svg" width="40%" alt="Repositories" /></a>
 </p>
 
-<h3 align="center">Explore more</h3>
-<p align="center">
-  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.en.svg" width="32%" alt="Organizations" /></a>
-  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.en.svg" width="32%" alt="Repositories" /></a>
-  <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.en.svg" width="32%" alt="Star lists" /></a>
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center">
 
-<h3 align="center">Star lists</h3>
-<p align="center"><sub>Among many others:</sub></p>
-<p align="center">
-  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.en.svg" width="32%" alt="Systems Engineering list" /></a>
-</p>
+<a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.en.svg" width="600" alt="Star lists" /></a>
+
+<sub>Among many others:</sub>
+
+<a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.en.svg" width="330" alt="Systems Engineering list" /></a>
+
+</td>
+</tr>
+</table>
+</div>
 <!--PROYECTOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
