@@ -6,7 +6,4 @@
 <circle cx="92" cy="68" r="2.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
 <circle cx="96" cy="120" r="2.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
 <circle cx="32" cy="124" r="2.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
-<text x="118" y="78" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="700" fill="#e6edf7">Stars</text>
-<text x="118" y="112" font-family="Fira Code, Consolas, monospace" font-size="30" font-weight="700" fill="#e3b341">236</text>
-<text x="118" y="136" font-family="Fira Code, Consolas, monospace" font-size="10.5" fill="#8b949e">repos I keep as reference</text>
-<text x="312" y="156" font-family="Fira Code, Consolas, monospace" font-size="10" fill="#e3b341" text-anchor="end">open ↗</text></svg>
+<text x="112" y="80" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="700" fill="#e6edf7">Star lists</text><text x="112" y="104" font-family="Fira Code, Consolas, monospace" font-size="10.5" fill="#8b949e">Systems Engineering and</text><text x="112" y="120" font-family="Fira Code, Consolas, monospace" font-size="10.5" fill="#8b949e">other useful resources</text><text x="312" y="156" font-family="Fira Code, Consolas, monospace" font-size="10" fill="#e3b341" text-anchor="end">open ↗</text></svg>
