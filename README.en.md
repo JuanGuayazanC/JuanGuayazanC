@@ -24,17 +24,27 @@
   <img src="https://img.shields.io/badge/📍_Bogotá-Colombia-0e75b6?style=for-the-badge&labelColor=0d1117&color=0e75b6" />
 </div>
 
+<p align="center">
+  <a href="#stack">Stack</a> ·
+  <a href="#habilidades">Skills</a> ·
+  <a href="#aprendiendo">Learning</a> ·
+  <a href="#stats">Stats</a> ·
+  <a href="#contacto">Contact</a>
+</p>
+
 <div align="center">
   <img src="assets/banner.en.svg" width="1100" alt="Vim window with profile.yml of Juan Sebastián Guayazán Clavijo" />
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
   <img src="assets/pista.en.svg" width="1100" alt="Skating track with the Study Centers: Computing Fundamentals; Software Engineering; Data, Technology and Society; Technology Architecture and Security" />
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="stack"></a>
 
 ## 🛠️ Tech Stack
 
@@ -52,21 +62,21 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ⚙ backend:</code></p>
-<img src="https://skillicons.dev/icons?i=spring,kafka&theme=dark" /><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,kafka&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,kafka&theme=light"><img src="https://skillicons.dev/icons?i=spring,kafka&theme=dark" /></picture><br>
 <sub><code>Spring Boot · Lombok · Kafka</code></sub>
 </td>
 </tr>
 <tr>
 <td align="center">
 <p align="left"><code>├─ ◫ frontend:</code></p>
-<img src="https://skillicons.dev/icons?i=react&theme=dark" /><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light"><img src="https://skillicons.dev/icons?i=react&theme=dark" /></picture><br>
 <sub><code>React</code></sub>
 </td>
 </tr>
 <tr>
 <td align="center">
 <p align="left"><code>├─ ✓ build_and_testing:</code></p>
-<img src="https://skillicons.dev/icons?i=maven&theme=dark" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=maven&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=maven&theme=light"><img src="https://skillicons.dev/icons?i=maven&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="45" height="45" /><br>
 <sub><code>Maven · JUnit</code></sub>
 </td>
@@ -92,7 +102,7 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ▣ relational:</code></p>
-<img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="45" height="45" /><br>
 <sub><code>PostgreSQL · Oracle</code></sub>
 </td>
@@ -100,7 +110,7 @@
 <tr>
 <td align="center">
 <p align="left"><code>╰─ ◇ non_relational:</code></p>
-<img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" /><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,redis&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,redis&theme=light"><img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" /></picture><br>
 <sub><code>MongoDB · Redis</code></sub>
 </td>
 </tr>
@@ -119,14 +129,14 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ◉ machine_learning:</code></p>
-<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" /><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=light"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" /></picture><br>
 <sub><code>TensorFlow</code></sub>
 </td>
 </tr>
 <tr>
 <td align="center">
 <p align="left"><code>├─ ▤ environments_and_notebooks:</code></p>
-<img src="https://skillicons.dev/icons?i=anaconda&theme=dark" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=anaconda&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=anaconda&theme=light"><img src="https://skillicons.dev/icons?i=anaconda&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="45" height="45" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" width="45" height="45" /><br>
 <sub><code>Anaconda · Jupyter · Google Colab</code></sub>
@@ -154,9 +164,9 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ⌨ ides_and_editors:</code></p>
-<img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea,pycharm&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=idea,pycharm&theme=light"><img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" width="45" height="45" />
-<img src="https://skillicons.dev/icons?i=vscode&theme=dark" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
 <sub><code>IntelliJ IDEA · PyCharm · DataGrip · VS Code · Eclipse · BlueJ · Oracle SQL Developer</code></sub>
 </td>
@@ -164,14 +174,14 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ☁ version_control_and_deploy:</code></p>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark" /><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=light"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark" /></picture><br>
 <sub><code>Git · GitHub · GitHub Actions · Docker · AWS · Azure · Vercel · Postman</code></sub>
 </td>
 </tr>
 <tr>
 <td align="center">
 <p align="left"><code>├─ ✎ design_and_management:</code></p>
-<img src="https://skillicons.dev/icons?i=figma&theme=dark" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma&theme=light"><img src="https://skillicons.dev/icons?i=figma&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" /><br>
 <sub><code>Figma · Jira · Astah</code></sub>
 </td>
@@ -199,13 +209,13 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ✎ assistants:</code></p>
-<img src="assets/icons/ai-openai.svg" width="45" height="45" alt="ChatGPT" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-openai.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-openai-light.svg"><img src="assets/icons/ai-openai.svg" width="45" height="45" alt="ChatGPT" /></picture>
 <img src="assets/icons/ai-claude.svg" width="45" height="45" alt="Claude" />
 <img src="assets/icons/ai-gemini.svg" width="45" height="45" alt="Gemini" />
 <img src="assets/icons/ai-copilot.svg" width="45" height="45" alt="Microsoft Copilot" />
 <img src="assets/icons/ai-deepseek.svg" width="45" height="45" alt="DeepSeek" />
 <img src="assets/icons/ai-metaai.svg" width="45" height="45" alt="Meta AI" />
-<img src="assets/icons/ai-grok.svg" width="45" height="45" alt="Grok" /><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-grok.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-grok-light.svg"><img src="assets/icons/ai-grok.svg" width="45" height="45" alt="Grok" /></picture><br>
 <sub><code>ChatGPT · Claude · Gemini · Microsoft Copilot · DeepSeek · Meta AI · Grok</code></sub>
 </td>
 </tr>
@@ -233,8 +243,8 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ∑ study_and_ai_development:</code></p>
-<img src="assets/icons/ai-notebooklm.svg" width="45" height="45" alt="NotebookLM" />
-<img src="assets/icons/ai-ollama.svg" width="45" height="45" alt="Ollama" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-notebooklm.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-notebooklm-light.svg"><img src="assets/icons/ai-notebooklm.svg" width="45" height="45" alt="NotebookLM" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-ollama.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-ollama-light.svg"><img src="assets/icons/ai-ollama.svg" width="45" height="45" alt="Ollama" /></picture>
 <img src="assets/icons/ai-langchain.svg" width="45" height="45" alt="LangChain" /><br>
 <sub><code>NotebookLM · Ollama · LangChain</code></sub>
 </td>
@@ -252,7 +262,9 @@
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="habilidades"></a>
 
 ## 📡 Skills · `$ ./skills --radar`
 
@@ -264,7 +276,9 @@
   </picture>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="aprendiendo"></a>
 
 ## 🌱 Currently Learning · `$ ls ~/learning`
 
@@ -293,7 +307,9 @@
 </tr>
 </table>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="stats"></a>
 
 ## 📊 GitHub Stats · `$ git shortlog --stat`
 
@@ -302,8 +318,8 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&locale=en" width="49%" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage"><img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&locale=en"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=default&hide_border=true&locale=en"><img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&locale=en" width="49%" /></picture>
 </div>
 
 <details>
@@ -312,11 +328,11 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=default"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" /></picture>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6" width="100%" alt="Daily activity graph" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=github-light&hide_border=true&area=true&area_color=0e75b6"><img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6" width="100%" alt="Daily activity graph" /></picture>
 </div>
 
 </details>
@@ -327,8 +343,8 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" width="49%" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=default"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JuanGuayazanC&theme=tokyonight" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=default"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanGuayazanC&theme=tokyonight" width="49%" /></picture>
 </div>
 
 </details>
@@ -339,7 +355,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6"><source media="(prefers-color-scheme: light)" srcset="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=2&column=6"><img src="https://github-trophies.vercel.app/?username=JuanGuayazanC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=6" /></picture>
 </div>
 
 <div align="center">
@@ -350,7 +366,9 @@
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="contacto"></a>
 
 ## 📫 Connect With Me · `$ connect --socials`
 
@@ -378,8 +396,6 @@
 
 <br/>
 
-<p align="center"><code>juan:~$ exit · thanks for stopping by 👋</code></p>
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0e75b6&height=130&section=footer&animation=fadeIn" />
+  <img src="assets/footer.en.svg" width="100%" alt="juan: exit" />
 </div>
