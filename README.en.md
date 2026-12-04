@@ -8,6 +8,20 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/🌐_English-0e75b6?style=for-the-badge" alt="English" /></a>
 </p>
 
+<a id="intro"></a>
+
+<p align="center">
+  <b>Systems Engineering student</b> at Escuela Colombiana de Ingeniería Julio Garavito (Bogotá, Colombia).<br/>
+  Looking for an <b>internship starting in the first semester of 2027</b>.<br/>
+  <b>Experience:</b> teaching assistant for Data and Algorithm Design (2025 and 2026) · IT services lead at Papelitos Cuyabrita (2020 – 2022).
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo"><img src="https://img.shields.io/badge/CV-View_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="CV on LinkedIn" /></a>
+  &nbsp;
+  <a href="#proyectos"><img src="https://img.shields.io/badge/Featured_projects-↓-0e75b6?style=for-the-badge" alt="Featured projects" /></a>
+</p>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Code+is+poetry+that+machines+understand+%E2%9A%A1;Learn%2C+build%2C+repeat+%F0%9F%94%81;Every+bug+is+a+lesson+in+disguise+%F0%9F%90%9E;Curiosity+compiles+dreams+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
@@ -25,19 +39,50 @@
 </div>
 
 <p align="center">
+  <a href="#proyectos">Projects</a> ·
   <a href="#about">About</a> ·
   <a href="#stack">Stack</a> ·
   <a href="#skills">Skills</a> ·
   <a href="#learning">Learning</a> ·
   <a href="#stats">Stats</a> ·
-  <a href="#triqui">Play</a> ·
-  <a href="#proyectos">Projects</a> ·
-  <a href="#contact">Contact</a>
+  <a href="#contact">Contact</a> ·
+  <a href="#triqui">Play</a>
 </p>
 
 <div align="center">
   <img src="assets/banner.en.svg" width="1100" alt="Vim window with profile.yml of Juan Sebastián Guayazán Clavijo" />
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="proyectos"></a>
+
+## 🗂️ Projects · `$ ls ~/projects`
+
+<!--PROYECTOS:START-->
+<h3 align="center">Featured projects</h3>
+<p align="center">
+  <a href="https://github.com/Desparcha2-SWNT"><img src="assets/destacado-0.en.svg" width="32%" alt="Festa" /></a>
+  <a href="https://github.com/RaceFlowECI"><img src="assets/destacado-1.en.svg" width="32%" alt="RaceFlow" /></a>
+  <a href="https://github.com/AgentGuard-FDSI"><img src="assets/destacado-2.en.svg" width="32%" alt="AgentGuard" /></a>
+  <a href="https://github.com/techcup-futbol-dosw"><img src="assets/destacado-3.en.svg" width="32%" alt="TechCup Fútbol" /></a>
+  <a href="https://github.com/JuanGuayazanC/SICEI-MBDA"><img src="assets/destacado-4.en.svg" width="32%" alt="SICEI" /></a>
+  <a href="https://github.com/JuanGuayazanC/POOBvsZOMBIES-POOB"><img src="assets/destacado-5.en.svg" width="32%" alt="POOBvsZOMBIES" /></a>
+</p>
+
+<h3 align="center">Explore more</h3>
+<p align="center">
+  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.en.svg" width="32%" alt="Organizations" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.en.svg" width="32%" alt="Repositories" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.en.svg" width="32%" alt="Star lists" /></a>
+</p>
+
+<h3 align="center">Star lists</h3>
+<p align="center"><sub>Among many others:</sub></p>
+<p align="center">
+  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.en.svg" width="32%" alt="Systems Engineering list" /></a>
+</p>
+<!--PROYECTOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -219,6 +264,34 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
+<a id="contact"></a>
+
+## 📫 Connect With Me · `$ connect --socials`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600" />
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
+    <img src="https://img.shields.io/badge/LinkedIn-Juan%20Sebastián-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:technologyconexion@gmail.com">
+    <img src="https://img.shields.io/badge/Dev-technologyconexion@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:jseguacla@yahoo.es">
+    <img src="https://img.shields.io/badge/Email-jseguacla@yahoo.es-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:juan.guayazan-c@mail.escuelaing.edu.co">
+    <img src="https://img.shields.io/badge/Student%20Email-juan.guayazan--c@mail.escuelaing.edu.co-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
+  </a>
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
 <a id="triqui"></a>
 
 <!--TRIQUI:START-->
@@ -245,65 +318,6 @@
 
 </details>
 <!--TRIQUI:END-->
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<a id="proyectos"></a>
-
-## 🗂️ Projects · `$ ls ~/projects`
-
-<!--PROYECTOS:START-->
-<h3 align="center">Featured projects</h3>
-<p align="center">
-  <a href="https://github.com/Desparcha2-SWNT"><img src="assets/destacado-0.en.svg" width="32%" alt="Festa" /></a>
-  <a href="https://github.com/RaceFlowECI"><img src="assets/destacado-1.en.svg" width="32%" alt="RaceFlow" /></a>
-  <a href="https://github.com/AgentGuard-FDSI"><img src="assets/destacado-2.en.svg" width="32%" alt="AgentGuard" /></a>
-  <a href="https://github.com/techcup-futbol-dosw"><img src="assets/destacado-3.en.svg" width="32%" alt="TechCup Fútbol" /></a>
-  <a href="https://github.com/JuanGuayazanC/SICEI-MBDA"><img src="assets/destacado-4.en.svg" width="32%" alt="SICEI" /></a>
-  <a href="https://github.com/JuanGuayazanC/POOBvsZOMBIES-POOB"><img src="assets/destacado-5.en.svg" width="32%" alt="POOBvsZOMBIES" /></a>
-</p>
-
-<h3 align="center">Explore more</h3>
-<p align="center">
-  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.en.svg" width="32%" alt="Organizations" /></a>
-  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.en.svg" width="32%" alt="Repositories" /></a>
-  <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.en.svg" width="32%" alt="Star lists" /></a>
-</p>
-
-<h3 align="center">Star lists</h3>
-<p align="center"><sub>Among many others:</sub></p>
-<p align="center">
-  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.en.svg" width="32%" alt="Systems Engineering list" /></a>
-</p>
-<!--PROYECTOS:END-->
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<a id="contact"></a>
-
-## 📫 Connect With Me · `$ connect --socials`
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600" />
-</div>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
-    <img src="https://img.shields.io/badge/LinkedIn-Juan%20Sebastián-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:technologyconexion@gmail.com">
-    <img src="https://img.shields.io/badge/Dev-technologyconexion@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:jseguacla@yahoo.es">
-    <img src="https://img.shields.io/badge/Email-jseguacla@yahoo.es-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:juan.guayazan-c@mail.escuelaing.edu.co">
-    <img src="https://img.shields.io/badge/Student%20Email-juan.guayazan--c@mail.escuelaing.edu.co-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
-  </a>
-</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
