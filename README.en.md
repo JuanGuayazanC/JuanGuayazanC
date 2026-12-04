@@ -259,7 +259,11 @@
   <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.en.svg" width="32%" alt="Star lists" /></a>
 </p>
 
-<p align="center"><sub>In the star lists, take a look at <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><b>Systems Engineering</b></a>: useful repos for the degree courses. The other lists also have resources that may help you.</sub></p>
+<h3 align="center">Star lists</h3>
+<p align="center"><sub>Among many others:</sub></p>
+<p align="center">
+  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.en.svg" width="32%" alt="Systems Engineering list" /></a>
+</p>
 <!--PROYECTOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />

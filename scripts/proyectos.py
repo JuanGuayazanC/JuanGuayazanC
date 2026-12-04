@@ -15,6 +15,8 @@ TEXTOS = {  # tipo: (es, en) -> (título, línea 1, línea 2, comando)
               ('Repositories', 'projects, labs', 'and practice', 'ls ~/repos')),
     'estrellas': (('Listas de estrellas', 'Ingeniería de Sistemas y', 'otros recursos útiles', 'gh star list'),
                   ('Star lists', 'Systems Engineering and', 'other useful resources', 'gh star list')),
+    'sistemas': (('Ingeniería de Sistemas', 'repos útiles para', 'las materias de la carrera', 'gh list sistemas'),
+                 ('Systems Engineering', 'useful repos for', 'the degree courses', 'gh list systems')),
 }
 
 def tarjeta(tipo, en, color):
@@ -41,6 +43,10 @@ def tarjeta(tipo, en, color):
                      f'<animate attributeName="y" values="{cy-22-k*8};{cy-26-k*10};{cy-22-k*8}" dur="2.4s" begin="{k*.3}s" repeatCount="indefinite"/></rect>')
         s.append(f'<path d="M{cx-14},{cy+4} v-12 m0,6 c10,0 12,-6 18,-6" stroke="{color}" stroke-width="2" fill="none"/>'
                  f'<circle cx="{cx-14}" cy="{cy+6}" r="3" fill="{color}"/><circle cx="{cx+6}" cy="{cy-2}" r="3" fill="{color}"/>')
+    elif tipo == 'sistemas':
+        s.append(f'<path d="M32,90 L62,76 L92,90 L62,104 Z" fill="{color}"/><path d="M46,97 v12 c8,8 24,8 32,0 v-12" fill="{CARD}" stroke="{color}" stroke-width="2"/>'
+                 f'<line x1="88" y1="91" x2="88" y2="110" stroke="{color}" stroke-width="2"/><circle cx="88" cy="112" r="3" fill="{color}">'
+                 f'<animate attributeName="cy" values="112;116;112" dur="1.5s" repeatCount="indefinite"/></circle>')
     else:
         estrella = 'M0,-22 L6,-7 L22,-7 L9,3 L14,19 L0,9 L-14,19 L-9,3 L-22,-7 L-6,-7 Z'
         s.append(f'<path d="{estrella}" transform="translate({cx},{cy})" fill="{color}"><animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.15;1" dur="1.8s" repeatCount="indefinite"/></path>')
@@ -55,21 +61,20 @@ def tarjeta(tipo, en, color):
 def bloque(en):
     suf = '.en' if en else ''
     alt = (('Organizations', 'Repositories', 'Star lists') if en else ('Organizaciones', 'Repositorios', 'Listas de estrellas'))
-    nota = (f'In the star lists, take a look at <a href="{LISTA}"><b>Systems Engineering</b></a>: useful repos for the degree courses. '
-            'The other lists also have resources that may help you.' if en else
-            f'En las listas de estrellas mira en especial <a href="{LISTA}"><b>Ingeniería de Sistemas</b></a>: repositorios útiles para las materias de la carrera. '
-            'En las demás listas también hay otros recursos que te pueden servir.')
+    titulo, sub, alt_l = (('Star lists', 'Among many others:', 'Systems Engineering list') if en
+                          else ('Listas de estrellas', 'Entre muchas otras:', 'Lista Ingeniería de Sistemas'))
     return (f'<!--PROYECTOS:START-->\n<p align="center">\n'
             f'  <a href="https://github.com/{USER}"><img src="assets/proyectos-organizaciones{suf}.svg" width="32%" alt="{alt[0]}" /></a>\n'
             f'  <a href="https://github.com/{USER}?tab=repositories"><img src="assets/proyectos-repos{suf}.svg" width="32%" alt="{alt[1]}" /></a>\n'
             f'  <a href="https://github.com/{USER}?tab=stars"><img src="assets/proyectos-estrellas{suf}.svg" width="32%" alt="{alt[2]}" /></a>\n'
-            f'</p>\n\n<p align="center"><sub>{nota}</sub></p>\n<!--PROYECTOS:END-->')
+            f'</p>\n\n<h3 align="center">{titulo}</h3>\n<p align="center"><sub>{sub}</sub></p>\n'
+            f'<p align="center">\n  <a href="{LISTA}"><img src="assets/proyectos-sistemas{suf}.svg" width="32%" alt="{alt_l}" /></a>\n</p>\n<!--PROYECTOS:END-->')
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     for en in (False, True):
         suf = '.en' if en else ''
-        for tipo, col in (('organizaciones', '#a371f7'), ('repos', '#00c6ff'), ('estrellas', '#e3b341')):
+        for tipo, col in (('organizaciones', '#a371f7'), ('repos', '#00c6ff'), ('estrellas', '#e3b341'), ('sistemas', '#3fb950')):
             with open(f'assets/proyectos-{tipo}{suf}.svg', 'w', encoding='utf-8', newline='\n') as f:
                 f.write(tarjeta(tipo, en, col))
         archivo = 'README.en.md' if en else 'README.md'
