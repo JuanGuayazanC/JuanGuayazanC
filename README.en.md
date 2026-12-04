@@ -30,6 +30,7 @@
   <a href="#habilidades">Skills</a> ·
   <a href="#aprendiendo">Learning</a> ·
   <a href="#stats">Stats</a> ·
+  <a href="#triqui">Play</a> ·
   <a href="#contacto">Contact</a>
 </p>
 
@@ -370,6 +371,35 @@
 </div>
 
 </details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="triqui"></a>
+
+<!--TRIQUI:START-->
+## 🎮 Play Tic-Tac-Toe With Me
+
+<div align="center">
+
+| | | |
+|:-:|:-:|:-:|
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C1&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C2&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C3&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C4&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C5&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C6&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C7&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C8&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C9&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+
+</div>
+
+<p align="center">Your turn: you play ❌. Click an empty square, then <b>Submit new issue</b>; the bot answers with ⭕ in seconds.</p>
+
+<details>
+<summary>Latest moves</summary>
+
+- —
+
+<sub>Games: 0 · Won by visitors: 0 · Draws: 0 · Won by the bot: 0</sub>
+
+</details>
+<!--TRIQUI:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
