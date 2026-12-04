@@ -13,13 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Banner vivo, ecualizador y proyectos
+      - name: Banner vivo y ecualizador
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/banner_vivo.py
           python3 scripts/ecualizador.py
-          python3 scripts/proyectos.py
       - name: Frase del día
         run: python3 scripts/frase.py
       - name: WakaTime
