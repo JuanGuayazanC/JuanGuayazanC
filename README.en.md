@@ -382,7 +382,7 @@
 <p align="center"><sub>⏱️ Coding time (WakaTime)</sub></p>
 
 <!--WAKA:START-->
-<sub>WakaTime stats will show up here once the account is connected.</sub>
+<p align="center"><sub>WakaTime stats will show up here once the account is connected.</sub></p>
 <!--WAKA:END-->
 
 </details>

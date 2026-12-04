@@ -13,7 +13,7 @@ def bloque(lang, datos):
     if not datos:
         msg = ('Las estadísticas de WakaTime aparecerán aquí cuando se conecte la cuenta.' if lang == 'es'
                else 'WakaTime stats will show up here once the account is connected.')
-        return f'<!--WAKA:START-->\n<sub>{msg}</sub>\n<!--WAKA:END-->'
+        return f'<!--WAKA:START-->\n<p align="center"><sub>{msg}</sub></p>\n<!--WAKA:END-->'
     total = datos.get('human_readable_total', '0 mins')
     cab = f'Últimos 7 días · {total}' if lang == 'es' else f'Last 7 days · {total}'
     filas = [f'{l["name"][:14]:<14} {l.get("text", ""):<16} {barra(l.get("percent", 0))} {l.get("percent", 0):5.1f} %'

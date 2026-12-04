@@ -382,7 +382,7 @@
 <p align="center"><sub>⏱️ Tiempo programando (WakaTime)</sub></p>
 
 <!--WAKA:START-->
-<sub>Las estadísticas de WakaTime aparecerán aquí cuando se conecte la cuenta.</sub>
+<p align="center"><sub>Las estadísticas de WakaTime aparecerán aquí cuando se conecte la cuenta.</sub></p>
 <!--WAKA:END-->
 
 </details>
