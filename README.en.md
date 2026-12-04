@@ -436,7 +436,7 @@ The banner, track, equalizer, About Me cards, dividers and footer are my own des
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | Animated GIFs |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Year in review |
 
-<sub>About Me section inspired by <a href="https://github.com/AnderssonProgramming">Andersson Sánchez</a>. Logos belong to their respective owners.</sub>
+<sub>Logos belong to their respective owners.</sub>
 
 </details>
 

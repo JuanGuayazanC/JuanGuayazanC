@@ -436,7 +436,7 @@ El banner, la pista, el ecualizador, las tarjetas de Sobre Mí, los separadores 
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | GIFs animados |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Resumen del año |
 
-<sub>Inspiración para la sección Sobre Mí: <a href="https://github.com/AnderssonProgramming">Andersson Sánchez</a>. Los logos pertenecen a sus respectivos dueños.</sub>
+<sub>Los logos pertenecen a sus respectivos dueños.</sub>
 
 </details>
 
