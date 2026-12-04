@@ -62,7 +62,7 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ⚙ backend:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,kafka&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,kafka&theme=light"><img src="https://skillicons.dev/icons?i=spring,kafka&theme=dark" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Ckafka&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring%2Ckafka&theme=light"><img src="https://skillicons.dev/icons?i=spring,kafka&theme=dark" /></picture><br>
 <sub><code>Spring Boot · Lombok · Kafka</code></sub>
 </td>
 </tr>
@@ -110,7 +110,7 @@
 <tr>
 <td align="center">
 <p align="left"><code>╰─ ◇ non_relational:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,redis&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,redis&theme=light"><img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb%2Credis&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb%2Credis&theme=light"><img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" /></picture><br>
 <sub><code>MongoDB · Redis</code></sub>
 </td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ⌨ ides_and_editors:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea,pycharm&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=idea,pycharm&theme=light"><img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea%2Cpycharm&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=idea%2Cpycharm&theme=light"><img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" width="45" height="45" />
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" /></picture>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
@@ -174,7 +174,7 @@
 <tr>
 <td align="center">
 <p align="left"><code>├─ ☁ version_control_and_deploy:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=light"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cdocker%2Caws%2Cazure%2Cvercel%2Cpostman&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cdocker%2Caws%2Cazure%2Cvercel%2Cpostman&theme=light"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark" /></picture><br>
 <sub><code>Git · GitHub · GitHub Actions · Docker · AWS · Azure · Vercel · Postman</code></sub>
 </td>
 </tr>
@@ -318,7 +318,7 @@
 </div>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage"><img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage"><img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" width="49%" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&locale=en"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=default&hide_border=true&locale=en"><img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&locale=en" width="49%" /></picture>
 </div>
 
