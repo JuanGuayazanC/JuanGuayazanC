@@ -30,6 +30,7 @@
   <a href="#habilidades">Habilidades</a> ·
   <a href="#aprendiendo">Aprendiendo</a> ·
   <a href="#stats">Estadísticas</a> ·
+  <a href="#triqui">Triqui</a> ·
   <a href="#contacto">Contacto</a>
 </p>
 
@@ -46,6 +47,11 @@
 <div align="center">
   <img src="assets/about.svg" width="100%" alt="Sobre mí como diagrama de arquitectura: experiencia, valores y formación conectados a un mismo núcleo" />
 </div>
+
+<!--FRASE:START-->
+<p align="center"><sub>💬 Frase del día</sub><br/>
+<i>“Un problema bien planteado está medio resuelto.”</i><br/><sub>— Charles Kettering</sub></p>
+<!--FRASE:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -369,7 +375,47 @@
 
 </div>
 
+<div align="center">
+  <sub>🌳 Bonsái que crece con mis commits</sub><br/>
+  <img src="assets/bonsai/bonsai.svg" width="420" alt="🌳 Bonsái que crece con mis commits" />
+</div>
+
+<p align="center"><sub>⏱️ Tiempo programando (WakaTime)</sub></p>
+
+<!--WAKA:START-->
+<p align="center"><sub>Las estadísticas de WakaTime aparecerán aquí cuando se conecte la cuenta.</sub></p>
+<!--WAKA:END-->
+
 </details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="triqui"></a>
+
+<!--TRIQUI:START-->
+## 🎮 Juega Triqui Conmigo
+
+<div align="center">
+
+| | | |
+|:-:|:-:|:-:|
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C1&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C2&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C3&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C4&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C5&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C6&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C7&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C8&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C9&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+
+</div>
+
+<p align="center">Tu turno: juegas con ❌. Haz clic en una casilla vacía y luego en <b>Submit new issue</b>; el bot responde con ⭕ en segundos.</p>
+
+<details>
+<summary>Últimas jugadas</summary>
+
+- —
+
+<sub>Partidas: 0 · Ganadas por visitantes: 0 · Empates: 0 · Ganadas por el bot: 0</sub>
+
+</details>
+<!--TRIQUI:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -428,6 +474,8 @@ El banner, el diagrama de Sobre Mí, el ecualizador, los separadores y el pie so
 | [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | Íconos de herramientas de IA |
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | GIFs animados |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Resumen del año |
+| [git-bonsai](https://github.com/egorthinks/git-bonsai) | Egor Fedorov | Bonsái de commits |
+| [WakaTime](https://wakatime.com) | WakaTime | Datos de tiempo programando |
 
 <sub>Los logos pertenecen a sus respectivos dueños.</sub>
 
