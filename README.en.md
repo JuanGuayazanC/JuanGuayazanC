@@ -406,6 +406,40 @@
   </a>
 </div>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="creditos"></a>
+
+## 🙏 Credits · `$ cat CREDITS`
+
+<details>
+<summary>The banner, track, equalizer, About Me cards, dividers and footer are my own design. · click to expand</summary>
+
+<br/>
+
+The banner, track, equalizer, About Me cards, dividers and footer are my own design. Everything else comes from the open work of these people:
+
+| Resource | Author | Used for |
+|---|---|---|
+| [capsule-render](https://github.com/kyechan99/capsule-render) | kyechan99 | Wave header |
+| [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) | Jonah Lawrence (DenverCoder1) | Typing text |
+| [Shields.io](https://github.com/badges/shields) | Shields.io contributors | Badges |
+| [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter) | Anton Komarev | Visitor counter |
+| [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) | Anurag Hazra · hosted by Rick Staa | Stats card |
+| [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) | Jonah Lawrence (DenverCoder1) | Contribution streak |
+| [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) | vn7n24fzkq | Summary and languages |
+| [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) | Ryo Mabuchi (ryo-ma) | Trophies |
+| [GitHub Readme Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | Ashutosh Dwivedi (Ashutosh00710) | Activity graph |
+| [Skill Icons](https://github.com/tandpfun/skill-icons) | tandpfun | Tech icons |
+| [Devicon](https://github.com/devicons/devicon) | Devicon contributors | Tech icons |
+| [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | AI tool icons |
+| [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | Animated GIFs |
+| [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Year in review |
+
+<sub>About Me section inspired by <a href="https://github.com/AnderssonProgramming">Andersson Sánchez</a>. Logos belong to their respective owners.</sub>
+
+</details>
+
 <br/>
 
 <div align="center">

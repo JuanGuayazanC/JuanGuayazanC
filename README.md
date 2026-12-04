@@ -406,6 +406,40 @@
   </a>
 </div>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="creditos"></a>
+
+## 🙏 Créditos · `$ cat CREDITS`
+
+<details>
+<summary>El banner, la pista, el ecualizador, las tarjetas de Sobre Mí, los separadores y el pie son diseño propio. · clic para expandir</summary>
+
+<br/>
+
+El banner, la pista, el ecualizador, las tarjetas de Sobre Mí, los separadores y el pie son diseño propio. Lo demás viene del trabajo abierto de estas personas:
+
+| Recurso | Autor | Uso |
+|---|---|---|
+| [capsule-render](https://github.com/kyechan99/capsule-render) | kyechan99 | Encabezado con ola |
+| [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) | Jonah Lawrence (DenverCoder1) | Texto que se escribe solo |
+| [Shields.io](https://github.com/badges/shields) | Shields.io contributors | Insignias |
+| [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter) | Anton Komarev | Contador de visitas |
+| [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) | Anurag Hazra · instancia de Rick Staa | Tarjeta de estadísticas |
+| [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) | Jonah Lawrence (DenverCoder1) | Racha de contribuciones |
+| [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) | vn7n24fzkq | Resumen y lenguajes |
+| [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) | Ryo Mabuchi (ryo-ma) | Trofeos |
+| [GitHub Readme Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | Ashutosh Dwivedi (Ashutosh00710) | Gráfica de actividad |
+| [Skill Icons](https://github.com/tandpfun/skill-icons) | tandpfun | Íconos de tecnologías |
+| [Devicon](https://github.com/devicons/devicon) | Devicon contributors | Íconos de tecnologías |
+| [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | Íconos de herramientas de IA |
+| [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | GIFs animados |
+| [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Resumen del año |
+
+<sub>Inspiración para la sección Sobre Mí: <a href="https://github.com/AnderssonProgramming">Andersson Sánchez</a>. Los logos pertenecen a sus respectivos dueños.</sub>
+
+</details>
+
 <br/>
 
 <div align="center">
