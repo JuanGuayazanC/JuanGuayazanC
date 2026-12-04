@@ -27,10 +27,10 @@
 <p align="center">
   <a href="#about">About</a> ·
   <a href="#stack">Stack</a> ·
-  <a href="#habilidades">Skills</a> ·
-  <a href="#aprendiendo">Learning</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="#learning">Learning</a> ·
   <a href="#stats">Stats</a> ·
-  <a href="#contacto">Contact</a>
+  <a href="#contact">Contact</a>
 </p>
 
 <div align="center">
@@ -269,7 +269,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<a id="habilidades"></a>
+<a id="skills"></a>
 
 ## 📡 Skills · `$ ./skills --radar`
 
@@ -283,7 +283,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<a id="aprendiendo"></a>
+<a id="learning"></a>
 
 ## 🌱 Currently Learning · `$ ls ~/learning`
 
@@ -373,7 +373,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<a id="contacto"></a>
+<a id="contact"></a>
 
 ## 📫 Connect With Me · `$ connect --socials`
 
@@ -401,7 +401,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<a id="creditos"></a>
+<a id="credits"></a>
 
 ## 🙏 Credits
 

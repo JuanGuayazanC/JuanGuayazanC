@@ -9,27 +9,27 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1;Aprender%2C+construir%2C+repetir+%F0%9F%94%81;Cada+bug+es+una+lecci%C3%B3n+disfrazada+%F0%9F%90%9E;La+curiosidad+compila+sue%C3%B1os+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1;Aprender%2C+construir%2C+repetir+%F0%9F%94%81;Cada+bug+es+una+lecci%C3%B3n+disfrazada+%F0%9F%90%9E;La+curiosidad+compila+sue%C3%B1os+%E2%9C%A8;Siempre+construyendo+lo+que+importa+%F0%9F%9A%80" alt="Texto animado" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/github/followers/JuanGuayazanC?label=Followers&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
+  <img src="https://img.shields.io/github/followers/JuanGuayazanC?label=Seguidores&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=JuanGuayazanC&style=for-the-badge&color=0e75b6&label=VISITAS" />
   &nbsp;
-  <img src="https://img.shields.io/github/stars/JuanGuayazanC?affiliations=OWNER&label=Stars&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
+  <img src="https://img.shields.io/github/stars/JuanGuayazanC?affiliations=OWNER&label=Estrellas&logo=github&logoColor=white&style=for-the-badge&labelColor=0d1117&color=0e75b6" />
   &nbsp;
   <img src="https://img.shields.io/badge/📍_Bogotá-Colombia-0e75b6?style=for-the-badge&labelColor=0d1117&color=0e75b6" />
 </div>
 
 <p align="center">
   <a href="#about">Sobre mí</a> ·
-  <a href="#stack">Stack</a> ·
+  <a href="#stack">Tecnologías</a> ·
   <a href="#habilidades">Habilidades</a> ·
   <a href="#aprendiendo">Aprendiendo</a> ·
-  <a href="#stats">Stats</a> ·
+  <a href="#stats">Estadísticas</a> ·
   <a href="#contacto">Contacto</a>
 </p>
 
@@ -51,14 +51,14 @@
 
 <a id="stack"></a>
 
-## 🛠️ Tech Stack
+## 🛠️ Tecnologías · `$ ls tecnologias`
 
 <div align="center">
   <img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" />
 </div>
 
 <details>
-<summary><code>juan:~$ ls stack/frameworks</code> &nbsp;<sub>▸ frameworks · clic para expandir</sub></summary>
+<summary><code>juan:~$ ls tecnologias/frameworks</code> &nbsp;<sub>▸ frameworks · clic para expandir</sub></summary>
 
 <br/>
 
@@ -98,7 +98,7 @@
 </details>
 
 <details>
-<summary><code>juan:~$ ls stack/bases_de_datos</code> &nbsp;<sub>▸ bases de datos · clic para expandir</sub></summary>
+<summary><code>juan:~$ ls tecnologias/bases_de_datos</code> &nbsp;<sub>▸ bases de datos · clic para expandir</sub></summary>
 
 <br/>
 
@@ -125,7 +125,7 @@
 </details>
 
 <details>
-<summary><code>juan:~$ ls stack/ciencia_de_datos</code> &nbsp;<sub>▸ ciencia de datos · clic para expandir</sub></summary>
+<summary><code>juan:~$ ls tecnologias/ciencia_de_datos</code> &nbsp;<sub>▸ ciencia de datos · clic para expandir</sub></summary>
 
 <br/>
 
@@ -133,7 +133,7 @@
 <table width="100%">
 <tr>
 <td align="center">
-<p align="left"><code>├─ ◉ machine_learning:</code></p>
+<p align="left"><code>├─ ◉ aprendizaje_automático:</code></p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=light"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" /></picture><br>
 <sub><code>TensorFlow</code></sub>
 </td>
@@ -160,7 +160,7 @@
 </details>
 
 <details>
-<summary><code>juan:~$ ls stack/herramientas</code> &nbsp;<sub>▸ herramientas · clic para expandir</sub></summary>
+<summary><code>juan:~$ ls tecnologias/herramientas</code> &nbsp;<sub>▸ herramientas · clic para expandir</sub></summary>
 
 <br/>
 
@@ -205,7 +205,7 @@
 </details>
 
 <details>
-<summary><code>juan:~$ ls stack/ia</code> &nbsp;<sub>▸ inteligencia artificial · clic para expandir</sub></summary>
+<summary><code>juan:~$ ls tecnologias/ia</code> &nbsp;<sub>▸ inteligencia artificial · clic para expandir</sub></summary>
 
 <br/>
 
@@ -271,7 +271,7 @@
 
 <a id="habilidades"></a>
 
-## 📡 Habilidades · `$ ./skills --radar`
+## 📡 Habilidades · `$ ./habilidades --radar`
 
 <p align="center">
   <picture>
@@ -285,7 +285,7 @@
 
 <a id="aprendiendo"></a>
 
-## 🌱 Actualmente Aprendiendo · `$ ls ~/learning`
+## 🌱 Actualmente Aprendiendo · `$ ls ~/aprendiendo`
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="120" />
@@ -316,19 +316,19 @@
 
 <a id="stats"></a>
 
-## 📊 GitHub Stats · `$ git shortlog --stat`
+## 📊 Estadísticas de GitHub · `$ git shortlog --stat`
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" />
 </div>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage"><img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage&locale=es"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&show=reviews%2Cprs_merged%2Cprs_merged_percentage&locale=es"><img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage&locale=es" width="49%" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=default&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es"><img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" width="49%" /></picture>
 </div>
 
 <details>
-<summary><code>juan:~$ gh activity</code> &nbsp;<sub>▸ resumen de contribuciones y actividad diaria · clic para expandir</sub></summary>
+<summary><code>juan:~$ gh actividad</code> &nbsp;<sub>▸ resumen de contribuciones y actividad diaria · clic para expandir</sub></summary>
 
 <br/>
 
@@ -337,13 +337,13 @@
 </div>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=github-light&hide_border=true&area=true&area_color=0e75b6"><img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6" width="100%" alt="Gráfica de actividad diaria" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6&custom_title=Actividad%20de%20contribuciones"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=github-light&hide_border=true&area=true&area_color=0e75b6&custom_title=Actividad%20de%20contribuciones"><img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6&custom_title=Actividad%20de%20contribuciones" width="100%" alt="Gráfica de actividad diaria" /></picture>
 </div>
 
 </details>
 
 <details>
-<summary><code>juan:~$ gh languages</code> &nbsp;<sub>▸ por commit y por repo · clic para expandir</sub></summary>
+<summary><code>juan:~$ gh lenguajes</code> &nbsp;<sub>▸ por commit y por repo · clic para expandir</sub></summary>
 
 <br/>
 
@@ -355,7 +355,7 @@
 </details>
 
 <details>
-<summary><code>juan:~$ gh achievements</code> &nbsp;<sub>▸ trofeos y mi 2026 Wrapped · clic para expandir</sub></summary>
+<summary><code>juan:~$ gh logros</code> &nbsp;<sub>▸ trofeos y mi resumen del año 2026 · clic para expandir</sub></summary>
 
 <br/>
 
@@ -365,7 +365,7 @@
 
 <div align="center">
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
+[![Mi resumen de GitHub 2026](https://git-wrapped.com/api/github/wrapped-card?username=JuanGuayazanC&theme=0)](https://git-wrapped.com/profiles/JuanGuayazanC)
 
 </div>
 
@@ -375,7 +375,7 @@
 
 <a id="contacto"></a>
 
-## 📫 Conecta Conmigo · `$ connect --socials`
+## 📫 Conecta Conmigo · `$ conectar --redes`
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600" />
@@ -387,7 +387,7 @@
   </a>
   &nbsp;
   <a href="mailto:technologyconexion@gmail.com">
-    <img src="https://img.shields.io/badge/Dev-technologyconexion@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Desarrollo-technologyconexion@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   &nbsp;
   <a href="mailto:jseguacla@yahoo.es">
@@ -406,7 +406,7 @@
 ## 🙏 Créditos
 
 <details>
-<summary><code>juan:~$ cat CREDITS</code> &nbsp;<sub>▸ autores de los recursos usados · clic para expandir</sub></summary>
+<summary><code>juan:~$ cat CRÉDITOS</code> &nbsp;<sub>▸ autores de los recursos usados · clic para expandir</sub></summary>
 
 <br/>
 
@@ -416,7 +416,7 @@ El banner, el diagrama de Sobre Mí, el ecualizador, los separadores y el pie so
 |---|---|---|
 | [capsule-render](https://github.com/kyechan99/capsule-render) | kyechan99 | Encabezado con ola |
 | [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) | Jonah Lawrence (DenverCoder1) | Texto que se escribe solo |
-| [Shields.io](https://github.com/badges/shields) | Shields.io contributors | Insignias |
+| [Shields.io](https://github.com/badges/shields) | Colaboradores de Shields.io | Insignias |
 | [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter) | Anton Komarev | Contador de visitas |
 | [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) | Anurag Hazra · instancia de Rick Staa | Tarjeta de estadísticas |
 | [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) | Jonah Lawrence (DenverCoder1) | Racha de contribuciones |
@@ -424,7 +424,7 @@ El banner, el diagrama de Sobre Mí, el ecualizador, los separadores y el pie so
 | [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) | Ryo Mabuchi (ryo-ma) | Trofeos |
 | [GitHub Readme Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | Ashutosh Dwivedi (Ashutosh00710) | Gráfica de actividad |
 | [Skill Icons](https://github.com/tandpfun/skill-icons) | tandpfun | Íconos de tecnologías |
-| [Devicon](https://github.com/devicons/devicon) | Devicon contributors | Íconos de tecnologías |
+| [Devicon](https://github.com/devicons/devicon) | Colaboradores de Devicon | Íconos de tecnologías |
 | [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | Íconos de herramientas de IA |
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | GIFs animados |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Resumen del año |
