@@ -436,5 +436,5 @@ El banner, la pista, el ecualizador, las tarjetas de Sobre Mí, los separadores 
 <br/>
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="juan: exit" />
+  <img src="assets/footer-skate.svg" width="100%" alt="juan: exit" />
 </div>

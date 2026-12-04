@@ -436,5 +436,5 @@ The banner, track, equalizer, About Me cards, dividers and footer are my own des
 <br/>
 
 <div align="center">
-  <img src="assets/footer.en.svg" width="100%" alt="juan: exit" />
+  <img src="assets/footer-skate.en.svg" width="100%" alt="juan: exit" />
 </div>
