@@ -296,20 +296,21 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" height="200" />
+  <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=JuanGuayazanC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" width="49%" />
 </div>
 
 <details>
-<summary><code>juan:~$ gh activity</code> &nbsp;<sub>▸ racha y resumen de contribuciones · clic para expandir</sub></summary>
+<summary><code>juan:~$ gh activity</code> &nbsp;<sub>▸ resumen de contribuciones y actividad diaria · clic para expandir</sub></summary>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=JuanGuayazanC&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=es" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanGuayazanC&theme=tokyonight" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanGuayazanC&theme=tokyo-night&hide_border=true&area=true&area_color=0e75b6" width="100%" alt="Gráfica de actividad diaria" />
 </div>
 
 </details>
