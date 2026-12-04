@@ -410,7 +410,7 @@
 
 <br/>
 
-El banner, la pista, el ecualizador, las tarjetas de Sobre Mí, los separadores y el pie son diseño propio. Lo demás viene del trabajo abierto de estas personas:
+El banner, el diagrama de Sobre Mí, el ecualizador, los separadores y el pie son diseño propio. Lo demás viene del trabajo abierto de estas personas:
 
 | Recurso | Autor | Uso |
 |---|---|---|

@@ -410,7 +410,7 @@
 
 <br/>
 
-The banner, track, equalizer, About Me cards, dividers and footer are my own design. Everything else comes from the open work of these people:
+The banner, About Me diagram, equalizer, dividers and footer are my own design. Everything else comes from the open work of these people:
 
 | Resource | Author | Used for |
 |---|---|---|
