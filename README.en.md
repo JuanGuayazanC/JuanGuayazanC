@@ -3,9 +3,9 @@
 </div>
 
 <p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/🇨🇴_Español-30363d?style=for-the-badge" alt="Español" /></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/🌐_Español-30363d?style=for-the-badge" alt="Español" /></a>
   &nbsp;
-  <a href="README.en.md"><img src="https://img.shields.io/badge/🇺🇸_English-0e75b6?style=for-the-badge" alt="English" /></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/🌐_English-0e75b6?style=for-the-badge" alt="English" /></a>
 </p>
 
 <div align="center">
