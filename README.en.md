@@ -253,6 +253,17 @@
 ## 🗂️ Projects · `$ ls ~/projects`
 
 <!--PROYECTOS:START-->
+<h3 align="center">Featured projects</h3>
+<p align="center">
+  <a href="https://github.com/Desparcha2-SWNT"><img src="assets/destacado-0.en.svg" width="32%" alt="Festa" /></a>
+  <a href="https://github.com/RaceFlowECI"><img src="assets/destacado-1.en.svg" width="32%" alt="RaceFlow" /></a>
+  <a href="https://github.com/AgentGuard-FDSI"><img src="assets/destacado-2.en.svg" width="32%" alt="AgentGuard" /></a>
+  <a href="https://github.com/techcup-futbol-dosw"><img src="assets/destacado-3.en.svg" width="32%" alt="TechCup Fútbol" /></a>
+  <a href="https://github.com/JuanGuayazanC/SICEI-MBDA"><img src="assets/destacado-4.en.svg" width="32%" alt="SICEI" /></a>
+  <a href="https://github.com/JuanGuayazanC/POOBvsZOMBIES-POOB"><img src="assets/destacado-5.en.svg" width="32%" alt="POOBvsZOMBIES" /></a>
+</p>
+
+<h3 align="center">Explore more</h3>
 <p align="center">
   <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.en.svg" width="32%" alt="Organizations" /></a>
   <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.en.svg" width="32%" alt="Repositories" /></a>
