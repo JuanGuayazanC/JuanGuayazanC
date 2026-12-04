@@ -1,4 +1,4 @@
-"""Sección Proyectos: tarjetas que llevan a organizaciones, repositorios y listas de estrellas.
+"""Sección Proyectos: tarjetas a organizaciones y repositorios, y cuadro de listas de estrellas.
 No usa la API: genera las tarjetas SVG y el bloque PROYECTOS de ambos README. Ejecutar solo si cambia el diseño."""
 import re
 import sys
@@ -19,27 +19,22 @@ TEXTOS = {  # tipo: (es, en) -> (título, línea 1, línea 2, comando)
                  ('Systems Engineering', 'useful repos for', 'the degree courses', 'gh list systems')),
 }
 
-DESTACADOS = [  # nombre, enlace, color, (línea es, línea en), tecnologías
-    ('Festa', 'https://github.com/Desparcha2-SWNT', '#ff7b9c', ('app de eventos · 11 microservicios', 'events app · 11 microservices'), 'Flutter · Spring · RabbitMQ · Azure'),
-    ('RaceFlow', 'https://github.com/RaceFlowECI', '#00c6ff', ('carreras en tiempo real', 'real-time races'), 'Java 21 · WebSocket · Redis · Grafana'),
-    ('AgentGuard', 'https://github.com/AgentGuard-FDSI', '#3fb950', ('mínimo privilegio para agentes LLM', 'least privilege for LLM agents'), 'Python · TypeScript · LLM'),
-    ('TechCup Fútbol', 'https://github.com/techcup-futbol-dosw', '#e3b341', ('torneo de fútbol de la Escuela', 'the school football tournament'), 'Spring Boot · microservicios · TS'),
-    ('SICEI', f'https://github.com/{USER}/SICEI-MBDA', '#a371f7', ('gestión académica en Oracle', 'academic management in Oracle'), 'SQL · PL/SQL · Astah'),
-    ('POOBvsZOMBIES', f'https://github.com/{USER}/POOBvsZOMBIES-POOB', '#f0883e', ('juego de estrategia en Java', 'strategy game in Java'), 'Java · Swing · JUnit'),
-]
-
-def destacado(nombre, color, linea, tec, en):
-    w, h = 330, 150
-    tec = tec.replace('microservicios', 'microservices') if en else tec
-    return '\n'.join([
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
-        f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="12" fill="{BG}" stroke="{color}" stroke-opacity=".7" stroke-width="2"/>',
-        f'<rect x="1" y="1" width="6" height="{h-2}" rx="3" fill="{color}"/>',
-        f'<circle cx="300" cy="28" r="5" fill="{color}"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>',
-        f'<text x="24" y="42" {F} font-size="17" font-weight="700" fill="#e6edf7">{nombre}</text>',
-        f'<text x="24" y="70" {F} font-size="11" fill="{GRIS}">{linea[1 if en else 0]}</text>',
-        f'<text x="24" y="102" {F} font-size="10.5" fill="{color}">{tec}</text>',
-        f'<text x="{w-18}" y="{h-14}" {F} font-size="10" fill="{color}" text-anchor="end">{"open" if en else "abrir"} ↗</text></svg>'])
+def marco_estrellas(en, color='#e3b341'):
+    """Cabecera ancha del cuadro de listas de estrellas."""
+    w, h = 680, 120
+    tit, sub, cmd = (('Star lists', 'Resources I find interesting and that may help you', 'gh star list') if en
+                     else ('Listas de estrellas', 'Recursos de mi interés y de posible ayuda', 'gh star list'))
+    e = 'M0,-22 L6,-7 L22,-7 L9,3 L14,19 L0,9 L-14,19 L-9,3 L-22,-7 L-6,-7 Z'
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+         f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="12" fill="{BG}" stroke="{color}" stroke-opacity=".7" stroke-width="2"/>',
+         f'<text x="18" y="26" {F} font-size="11" fill="{GRIS}"><tspan fill="#00c6ff">juan:~$</tspan> {cmd}</text>',
+         f'<path d="{e}" transform="translate(60,72)" fill="{color}"><animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.15;1" dur="1.8s" repeatCount="indefinite"/></path>']
+    for k, (dx, dy) in enumerate(((-30, -24), (28, -26), (30, 22), (-28, 24))):
+        s.append(f'<circle cx="{60+dx}" cy="{72+dy}" r="2.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="{k*.4}s" repeatCount="indefinite"/></circle>')
+    s.append(f'<text x="112" y="66" {F} font-size="18" font-weight="700" fill="#e6edf7">{tit}</text>'
+             f'<text x="112" y="92" {F} font-size="12" fill="{GRIS}">{sub}</text>'
+             f'<text x="{w-18}" y="{h-14}" {F} font-size="10" fill="{color}" text-anchor="end">{"open" if en else "abrir"} ↗</text></svg>')
+    return '\n'.join(s)
 
 def tarjeta(tipo, en, color):
     titulo, l1, l2, cmd = TEXTOS[tipo][1 if en else 0]
@@ -82,30 +77,27 @@ def tarjeta(tipo, en, color):
 
 def bloque(en):
     suf = '.en' if en else ''
-    alt = (('Organizations', 'Repositories', 'Star lists') if en else ('Organizaciones', 'Repositorios', 'Listas de estrellas'))
-    titulo, sub, alt_l = (('Star lists', 'Among many others:', 'Systems Engineering list') if en
-                          else ('Listas de estrellas', 'Entre muchas otras:', 'Lista Ingeniería de Sistemas'))
-    cab, explora = (('Featured projects', 'Explore more') if en else ('Proyectos destacados', 'Explora más'))
-    tarj = ''.join(f'  <a href="{url}"><img src="assets/destacado-{i}{suf}.svg" width="32%" alt="{n}" /></a>\n'
-                   for i, (n, url, *_) in enumerate(DESTACADOS))
-    return (f'<!--PROYECTOS:START-->\n<h3 align="center">{cab}</h3>\n<p align="center">\n{tarj}</p>\n\n'
-            f'<h3 align="center">{explora}</h3>\n<p align="center">\n'
-            f'  <a href="https://github.com/{USER}"><img src="assets/proyectos-organizaciones{suf}.svg" width="32%" alt="{alt[0]}" /></a>\n'
-            f'  <a href="https://github.com/{USER}?tab=repositories"><img src="assets/proyectos-repos{suf}.svg" width="32%" alt="{alt[1]}" /></a>\n'
-            f'  <a href="https://github.com/{USER}?tab=stars"><img src="assets/proyectos-estrellas{suf}.svg" width="32%" alt="{alt[2]}" /></a>\n'
-            f'</p>\n\n<h3 align="center">{titulo}</h3>\n<p align="center"><sub>{sub}</sub></p>\n'
-            f'<p align="center">\n  <a href="{LISTA}"><img src="assets/proyectos-sistemas{suf}.svg" width="32%" alt="{alt_l}" /></a>\n</p>\n<!--PROYECTOS:END-->')
+    alt = (('Organizations', 'Repositories', 'Star lists', 'Systems Engineering list') if en
+           else ('Organizaciones', 'Repositorios', 'Listas de estrellas', 'Lista Ingeniería de Sistemas'))
+    otras = 'Among many others:' if en else 'Entre muchas otras:'
+    return (f'<!--PROYECTOS:START-->\n<p align="center">\n'
+            f'  <a href="https://github.com/{USER}"><img src="assets/proyectos-organizaciones{suf}.svg" width="40%" alt="{alt[0]}" /></a>\n'
+            f'  <a href="https://github.com/{USER}?tab=repositories"><img src="assets/proyectos-repos{suf}.svg" width="40%" alt="{alt[1]}" /></a>\n'
+            f'</p>\n\n<div align="center">\n<table>\n<tr>\n<td align="center">\n\n'
+            f'<a href="https://github.com/{USER}?tab=stars"><img src="assets/proyectos-estrellas{suf}.svg" width="600" alt="{alt[2]}" /></a>\n\n'
+            f'<sub>{otras}</sub>\n\n'
+            f'<a href="{LISTA}"><img src="assets/proyectos-sistemas{suf}.svg" width="330" alt="{alt[3]}" /></a>\n\n'
+            f'</td>\n</tr>\n</table>\n</div>\n<!--PROYECTOS:END-->')
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     for en in (False, True):
         suf = '.en' if en else ''
-        for tipo, col in (('organizaciones', '#a371f7'), ('repos', '#00c6ff'), ('estrellas', '#e3b341'), ('sistemas', '#3fb950')):
+        with open(f'assets/proyectos-estrellas{suf}.svg', 'w', encoding='utf-8', newline='\n') as f:
+            f.write(marco_estrellas(en))
+        for tipo, col in (('organizaciones', '#a371f7'), ('repos', '#00c6ff'), ('sistemas', '#3fb950')):
             with open(f'assets/proyectos-{tipo}{suf}.svg', 'w', encoding='utf-8', newline='\n') as f:
                 f.write(tarjeta(tipo, en, col))
-        for i, (n, _, col, lin, tec) in enumerate(DESTACADOS):
-            with open(f'assets/destacado-{i}{suf}.svg', 'w', encoding='utf-8', newline='\n') as f:
-                f.write(destacado(n, col, lin, tec, en))
         archivo = 'README.en.md' if en else 'README.md'
         with open(archivo, encoding='utf-8') as f:
             s = f.read()
