@@ -69,36 +69,7 @@
 <br/>
 
 <div align="center">
-<table width="100%">
-<tr>
-<td align="center">
-<p align="left"><code>├─ ⚙ backend:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Ckafka&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring%2Ckafka&theme=light"><img src="https://skillicons.dev/icons?i=spring,kafka&theme=dark" /></picture><br>
-<sub><code>Spring Boot · Lombok · Kafka</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ◫ frontend:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light"><img src="https://skillicons.dev/icons?i=react&theme=dark" /></picture><br>
-<sub><code>React</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ✓ construcción_y_pruebas:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=maven&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=maven&theme=light"><img src="https://skillicons.dev/icons?i=maven&theme=dark" /></picture>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="45" height="45" /><br>
-<sub><code>Maven · JUnit</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>╰─ ⬡ arquitectura:</code></p>
-<sub><code>Microservicios · Arquitectura orientada a eventos (EDA) · UML · C4 · JWT</code></sub>
-</td>
-</tr>
-</table>
+  <img src="assets/tec-frameworks.svg" width="1000" alt="Pipeline de frameworks" />
 </div>
 
 </details>
@@ -109,23 +80,7 @@
 <br/>
 
 <div align="center">
-<table width="100%">
-<tr>
-<td align="center">
-<p align="left"><code>├─ ▣ relacionales:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" /></picture>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="45" height="45" /><br>
-<sub><code>PostgreSQL · Oracle</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>╰─ ◇ no_relacionales:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb%2Credis&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb%2Credis&theme=light"><img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark" /></picture><br>
-<sub><code>MongoDB · Redis</code></sub>
-</td>
-</tr>
-</table>
+  <img src="assets/tec-bases_de_datos.svg" width="1000" alt="Tabla y documentos de bases de datos" />
 </div>
 
 </details>
@@ -136,31 +91,7 @@
 <br/>
 
 <div align="center">
-<table width="100%">
-<tr>
-<td align="center">
-<p align="left"><code>├─ ◉ aprendizaje_automático:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=light"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" /></picture><br>
-<sub><code>TensorFlow</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ▤ entornos_y_notebooks:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=anaconda&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=anaconda&theme=light"><img src="https://skillicons.dev/icons?i=anaconda&theme=dark" /></picture>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" width="45" height="45" /><br>
-<sub><code>Anaconda · Jupyter · Google Colab</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>╰─ ∑ análisis_en_r:</code></p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="45" height="45" /><br>
-<sub><code>RStudio · R Markdown · Shiny</code></sub>
-</td>
-</tr>
-</table>
+  <img src="assets/tec-ciencia_de_datos.svg" width="1000" alt="Notebook de ciencia de datos" />
 </div>
 
 </details>
@@ -171,41 +102,7 @@
 <br/>
 
 <div align="center">
-<table width="100%">
-<tr>
-<td align="center">
-<p align="left"><code>├─ ⌨ ides_y_editores:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea%2Cpycharm&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=idea%2Cpycharm&theme=light"><img src="https://skillicons.dev/icons?i=idea,pycharm&theme=dark" /></picture>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/datagrip/datagrip-original.svg" width="45" height="45" />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" /></picture>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="45" height="45" /><br>
-<sub><code>IntelliJ IDEA · PyCharm · DataGrip · VS Code · Eclipse · BlueJ · Oracle SQL Developer</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ☁ versiones_y_despliegue:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cdocker%2Caws%2Cazure%2Cvercel%2Cpostman&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cdocker%2Caws%2Cazure%2Cvercel%2Cpostman&theme=light"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,postman&theme=dark" /></picture><br>
-<sub><code>Git · GitHub · GitHub Actions · Docker · AWS · Azure · Vercel · Postman</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ✎ diseño_y_gestión:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma&theme=light"><img src="https://skillicons.dev/icons?i=figma&theme=dark" /></picture>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" /><br>
-<sub><code>Figma · Jira · Astah</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>╰─ ⇄ redes_y_procesos:</code></p>
-<img src="assets/icons/wireshark.svg" width="45" height="45" alt="Wireshark" />
-<img src="assets/icons/cisco.svg" width="45" height="45" alt="Cisco Packet Tracer" /><br>
-<sub><code>Wireshark · Packet Tracer · PuTTY · Bizagi (BPM)</code></sub>
-</td>
-</tr>
-</table>
+  <img src="assets/tec-herramientas.svg" width="1000" alt="Rack de herramientas" />
 </div>
 
 </details>
@@ -216,59 +113,7 @@
 <br/>
 
 <div align="center">
-<table width="100%">
-<tr>
-<td align="center">
-<p align="left"><code>├─ ✎ asistentes:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-openai.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-openai-light.svg"><img src="assets/icons/ai-openai.svg" width="45" height="45" alt="ChatGPT" /></picture>
-<img src="assets/icons/ai-claude.svg" width="45" height="45" alt="Claude" />
-<img src="assets/icons/ai-gemini.svg" width="45" height="45" alt="Gemini" />
-<img src="assets/icons/ai-copilot.svg" width="45" height="45" alt="Microsoft Copilot" />
-<img src="assets/icons/ai-deepseek.svg" width="45" height="45" alt="DeepSeek" />
-<img src="assets/icons/ai-metaai.svg" width="45" height="45" alt="Meta AI" />
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-grok.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-grok-light.svg"><img src="assets/icons/ai-grok.svg" width="45" height="45" alt="Grok" /></picture><br>
-<sub><code>ChatGPT · Claude · Gemini · Microsoft Copilot · DeepSeek · Meta AI · Grok</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ⌨ para_programar:</code></p>
-<img src="assets/icons/claudecode.svg" width="45" height="45" alt="Claude Code" />
-<img src="assets/icons/codex.svg" width="45" height="45" alt="Codex" />
-<img src="assets/icons/kiro.svg" width="45" height="45" alt="Kiro" />
-<img src="assets/icons/copilot.svg" width="45" height="45" alt="GitHub Copilot" />
-<img src="assets/icons/ai-cursor.svg" width="45" height="45" alt="Cursor" />
-<img src="assets/icons/ai-antigravity.svg" width="45" height="45" alt="Antigravity" /><br>
-<sub><code>Claude Code · Codex · Kiro · GitHub Copilot · Cursor · Antigravity</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ◫ apps_e_interfaces:</code></p>
-<img src="assets/icons/ai-lovable.svg" width="45" height="45" alt="Lovable" />
-<img src="assets/icons/ai-replit.svg" width="45" height="45" alt="Replit" />
-<img src="assets/icons/ai-figma.svg" width="45" height="45" alt="Figma Make" /><br>
-<sub><code>Lovable · Replit · Figma Make</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>├─ ∑ estudio_y_desarrollo_ia:</code></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-notebooklm.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-notebooklm-light.svg"><img src="assets/icons/ai-notebooklm.svg" width="45" height="45" alt="NotebookLM" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ai-ollama.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/ai-ollama-light.svg"><img src="assets/icons/ai-ollama.svg" width="45" height="45" alt="Ollama" /></picture>
-<img src="assets/icons/ai-langchain.svg" width="45" height="45" alt="LangChain" /><br>
-<sub><code>NotebookLM · Ollama · LangChain</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<p align="left"><code>╰─ ✦ diseño_y_contenido:</code></p>
-<img src="assets/icons/ai-canva.svg" width="45" height="45" alt="Canva IA" />
-<img src="assets/icons/ai-gamma.svg" width="45" height="45" alt="Gamma" /><br>
-<sub><code>Canva IA · Gamma</code></sub>
-</td>
-</tr>
-</table>
+  <img src="assets/tec-ia.svg" width="1000" alt="Red neuronal de herramientas de IA" />
 </div>
 
 </details>
