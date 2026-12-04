@@ -44,7 +44,7 @@
 ## 👤 About Me · `$ whoami`
 
 <div align="center">
-  <img src="assets/about.en.svg" width="100%" alt="About me: professional profile, core values and path through the Study Centers" />
+  <img src="assets/about.en.svg" width="1100" alt="About me: professional profile and core values inside the track through the Study Centers" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />

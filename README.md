@@ -44,7 +44,7 @@
 ## 👤 Sobre Mí · `$ whoami`
 
 <div align="center">
-  <img src="assets/about.svg" width="100%" alt="Sobre mí: perfil profesional, core values y recorrido por los Centros de Estudios" />
+  <img src="assets/about.svg" width="1100" alt="Sobre mí: perfil profesional y core values dentro de la pista que recorre los Centros de Estudios" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
