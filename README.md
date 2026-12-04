@@ -8,20 +8,6 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/🌐_English-30363d?style=for-the-badge" alt="English" /></a>
 </p>
 
-<a id="intro"></a>
-
-<p align="center">
-  <b>Estudiante de Ingeniería de Sistemas</b> en la Escuela Colombiana de Ingeniería Julio Garavito (Bogotá).<br/>
-  Busco <b>prácticas profesionales a partir de 2027-1</b>.<br/>
-  <b>Experiencia:</b> monitor de Diseño de Datos y Algoritmos (2025 y 2026) · encargado de servicios informáticos en Papelitos Cuyabrita (2020 – 2022).
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo"><img src="https://img.shields.io/badge/CV-Ver_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="CV en LinkedIn" /></a>
-  &nbsp;
-  <a href="#proyectos"><img src="https://img.shields.io/badge/Proyectos_destacados-↓-0e75b6?style=for-the-badge" alt="Proyectos destacados" /></a>
-</p>
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1;Aprender%2C+construir%2C+repetir+%F0%9F%94%81;Cada+bug+es+una+lecci%C3%B3n+disfrazada+%F0%9F%90%9E;La+curiosidad+compila+sue%C3%B1os+%E2%9C%A8;Siempre+construyendo+lo+que+importa+%F0%9F%9A%80" alt="Texto animado" />
 </div>
@@ -60,28 +46,26 @@
 ## 🗂️ Proyectos · `$ ls ~/proyectos`
 
 <!--PROYECTOS:START-->
-<h3 align="center">Proyectos destacados</h3>
 <p align="center">
-  <a href="https://github.com/Desparcha2-SWNT"><img src="assets/destacado-0.svg" width="32%" alt="Festa" /></a>
-  <a href="https://github.com/RaceFlowECI"><img src="assets/destacado-1.svg" width="32%" alt="RaceFlow" /></a>
-  <a href="https://github.com/AgentGuard-FDSI"><img src="assets/destacado-2.svg" width="32%" alt="AgentGuard" /></a>
-  <a href="https://github.com/techcup-futbol-dosw"><img src="assets/destacado-3.svg" width="32%" alt="TechCup Fútbol" /></a>
-  <a href="https://github.com/JuanGuayazanC/SICEI-MBDA"><img src="assets/destacado-4.svg" width="32%" alt="SICEI" /></a>
-  <a href="https://github.com/JuanGuayazanC/POOBvsZOMBIES-POOB"><img src="assets/destacado-5.svg" width="32%" alt="POOBvsZOMBIES" /></a>
+  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.svg" width="40%" alt="Organizaciones" /></a>
+  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.svg" width="40%" alt="Repositorios" /></a>
 </p>
 
-<h3 align="center">Explora más</h3>
-<p align="center">
-  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.svg" width="32%" alt="Organizaciones" /></a>
-  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.svg" width="32%" alt="Repositorios" /></a>
-  <a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.svg" width="32%" alt="Listas de estrellas" /></a>
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center">
 
-<h3 align="center">Listas de estrellas</h3>
-<p align="center"><sub>Entre muchas otras:</sub></p>
-<p align="center">
-  <a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.svg" width="32%" alt="Lista Ingeniería de Sistemas" /></a>
-</p>
+<a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.svg" width="600" alt="Listas de estrellas" /></a>
+
+<sub>Entre muchas otras:</sub>
+
+<a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.svg" width="330" alt="Lista Ingeniería de Sistemas" /></a>
+
+</td>
+</tr>
+</table>
+</div>
 <!--PROYECTOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
