@@ -48,7 +48,7 @@
   <img src="assets/about-values.svg" width="49%" alt="Core values: liderazgo, comunicación, aprendizaje; disciplinado, analítico, carismático; Scrum y Kanban; inglés B1; patinaje de carreras, música y danzas" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
 <div align="center">
   <img src="assets/pista.svg" width="1100" alt="Pista de patinaje con los Centros de Estudios: Fundamentos de Computación; Ingeniería de Software; Datos, Tecnología y Sociedad; Arquitectura Tecnológica y Seguridad" />
