@@ -43,15 +43,8 @@
 
 ## 👤 Sobre Mí · `$ whoami`
 
-<p align="center">
-  <img src="assets/about-profile.svg" width="49%" alt="Perfil profesional: monitor de Diseño de Datos y Algoritmos (2025) y encargado de servicios informáticos en Papelitos Cuyabrita (2020–2022)" />
-  <img src="assets/about-values.svg" width="49%" alt="Core values: liderazgo, comunicación, aprendizaje; disciplinado, analítico, carismático; Scrum y Kanban; inglés B1; patinaje de carreras, música y danzas" />
-</p>
-
-<br/>
-
 <div align="center">
-  <img src="assets/pista.svg" width="1100" alt="Pista de patinaje con los Centros de Estudios: Fundamentos de Computación; Ingeniería de Software; Datos, Tecnología y Sociedad; Arquitectura Tecnológica y Seguridad" />
+  <img src="assets/about.svg" width="100%" alt="Sobre mí: perfil profesional, core values y recorrido por los Centros de Estudios" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />

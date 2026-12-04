@@ -43,15 +43,8 @@
 
 ## 👤 About Me · `$ whoami`
 
-<p align="center">
-  <img src="assets/about-profile.en.svg" width="49%" alt="Professional profile: teaching assistant for Data and Algorithm Design (2025) and IT services lead at Papelitos Cuyabrita (2020–2022)" />
-  <img src="assets/about-values.en.svg" width="49%" alt="Core values: leadership, communication, learning; disciplined, analytical, charismatic; Scrum and Kanban; Spanish and English B1; speed skating, music and dance" />
-</p>
-
-<br/>
-
 <div align="center">
-  <img src="assets/pista.en.svg" width="1100" alt="Skating track with the Study Centers: Computing Fundamentals; Software Engineering; Data, Technology and Society; Technology Architecture and Security" />
+  <img src="assets/about.en.svg" width="100%" alt="About me: professional profile, core values and path through the Study Centers" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
