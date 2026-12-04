@@ -32,6 +32,8 @@ def main():
                 datos = json.load(r).get('data')
         except Exception as e:  # sin datos, se deja el aviso y no falla el resto del workflow
             print('WakaTime no respondió:', type(e).__name__, getattr(e, 'code', ''), getattr(e, 'reason', ''))
+            if hasattr(e, 'read'):
+                print('Respuesta:', e.read()[:300].decode('utf-8', 'replace'))
     for archivo, lang in (('README.md', 'es'), ('README.en.md', 'en')):
         with open(archivo, encoding='utf-8') as f:
             s = f.read()
