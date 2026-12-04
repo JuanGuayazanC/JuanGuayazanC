@@ -36,10 +36,10 @@
 </p>
 
 <div align="center">
-  <img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner.light.svg"><img src="assets/banner.svg" width="1100" alt="Ventana de vim con profile.yml de Juan Sebastián Guayazán Clavijo" /></picture>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="proyectos"></a>
 
@@ -47,8 +47,8 @@
 
 <!--PROYECTOS:START-->
 <p align="center">
-  <a href="https://github.com/JuanGuayazanC"><img src="assets/proyectos-organizaciones.svg" width="40%" alt="Organizaciones" /></a>
-  <a href="https://github.com/JuanGuayazanC?tab=repositories"><img src="assets/proyectos-repos.svg" width="40%" alt="Repositorios" /></a>
+  <a href="https://github.com/JuanGuayazanC"><picture><source media="(prefers-color-scheme: light)" srcset="assets/proyectos-organizaciones.light.svg"><img src="assets/proyectos-organizaciones.svg" width="40%" alt="Organizaciones" /></picture></a>
+  <a href="https://github.com/JuanGuayazanC?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/proyectos-repos.light.svg"><img src="assets/proyectos-repos.svg" width="40%" alt="Repositorios" /></picture></a>
 </p>
 
 <div align="center">
@@ -56,11 +56,11 @@
 <tr>
 <td align="center">
 
-<a href="https://github.com/JuanGuayazanC?tab=stars"><img src="assets/proyectos-estrellas.svg" width="600" alt="Listas de estrellas" /></a>
+<a href="https://github.com/JuanGuayazanC?tab=stars"><picture><source media="(prefers-color-scheme: light)" srcset="assets/proyectos-estrellas.light.svg"><img src="assets/proyectos-estrellas.svg" width="600" alt="Listas de estrellas" /></picture></a>
 
 <sub>Entre muchas otras:</sub>
 
-<a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><img src="assets/proyectos-sistemas.svg" width="330" alt="Lista Ingeniería de Sistemas" /></a>
+<a href="https://github.com/stars/JuanGuayazanC/lists/ingenier%C3%ADa-de-sistemas"><picture><source media="(prefers-color-scheme: light)" srcset="assets/proyectos-sistemas.light.svg"><img src="assets/proyectos-sistemas.svg" width="330" alt="Lista Ingeniería de Sistemas" /></picture></a>
 
 </td>
 </tr>
@@ -68,14 +68,14 @@
 </div>
 <!--PROYECTOS:END-->
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="about"></a>
 
 ## 👤 Sobre Mí · `$ whoami`
 
 <div align="center">
-  <img src="assets/about.svg" width="100%" alt="Sobre mí como diagrama de arquitectura: experiencia, valores y formación conectados a un mismo núcleo" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about.light.svg"><img src="assets/about.svg" width="100%" alt="Sobre mí como diagrama de arquitectura: experiencia, valores y formación conectados a un mismo núcleo" /></picture>
 </div>
 
 <!--FRASE:START-->
@@ -83,14 +83,14 @@
 <i>“Un problema bien planteado está medio resuelto.”</i><br/><sub>— Charles Kettering</sub></p>
 <!--FRASE:END-->
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="stack"></a>
 
 ## 🛠️ Tecnologías · `$ ls tecnologias`
 
 <div align="center">
-  <img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ecualizador.light.svg"><img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" /></picture>
 </div>
 
 <details>
@@ -99,7 +99,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/tec-frameworks.svg" width="1000" alt="Pipeline de frameworks" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-frameworks.light.svg"><img src="assets/tec-frameworks.svg" width="1000" alt="Pipeline de frameworks" /></picture>
 </div>
 
 </details>
@@ -110,7 +110,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/tec-bases_de_datos.svg" width="1000" alt="Tabla y documentos de bases de datos" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-bases_de_datos.light.svg"><img src="assets/tec-bases_de_datos.svg" width="1000" alt="Tabla y documentos de bases de datos" /></picture>
 </div>
 
 </details>
@@ -121,7 +121,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/tec-ciencia_de_datos.svg" width="1000" alt="Notebook de ciencia de datos" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-ciencia_de_datos.light.svg"><img src="assets/tec-ciencia_de_datos.svg" width="1000" alt="Notebook de ciencia de datos" /></picture>
 </div>
 
 </details>
@@ -132,7 +132,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/tec-herramientas.svg" width="1000" alt="Rack de herramientas" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-herramientas.light.svg"><img src="assets/tec-herramientas.svg" width="1000" alt="Rack de herramientas" /></picture>
 </div>
 
 </details>
@@ -143,12 +143,12 @@
 <br/>
 
 <div align="center">
-  <img src="assets/tec-ia.svg" width="1000" alt="Red neuronal de herramientas de IA" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-ia.light.svg"><img src="assets/tec-ia.svg" width="1000" alt="Red neuronal de herramientas de IA" /></picture>
 </div>
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="habilidades"></a>
 
@@ -162,7 +162,7 @@
   </picture>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="aprendiendo"></a>
 
@@ -173,10 +173,10 @@
 </div>
 
 <div align="center">
-  <img src="assets/aprendiendo.svg" width="1000" alt="Materias que estoy cursando: Seguridad de la Información, Transformación Digital, Innovación Software, Analítica Multivariada y Estadística Bayesiana" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/aprendiendo.light.svg"><img src="assets/aprendiendo.svg" width="1000" alt="Materias que estoy cursando: Seguridad de la Información, Transformación Digital, Innovación Software, Analítica Multivariada y Estadística Bayesiana" /></picture>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="stats"></a>
 
@@ -235,7 +235,7 @@
 
 <div align="center">
   <sub>🌳 Bonsái que crece con mis commits</sub><br/>
-  <img src="assets/bonsai/bonsai.svg" width="420" alt="🌳 Bonsái que crece con mis commits" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/bonsai/bonsai.light.svg"><img src="assets/bonsai/bonsai.svg" width="420" alt="🌳 Bonsái que crece con mis commits" /></picture>
 </div>
 
 <p align="center"><sub>⏱️ Tiempo programando (WakaTime)</sub></p>
@@ -246,7 +246,7 @@
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="contacto"></a>
 
@@ -274,7 +274,7 @@
   </a>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="triqui"></a>
 
@@ -303,7 +303,7 @@
 </details>
 <!--TRIQUI:END-->
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="creditos"></a>
 
@@ -342,5 +342,5 @@ El banner, el diagrama de Sobre Mí, el ecualizador, los separadores y el pie so
 <br/>
 
 <div align="center">
-  <img src="assets/footer-skate.svg" width="100%" alt="juan: exit" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-skate.light.svg"><img src="assets/footer-skate.svg" width="100%" alt="juan: exit" /></picture>
 </div>
