@@ -285,9 +285,9 @@
 
 | | | |
 |:-:|:-:|:-:|
-| ❌ | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C2&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C3&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| ❌ | ⭕ | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C3&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
 | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C4&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | ⭕ | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C6&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
-| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C7&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C8&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C9&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> |
+| <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C7&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | <a href="https://github.com/JuanGuayazanC/JuanGuayazanC/issues/new?title=triqui%7Cjugar%7C8&body=Haz%20clic%20en%20Submit%20new%20issue%20/%20Click%20Submit%20new%20issue%20%F0%9F%8E%AE">⬜</a> | ❌ |
 
 </div>
 
@@ -296,6 +296,7 @@
 <details>
 <summary>Últimas jugadas</summary>
 
+- @JuanGuayazanC jugó en la casilla 9
 - @JuanGuayazanC jugó en la casilla 1
 
 <sub>Partidas: 0 · Ganadas por visitantes: 0 · Empates: 0 · Ganadas por el bot: 0</sub>

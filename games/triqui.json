@@ -1,19 +1,23 @@
 {
  "board": [
   "X",
-  "",
+  "O",
   "",
   "",
   "O",
   "",
   "",
   "",
-  ""
+  "X"
  ],
  "log": [
   {
    "user": "JuanGuayazanC",
    "cell": 1
+  },
+  {
+   "user": "JuanGuayazanC",
+   "cell": 9
   }
  ],
  "stats": {
