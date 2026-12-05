@@ -30,11 +30,13 @@ jobs:
         with:
           output-dir: assets/bonsai
           commit: "false"
+      - name: Modo claro
+        run: python3 scripts/modo_claro.py
       - name: Guardar cambios
         run: |
           git add -A
           git diff --cached --quiet && exit 0
           git config user.name "Juan Sebastian"
           git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
-          git commit -m "Perfil diario: banner, ecualizador, frase, WakaTime y bonsái"
+          git commit -m "Perfil diario: banner, ecualizador, frase, WakaTime, bonsái y modo claro"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 3; done
