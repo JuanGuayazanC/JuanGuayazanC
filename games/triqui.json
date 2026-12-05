@@ -2,10 +2,10 @@
  "board": [
   "X",
   "O",
-  "",
+  "X",
   "",
   "O",
-  "",
+  "O",
   "O",
   "X",
   "X"
@@ -22,6 +22,10 @@
   {
    "user": "JuanGuayazanC",
    "cell": 8
+  },
+  {
+   "user": "JuanGuayazanC",
+   "cell": 3
   }
  ],
  "stats": {
