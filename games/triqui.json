@@ -6,8 +6,8 @@
   "",
   "O",
   "",
-  "",
-  "",
+  "O",
+  "X",
   "X"
  ],
  "log": [
@@ -18,6 +18,10 @@
   {
    "user": "JuanGuayazanC",
    "cell": 9
+  },
+  {
+   "user": "JuanGuayazanC",
+   "cell": 8
   }
  ],
  "stats": {
