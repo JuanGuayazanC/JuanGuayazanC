@@ -1,14 +1,14 @@
 {
  "board": [
-  "X",
-  "O",
-  "X",
-  "X",
-  "O",
-  "O",
-  "O",
-  "X",
-  "X"
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
  ],
  "log": [
   {
@@ -38,8 +38,5 @@
   "draws": 1,
   "bot": 0
  },
- "result": {
-  "winner": "draw",
-  "user": "JuanGuayazanC"
- }
+ "result": null
 }
