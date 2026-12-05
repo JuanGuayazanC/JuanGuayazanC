@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“A problem well stated is a problem half solved.”</i><br/><sub>— Charles Kettering</sub></p>
+<i>“The only way to do great work is to love what you do.”</i><br/><sub>— Steve Jobs</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

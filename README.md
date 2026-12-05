@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Un problema bien planteado está medio resuelto.”</i><br/><sub>— Charles Kettering</sub></p>
+<i>“La única forma de hacer un gran trabajo es amar lo que haces.”</i><br/><sub>— Steve Jobs</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
