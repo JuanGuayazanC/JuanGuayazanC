@@ -1,0 +1,26 @@
+{
+ "board": [
+  "X",
+  "",
+  "",
+  "",
+  "O",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "log": [
+  {
+   "user": "JuanGuayazanC",
+   "cell": 1
+  }
+ ],
+ "stats": {
+  "games": 0,
+  "visitors": 0,
+  "draws": 0,
+  "bot": 0
+ },
+ "result": null
+}
