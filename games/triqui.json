@@ -3,7 +3,7 @@
   "X",
   "O",
   "X",
-  "",
+  "X",
   "O",
   "O",
   "O",
@@ -26,13 +26,20 @@
   {
    "user": "JuanGuayazanC",
    "cell": 3
+  },
+  {
+   "user": "JuanGuayazanC",
+   "cell": 4
   }
  ],
  "stats": {
-  "games": 0,
+  "games": 1,
   "visitors": 0,
-  "draws": 0,
+  "draws": 1,
   "bot": 0
  },
- "result": null
+ "result": {
+  "winner": "draw",
+  "user": "JuanGuayazanC"
+ }
 }
