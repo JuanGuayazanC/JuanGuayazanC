@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Los programas deben escribirse para que las personas los lean, y solo de paso para que las máquinas los ejecuten.”</i><br/><sub>— Harold Abelson</sub></p>
+<i>“La simplicidad es requisito previo de la confiabilidad.”</i><br/><sub>— Edsger W. Dijkstra</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
