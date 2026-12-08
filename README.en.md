@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Simplicity is prerequisite for reliability.”</i><br/><sub>— Edsger W. Dijkstra</sub></p>
+<i>“First, solve the problem. Then, write the code.”</i><br/><sub>— John Johnson</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
