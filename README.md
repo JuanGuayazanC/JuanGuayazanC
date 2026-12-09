@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Primero resuelve el problema. Luego, escribe el código.”</i><br/><sub>— John Johnson</sub></p>
+<i>“La mejor forma de predecir el futuro es inventarlo.”</i><br/><sub>— Alan Kay</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

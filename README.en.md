@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“First, solve the problem. Then, write the code.”</i><br/><sub>— John Johnson</sub></p>
+<i>“The best way to predict the future is to invent it.”</i><br/><sub>— Alan Kay</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
