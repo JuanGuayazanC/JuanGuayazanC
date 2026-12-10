@@ -261,6 +261,14 @@
     <img src="https://img.shields.io/badge/LinkedIn-Juan%20Sebastián-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
+  <a href="https://stackoverflow.com/users/33148049/juanguayazanc">
+    <img src="https://img.shields.io/badge/Stack%20Overflow-juanguayazanc-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/users/juan-sebastian-guayazan-clavijo">
+    <img src="https://img.shields.io/badge/Credly-Juan%20Sebastián-FF6B00?style=for-the-badge&logo=credly&logoColor=white" />
+  </a>
+  &nbsp;
   <a href="mailto:technologyconexion@gmail.com">
     <img src="https://img.shields.io/badge/Dev-technologyconexion@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
