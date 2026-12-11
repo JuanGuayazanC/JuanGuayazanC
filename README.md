@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Hablar es barato. Muéstrame el código.”</i><br/><sub>— Linus Torvalds</sub></p>
+<i>“Haz que funcione, hazlo bien, hazlo rápido.”</i><br/><sub>— Kent Beck</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

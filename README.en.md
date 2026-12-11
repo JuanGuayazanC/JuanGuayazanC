@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Talk is cheap. Show me the code.”</i><br/><sub>— Linus Torvalds</sub></p>
+<i>“Make it work, make it right, make it fast.”</i><br/><sub>— Kent Beck</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
