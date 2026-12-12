@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Haz que funcione, hazlo bien, hazlo rápido.”</i><br/><sub>— Kent Beck</sub></p>
+<i>“Sin datos, solo eres otra persona con una opinión.”</i><br/><sub>— W. Edwards Deming</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
