@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Sin datos, solo eres otra persona con una opinión.”</i><br/><sub>— W. Edwards Deming</sub></p>
+<i>“La optimización prematura es la raíz de todos los males.”</i><br/><sub>— Donald Knuth</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

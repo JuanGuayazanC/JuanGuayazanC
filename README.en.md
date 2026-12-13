@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Without data, you're just another person with an opinion.”</i><br/><sub>— W. Edwards Deming</sub></p>
+<i>“Premature optimization is the root of all evil.”</i><br/><sub>— Donald Knuth</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
