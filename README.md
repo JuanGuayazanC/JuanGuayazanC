@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“La optimización prematura es la raíz de todos los males.”</i><br/><sub>— Donald Knuth</sub></p>
+<i>“Todo debe hacerse tan simple como sea posible, pero no más simple.”</i><br/><sub>— Albert Einstein</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
