@@ -257,6 +257,10 @@
 </div>
 
 <div align="center">
+  <a href="https://juanguayazanc.github.io">
+    <img src="https://img.shields.io/badge/Hoja%20de%20vida-juanguayazanc.github.io-1F52FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Hoja de vida" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
     <img src="https://img.shields.io/badge/LinkedIn-Juan%20Sebastián-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjUiIHk9IjkuNSIgd2lkdGg9IjMiIGhlaWdodD0iOSIgZmlsbD0iIzBBNjZDMiIvPjxjaXJjbGUgY3g9IjYuNSIgY3k9IjYuNSIgcj0iMS44IiBmaWxsPSIjMEE2NkMyIi8%2BPHBhdGggZD0iTTEwLjUgOS41aDIuOXYxLjNjLjUtLjkgMS42LTEuNSAyLjktMS41IDIuNCAwIDMuMiAxLjUgMy4yIDMuOXY1LjNoLTN2LTQuN2MwLTEuMS0uMy0xLjktMS40LTEuOS0xLjIgMC0xLjYuOS0xLjYgMnY0LjZoLTN6IiBmaWxsPSIjMEE2NkMyIi8%2BPC9zdmc%2B&logoColor=white" />
   </a>
