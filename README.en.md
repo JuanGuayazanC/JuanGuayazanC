@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Everything should be made as simple as possible, but not simpler.”</i><br/><sub>— Albert Einstein</sub></p>
+<i>“Software is a great combination between artistry and engineering.”</i><br/><sub>— Bill Gates</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

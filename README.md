@@ -80,7 +80,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Todo debe hacerse tan simple como sea posible, pero no más simple.”</i><br/><sub>— Albert Einstein</sub></p>
+<i>“El software es una gran combinación entre arte e ingeniería.”</i><br/><sub>— Bill Gates</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
