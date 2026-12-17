@@ -8,6 +8,10 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/🌐_English-30363d?style=for-the-badge" alt="English" /></a>
 </p>
 
+<p align="center">
+  <a href="https://juanguayazanc.github.io"><img src="https://img.shields.io/badge/📄_Ver_mi_hoja_de_vida-juanguayazanc.github.io-1F52FF?style=for-the-badge&labelColor=0d1117" alt="Ver mi hoja de vida" /></a>
+</p>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=El+c%C3%B3digo+es+poes%C3%ADa+que+las+m%C3%A1quinas+entienden+%E2%9A%A1;Aprender%2C+construir%2C+repetir+%F0%9F%94%81;Cada+bug+es+una+lecci%C3%B3n+disfrazada+%F0%9F%90%9E;La+curiosidad+compila+sue%C3%B1os+%E2%9C%A8;Siempre+construyendo+lo+que+importa+%F0%9F%9A%80" alt="Texto animado" />
 </div>
@@ -28,7 +32,6 @@
   <a href="#proyectos">Proyectos</a> ·
   <a href="#about">Sobre mí</a> ·
   <a href="#stack">Tecnologías</a> ·
-  <a href="#habilidades">Habilidades</a> ·
   <a href="#aprendiendo">Aprendiendo</a> ·
   <a href="#stats">Estadísticas</a> ·
   <a href="#contacto">Contacto</a> ·
@@ -68,15 +71,19 @@
 </div>
 <!--PROYECTOS:END-->
 
+<p align="center"><sub>Lo que hice en cada proyecto, con fechas y tecnologías, está en <a href="https://juanguayazanc.github.io/#proyectos">mi hoja de vida</a>.</sub></p>
+
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="about"></a>
 
 ## 👤 Sobre Mí · `$ whoami`
 
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about.light.svg"><img src="assets/about.svg" width="100%" alt="Sobre mí como diagrama de arquitectura: experiencia, valores y formación conectados a un mismo núcleo" /></picture>
-</div>
+<p align="center">
+  Estudio Ingeniería de Sistemas en la Escuela Colombiana de Ingeniería Julio Garavito, en Bogotá.<br/>
+  Aquí está mi código; mi experiencia, formación y proyectos están en <a href="https://juanguayazanc.github.io">mi hoja de vida</a>.
+</p>
+
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
@@ -93,76 +100,9 @@
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/ecualizador.light.svg"><img src="assets/ecualizador.svg" width="1100" alt="Lenguajes ordenados por uso: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" /></picture>
 </div>
 
-<details>
-<summary><code>juan:~$ ls tecnologias/frameworks</code> &nbsp;<sub>▸ frameworks · clic para expandir</sub></summary>
+<p align="center"><sub>El detalle de con qué trabajo está en <a href="https://juanguayazanc.github.io/#herramientas">mi hoja de vida</a>.</sub></p>
 
-<br/>
 
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-frameworks.light.svg"><img src="assets/tec-frameworks.svg" width="1000" alt="Pipeline de frameworks" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls tecnologias/bases_de_datos</code> &nbsp;<sub>▸ bases de datos · clic para expandir</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-bases_de_datos.light.svg"><img src="assets/tec-bases_de_datos.svg" width="1000" alt="Tabla y documentos de bases de datos" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls tecnologias/ciencia_de_datos</code> &nbsp;<sub>▸ ciencia de datos · clic para expandir</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-ciencia_de_datos.light.svg"><img src="assets/tec-ciencia_de_datos.svg" width="1000" alt="Notebook de ciencia de datos" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls tecnologias/herramientas</code> &nbsp;<sub>▸ herramientas · clic para expandir</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-herramientas.light.svg"><img src="assets/tec-herramientas.svg" width="1000" alt="Rack de herramientas" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls tecnologias/ia</code> &nbsp;<sub>▸ inteligencia artificial · clic para expandir</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-ia.light.svg"><img src="assets/tec-ia.svg" width="1000" alt="Red neuronal de herramientas de IA" /></picture>
-</div>
-
-</details>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
-
-<a id="habilidades"></a>
-
-## 📡 Habilidades · `$ ./habilidades --radar`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
-    <img src="assets/radar-light.svg" width="390" alt="Radar de habilidades">
-  </picture>
-</p>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="aprendiendo"></a>
 
@@ -257,6 +197,10 @@
 </div>
 
 <div align="center">
+  <a href="https://juanguayazanc.github.io">
+    <img src="https://img.shields.io/badge/Hoja%20de%20vida-juanguayazanc.github.io-1F52FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Hoja de vida" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/juan-sebasti%C3%A1n-guayaz%C3%A1n-clavijo">
     <img src="https://img.shields.io/badge/LinkedIn-Juan%20Sebastián-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjUiIHk9IjkuNSIgd2lkdGg9IjMiIGhlaWdodD0iOSIgZmlsbD0iIzBBNjZDMiIvPjxjaXJjbGUgY3g9IjYuNSIgY3k9IjYuNSIgcj0iMS44IiBmaWxsPSIjMEE2NkMyIi8%2BPHBhdGggZD0iTTEwLjUgOS41aDIuOXYxLjNjLjUtLjkgMS42LTEuNSAyLjktMS41IDIuNCAwIDMuMiAxLjUgMy4yIDMuOXY1LjNoLTN2LTQuN2MwLTEuMS0uMy0xLjktMS40LTEuOS0xLjIgMC0xLjYuOS0xLjYgMnY0LjZoLTN6IiBmaWxsPSIjMEE2NkMyIi8%2BPC9zdmc%2B&logoColor=white" />
   </a>
@@ -343,9 +287,6 @@ El banner, el diagrama de Sobre Mí, el ecualizador, los separadores y el pie so
 | [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) | vn7n24fzkq | Resumen y lenguajes |
 | [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) | Ryo Mabuchi (ryo-ma) | Trofeos |
 | [GitHub Readme Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | Ashutosh Dwivedi (Ashutosh00710) | Gráfica de actividad |
-| [Skill Icons](https://github.com/tandpfun/skill-icons) | tandpfun | Íconos de tecnologías |
-| [Devicon](https://github.com/devicons/devicon) | Colaboradores de Devicon | Íconos de tecnologías |
-| [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | Íconos de herramientas de IA |
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | GIFs animados |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Resumen del año |
 | [git-bonsai](https://github.com/egorthinks/git-bonsai) | Egor Fedorov | Bonsái de commits |
