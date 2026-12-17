@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Software is a great combination between artistry and engineering.”</i><br/><sub>— Bill Gates</sub></p>
+<i>“Any sufficiently advanced technology is indistinguishable from magic.”</i><br/><sub>— Arthur C. Clarke</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
