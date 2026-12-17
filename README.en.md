@@ -8,6 +8,10 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/🌐_English-0e75b6?style=for-the-badge" alt="English" /></a>
 </p>
 
+<p align="center">
+  <a href="https://juanguayazanc.github.io/en/"><img src="https://img.shields.io/badge/📄_See_my_resume-juanguayazanc.github.io-1F52FF?style=for-the-badge&labelColor=0d1117" alt="See my resume" /></a>
+</p>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Code+is+poetry+that+machines+understand+%E2%9A%A1;Learn%2C+build%2C+repeat+%F0%9F%94%81;Every+bug+is+a+lesson+in+disguise+%F0%9F%90%9E;Curiosity+compiles+dreams+%E2%9C%A8;Always+building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
@@ -28,7 +32,6 @@
   <a href="#proyectos">Projects</a> ·
   <a href="#about">About</a> ·
   <a href="#stack">Stack</a> ·
-  <a href="#skills">Skills</a> ·
   <a href="#learning">Learning</a> ·
   <a href="#stats">Stats</a> ·
   <a href="#contact">Contact</a> ·
@@ -68,15 +71,19 @@
 </div>
 <!--PROYECTOS:END-->
 
+<p align="center"><sub>What I did in each project, with dates and technologies, is in <a href="https://juanguayazanc.github.io/en/#proyectos">my resume</a>.</sub></p>
+
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="about"></a>
 
 ## 👤 About Me · `$ whoami`
 
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about.en.light.svg"><img src="assets/about.en.svg" width="100%" alt="About me as an architecture diagram: experience, values and education wired to the same core" /></picture>
-</div>
+<p align="center">
+  I study Systems Engineering at Escuela Colombiana de Ingeniería Julio Garavito, in Bogotá.<br/>
+  My code lives here; my experience, education and projects are in <a href="https://juanguayazanc.github.io/en/">my resume</a>.
+</p>
+
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
@@ -93,76 +100,9 @@
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/ecualizador.en.light.svg"><img src="assets/ecualizador.en.svg" width="1100" alt="Languages sorted by usage: HTML, Python, CSS, R, JavaScript, Java, TypeScript, LaTeX, PL/SQL, Bash, C, Assembly, Haskell, C++, C#, Go, PHP, SQL, Prolog, XML" /></picture>
 </div>
 
-<details>
-<summary><code>juan:~$ ls stack/frameworks</code> &nbsp;<sub>▸ frameworks · click to expand</sub></summary>
+<p align="center"><sub>The details of what I work with are in <a href="https://juanguayazanc.github.io/en/#herramientas">my resume</a>.</sub></p>
 
-<br/>
 
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-frameworks.en.light.svg"><img src="assets/tec-frameworks.en.svg" width="1000" alt="Frameworks pipeline" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls stack/databases</code> &nbsp;<sub>▸ databases · click to expand</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-bases_de_datos.en.light.svg"><img src="assets/tec-bases_de_datos.en.svg" width="1000" alt="Database table and documents" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls stack/data_science</code> &nbsp;<sub>▸ data science · click to expand</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-ciencia_de_datos.en.light.svg"><img src="assets/tec-ciencia_de_datos.en.svg" width="1000" alt="Data science notebook" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls stack/tools</code> &nbsp;<sub>▸ tools · click to expand</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-herramientas.en.light.svg"><img src="assets/tec-herramientas.en.svg" width="1000" alt="Tools rack" /></picture>
-</div>
-
-</details>
-
-<details>
-<summary><code>juan:~$ ls stack/ai</code> &nbsp;<sub>▸ artificial intelligence · click to expand</sub></summary>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/tec-ia.en.light.svg"><img src="assets/tec-ia.en.svg" width="1000" alt="Neural network of AI tools" /></picture>
-</div>
-
-</details>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
-
-<a id="skills"></a>
-
-## 📡 Skills · `$ ./skills --radar`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.en.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.en.svg">
-    <img src="assets/radar-light.en.svg" width="390" alt="Skills radar">
-  </picture>
-</p>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
 
 <a id="learning"></a>
 
@@ -343,9 +283,6 @@ The banner, About Me diagram, equalizer, dividers and footer are my own design. 
 | [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) | vn7n24fzkq | Summary and languages |
 | [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) | Ryo Mabuchi (ryo-ma) | Trophies |
 | [GitHub Readme Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | Ashutosh Dwivedi (Ashutosh00710) | Activity graph |
-| [Skill Icons](https://github.com/tandpfun/skill-icons) | tandpfun | Tech icons |
-| [Devicon](https://github.com/devicons/devicon) | Devicon contributors | Tech icons |
-| [Lobe Icons](https://github.com/lobehub/lobe-icons) | LobeHub | AI tool icons |
 | [Cool GIFs For GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) | Anmol Baranwal | Animated GIFs |
 | [Git Wrapped](https://git-wrapped.com) | git-wrapped.com | Year in review |
 | [git-bonsai](https://github.com/egorthinks/git-bonsai) | Egor Fedorov | Commit bonsai |
