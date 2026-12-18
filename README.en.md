@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Any sufficiently advanced technology is indistinguishable from magic.”</i><br/><sub>— Arthur C. Clarke</sub></p>
+<i>“Measure what is measurable, and make measurable what is not so.”</i><br/><sub>— Galileo Galilei</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

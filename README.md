@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Toda tecnología suficientemente avanzada es indistinguible de la magia.”</i><br/><sub>— Arthur C. Clarke</sub></p>
+<i>“Mide lo que se pueda medir, y haz medible lo que no lo sea.”</i><br/><sub>— Galileo Galilei</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
