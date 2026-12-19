@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Measure what is measurable, and make measurable what is not so.”</i><br/><sub>— Galileo Galilei</sub></p>
+<i>“Quality is never an accident; it is always the result of intelligent effort.”</i><br/><sub>— John Ruskin</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
