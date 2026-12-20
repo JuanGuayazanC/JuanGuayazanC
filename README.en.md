@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Quality is never an accident; it is always the result of intelligent effort.”</i><br/><sub>— John Ruskin</sub></p>
+<i>“Learning without thought is labor lost.”</i><br/><sub>— Confucio / Confucius</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

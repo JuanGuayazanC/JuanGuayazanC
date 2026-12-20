@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“La calidad nunca es un accidente; siempre es el resultado de un esfuerzo inteligente.”</i><br/><sub>— John Ruskin</sub></p>
+<i>“Aprender sin pensar es esfuerzo perdido.”</i><br/><sub>— Confucio / Confucius</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
