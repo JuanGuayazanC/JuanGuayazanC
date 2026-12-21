@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Aprender sin pensar es esfuerzo perdido.”</i><br/><sub>— Confucio / Confucius</sub></p>
+<i>“Lo que no se define no se puede medir; lo que no se mide no se puede mejorar.”</i><br/><sub>— Lord Kelvin</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
