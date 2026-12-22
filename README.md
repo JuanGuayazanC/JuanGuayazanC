@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Lo que no se define no se puede medir; lo que no se mide no se puede mejorar.”</i><br/><sub>— Lord Kelvin</sub></p>
+<i>“La imaginación es más importante que el conocimiento.”</i><br/><sub>— Albert Einstein</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

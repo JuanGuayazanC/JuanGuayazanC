@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“What is not defined cannot be measured; what is not measured cannot be improved.”</i><br/><sub>— Lord Kelvin</sub></p>
+<i>“Imagination is more important than knowledge.”</i><br/><sub>— Albert Einstein</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
