@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Imagination is more important than knowledge.”</i><br/><sub>— Albert Einstein</sub></p>
+<i>“Never trust a computer you can't throw out a window.”</i><br/><sub>— Steve Wozniak</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
