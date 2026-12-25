@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Nunca confíes en una computadora que no puedas lanzar por la ventana.”</i><br/><sub>— Steve Wozniak</sub></p>
+<i>“La única forma de hacer un gran trabajo es amar lo que haces.”</i><br/><sub>— Steve Jobs</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
