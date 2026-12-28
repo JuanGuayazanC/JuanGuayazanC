@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Programs must be written for people to read, and only incidentally for machines to execute.”</i><br/><sub>— Harold Abelson</sub></p>
+<i>“First, solve the problem. Then, write the code.”</i><br/><sub>— John Johnson</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
