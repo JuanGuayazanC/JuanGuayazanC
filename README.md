@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Frase del día</sub><br/>
-<i>“Haz que funcione, hazlo bien, hazlo rápido.”</i><br/><sub>— Kent Beck</sub></p>
+<i>“La simplicidad es requisito previo de la confiabilidad.”</i><br/><sub>— Edsger W. Dijkstra</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>

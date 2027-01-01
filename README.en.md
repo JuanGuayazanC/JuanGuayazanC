@@ -87,7 +87,7 @@
 
 <!--FRASE:START-->
 <p align="center"><sub>💬 Quote of the day</sub><br/>
-<i>“Make it work, make it right, make it fast.”</i><br/><sub>— Kent Beck</sub></p>
+<i>“Simplicity is prerequisite for reliability.”</i><br/><sub>— Edsger W. Dijkstra</sub></p>
 <!--FRASE:END-->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider.light.svg"><img src="assets/divider.svg" width="100%" alt="" /></picture>
